@@ -1,0 +1,575 @@
+{
+ "id": "work",
+ "name": "Công việc",
+ "en": "Work & careers",
+ "groups": [
+  {
+   "id": "work-1",
+   "name": "Tìm việc & ứng tuyển",
+   "en": "Job hunting & applications",
+   "lv": "B1",
+   "words": [
+    {
+     "w": "apply (for)",
+     "ipa": "/əˈplaɪ fɔː(r)/",
+     "type": "phrasal verb",
+     "vi": "nộp đơn, ứng tuyển",
+     "ex": "He applied for a job at a bank.",
+     "gap": "applied for",
+     "exVi": "Anh ấy đã nộp đơn xin việc ở một ngân hàng.",
+     "lv": "B1",
+     "img": "📝"
+    },
+    {
+     "w": "experience",
+     "ipa": "/ɪkˈspɪəriəns/",
+     "type": "noun",
+     "vi": "kinh nghiệm",
+     "ex": "Do you have any experience in sales?",
+     "gap": "experience",
+     "exVi": "Bạn có kinh nghiệm bán hàng không?",
+     "lv": "B1",
+     "img": "🏅"
+    },
+    {
+     "w": "salary",
+     "ipa": "/ˈsæləri/",
+     "type": "noun",
+     "vi": "tiền lương",
+     "ex": "She asked her manager for a higher salary.",
+     "gap": "salary",
+     "exVi": "Cô ấy đề nghị quản lý tăng lương.",
+     "lv": "B1",
+     "img": "💰"
+    },
+    {
+     "w": "interview",
+     "ipa": "/ˈɪntəvjuː/",
+     "type": "noun",
+     "vi": "buổi phỏng vấn",
+     "ex": "I have a job interview tomorrow morning.",
+     "gap": "interview",
+     "exVi": "Sáng mai tôi có một buổi phỏng vấn xin việc.",
+     "lv": "B1",
+     "img": "🎤"
+    },
+    {
+     "w": "CV",
+     "ipa": "/ˌsiː ˈviː/",
+     "type": "noun",
+     "vi": "sơ yếu lý lịch",
+     "ex": "Please send your CV to our HR department.",
+     "gap": "CV",
+     "exVi": "Vui lòng gửi CV của bạn tới phòng nhân sự.",
+     "lv": "B1",
+     "img": "📄"
+    },
+    {
+     "w": "fill in",
+     "ipa": "/ˌfɪl ˈɪn/",
+     "type": "phrasal verb",
+     "vi": "điền (vào mẫu đơn)",
+     "ex": "Please fill in the application form carefully.",
+     "gap": "fill in",
+     "exVi": "Vui lòng điền cẩn thận vào mẫu đơn ứng tuyển.",
+     "lv": "B1",
+     "img": "📋"
+    },
+    {
+     "w": "qualification",
+     "ipa": "/ˌkwɒlɪfɪˈkeɪʃn/",
+     "type": "noun",
+     "vi": "bằng cấp, trình độ",
+     "ex": "What qualifications do you need for this job?",
+     "gap": "qualifications",
+     "exVi": "Bạn cần bằng cấp gì cho công việc này?",
+     "lv": "B1",
+     "img": "🎓"
+    },
+    {
+     "w": "full-time",
+     "ipa": "/ˌfʊl ˈtaɪm/",
+     "type": "adjective",
+     "vi": "toàn thời gian",
+     "ex": "She is looking for a full-time job in marketing.",
+     "gap": "full-time",
+     "exVi": "Cô ấy đang tìm một công việc toàn thời gian về marketing.",
+     "lv": "B1",
+     "img": "🕘"
+    },
+    {
+     "w": "get the job",
+     "ipa": "/ˌɡet ðə ˈdʒɒb/",
+     "type": "collocation",
+     "vi": "được nhận vào làm",
+     "ex": "I was so happy when I got the job.",
+     "gap": "got the job",
+     "exVi": "Tôi đã rất vui khi được nhận vào làm.",
+     "lv": "B1",
+     "img": "🎉"
+    }
+   ]
+  },
+  {
+   "id": "work-2",
+   "name": "Việc văn phòng hằng ngày",
+   "en": "Daily office tasks",
+   "lv": "B1",
+   "words": [
+    {
+     "w": "colleague",
+     "ipa": "/ˈkɒliːɡ/",
+     "type": "noun",
+     "vi": "đồng nghiệp",
+     "ex": "My colleague helped me finish the report.",
+     "gap": "colleague",
+     "exVi": "Đồng nghiệp đã giúp tôi hoàn thành báo cáo.",
+     "lv": "B1",
+     "img": "👥"
+    },
+    {
+     "w": "deadline",
+     "ipa": "/ˈdedlaɪn/",
+     "type": "noun",
+     "vi": "hạn chót",
+     "ex": "We have to finish everything before the deadline on Friday.",
+     "gap": "deadline",
+     "exVi": "Chúng tôi phải xong mọi thứ trước hạn chót vào thứ Sáu.",
+     "lv": "B1",
+     "img": "⏰"
+    },
+    {
+     "w": "attend a meeting",
+     "ipa": "/əˌtend ə ˈmiːtɪŋ/",
+     "type": "collocation",
+     "vi": "dự họp",
+     "ex": "All staff must attend a meeting on Monday morning.",
+     "gap": "attend a meeting",
+     "exVi": "Toàn bộ nhân viên phải dự họp vào sáng thứ Hai.",
+     "lv": "B1",
+     "img": "📅"
+    },
+    {
+     "w": "take a break",
+     "ipa": "/ˌteɪk ə ˈbreɪk/",
+     "type": "collocation",
+     "vi": "nghỉ giải lao",
+     "ex": "Let's take a break and get some coffee.",
+     "gap": "take a break",
+     "exVi": "Mình nghỉ giải lao rồi đi uống cà phê nhé.",
+     "lv": "B1",
+     "img": "☕"
+    },
+    {
+     "w": "print out",
+     "ipa": "/ˌprɪnt ˈaʊt/",
+     "type": "phrasal verb",
+     "vi": "in ra",
+     "ex": "Can you print out the report for me?",
+     "gap": "print out",
+     "exVi": "Bạn in báo cáo ra giúp tôi được không?",
+     "lv": "B1",
+     "img": "🖨️"
+    },
+    {
+     "w": "set up",
+     "ipa": "/ˌset ˈʌp/",
+     "type": "phrasal verb",
+     "vi": "sắp xếp, thiết lập",
+     "ex": "Could you set up a call with the client?",
+     "gap": "set up",
+     "exVi": "Bạn có thể sắp xếp một cuộc gọi với khách hàng không?",
+     "lv": "B1",
+     "img": "📞"
+    },
+    {
+     "w": "organised",
+     "ipa": "/ˈɔːɡənaɪzd/",
+     "type": "adjective",
+     "vi": "ngăn nắp, có tổ chức",
+     "ex": "She is very organised and never misses a deadline.",
+     "gap": "organised",
+     "exVi": "Cô ấy rất ngăn nắp và không bao giờ trễ hạn.",
+     "lv": "B1",
+     "img": "📁"
+    },
+    {
+     "w": "department",
+     "ipa": "/dɪˈpɑːtmənt/",
+     "type": "noun",
+     "vi": "phòng, ban",
+     "ex": "He works in the sales department.",
+     "gap": "department",
+     "exVi": "Anh ấy làm ở phòng kinh doanh.",
+     "lv": "B1",
+     "img": "🏢"
+    },
+    {
+     "w": "hand in",
+     "ipa": "/ˌhænd ˈɪn/",
+     "type": "phrasal verb",
+     "vi": "nộp (bài, báo cáo)",
+     "ex": "Please hand in your report by Thursday.",
+     "gap": "hand in",
+     "exVi": "Vui lòng nộp báo cáo trước thứ Năm.",
+     "lv": "B1",
+     "img": "📤"
+    }
+   ]
+  },
+  {
+   "id": "work-3",
+   "name": "Lương & chế độ",
+   "en": "Pay & conditions",
+   "lv": "B2",
+   "words": [
+    {
+     "w": "negotiate",
+     "ipa": "/nɪˈɡəʊʃieɪt/",
+     "type": "verb",
+     "vi": "đàm phán",
+     "ex": "We negotiated a better contract with the supplier.",
+     "gap": "negotiated",
+     "exVi": "Chúng tôi đã đàm phán được hợp đồng tốt hơn với nhà cung cấp.",
+     "lv": "B2",
+     "img": "🤝"
+    },
+    {
+     "w": "workload",
+     "ipa": "/ˈwɜːkləʊd/",
+     "type": "noun",
+     "vi": "khối lượng công việc",
+     "ex": "My workload has doubled this month.",
+     "gap": "workload",
+     "exVi": "Khối lượng công việc của tôi đã tăng gấp đôi tháng này.",
+     "lv": "B2",
+     "img": "📚"
+    },
+    {
+     "w": "turn down",
+     "ipa": "/ˌtɜːn ˈdaʊn/",
+     "type": "phrasal verb",
+     "vi": "từ chối",
+     "ex": "She turned down the offer because the pay was low.",
+     "gap": "turned down",
+     "exVi": "Cô ấy từ chối lời mời làm việc vì lương thấp.",
+     "lv": "B2",
+     "img": "👎"
+    },
+    {
+     "w": "pay rise",
+     "ipa": "/ˈpeɪ raɪz/",
+     "type": "noun",
+     "vi": "sự tăng lương",
+     "ex": "I'm going to ask my boss for a pay rise.",
+     "gap": "pay rise",
+     "exVi": "Tôi định xin sếp tăng lương.",
+     "lv": "B2",
+     "img": "📈"
+    },
+    {
+     "w": "work flexible hours",
+     "ipa": "/ˌwɜːk ˌfleksəbl ˈaʊəz/",
+     "type": "collocation",
+     "vi": "làm giờ linh hoạt",
+     "ex": "Many companies now let staff work flexible hours.",
+     "gap": "work flexible hours",
+     "exVi": "Nhiều công ty giờ cho nhân viên làm giờ linh hoạt.",
+     "lv": "B2",
+     "img": "🕒"
+    },
+    {
+     "w": "overtime",
+     "ipa": "/ˈəʊvətaɪm/",
+     "type": "adverb",
+     "vi": "(làm) thêm giờ",
+     "ex": "He often works overtime to earn extra money.",
+     "gap": "overtime",
+     "exVi": "Anh ấy thường làm thêm giờ để kiếm thêm tiền.",
+     "lv": "B2",
+     "img": "🌙"
+    },
+    {
+     "w": "take on",
+     "ipa": "/ˌteɪk ˈɒn/",
+     "type": "phrasal verb",
+     "vi": "nhận thêm (việc)",
+     "ex": "I can't take on any more work this month.",
+     "gap": "take on",
+     "exVi": "Tháng này tôi không thể nhận thêm việc nữa.",
+     "lv": "B2",
+     "img": "💪"
+    },
+    {
+     "w": "earn a living",
+     "ipa": "/ˌɜːn ə ˈlɪvɪŋ/",
+     "type": "collocation",
+     "vi": "kiếm sống",
+     "ex": "She earns a living as a freelance designer.",
+     "gap": "earns a living",
+     "exVi": "Cô ấy kiếm sống bằng nghề thiết kế tự do.",
+     "lv": "B2",
+     "img": "💵"
+    },
+    {
+     "w": "permanent",
+     "ipa": "/ˈpɜːmənənt/",
+     "type": "adjective",
+     "vi": "lâu dài, cố định",
+     "ex": "After six months, he got a permanent contract.",
+     "gap": "permanent",
+     "exVi": "Sau sáu tháng, anh ấy được ký hợp đồng dài hạn.",
+     "lv": "B2",
+     "img": "📜"
+    },
+    {
+     "w": "annual leave",
+     "ipa": "/ˌænjuəl ˈliːv/",
+     "type": "noun",
+     "vi": "nghỉ phép năm",
+     "ex": "I get twenty days of annual leave a year.",
+     "gap": "annual leave",
+     "exVi": "Mỗi năm tôi có hai mươi ngày nghỉ phép.",
+     "lv": "B2",
+     "img": "🌴"
+    }
+   ]
+  },
+  {
+   "id": "work-4",
+   "name": "Thăng tiến & lãnh đạo",
+   "en": "Career growth & leadership",
+   "lv": "B2",
+   "words": [
+    {
+     "w": "promotion",
+     "ipa": "/prəˈməʊʃn/",
+     "type": "noun",
+     "vi": "sự thăng chức",
+     "ex": "She got a promotion after two years.",
+     "gap": "promotion",
+     "exVi": "Cô ấy được thăng chức sau hai năm.",
+     "lv": "B2",
+     "img": "🏆"
+    },
+    {
+     "w": "resign",
+     "ipa": "/rɪˈzaɪn/",
+     "type": "verb",
+     "vi": "từ chức, xin nghỉ việc",
+     "ex": "He resigned to start his own business.",
+     "gap": "resigned",
+     "exVi": "Anh ấy nghỉ việc để tự kinh doanh.",
+     "lv": "B2",
+     "img": "🚪"
+    },
+    {
+     "w": "climb the career ladder",
+     "ipa": "/ˌklaɪm ðə kəˈrɪə lædə(r)/",
+     "type": "idiom",
+     "vi": "leo nấc thang sự nghiệp",
+     "ex": "She worked hard to climb the career ladder.",
+     "gap": "climb the career ladder",
+     "exVi": "Cô ấy làm việc chăm chỉ để thăng tiến trong sự nghiệp.",
+     "lv": "B2",
+     "img": "🪜"
+    },
+    {
+     "w": "take over",
+     "ipa": "/ˌteɪk ˈəʊvə(r)/",
+     "type": "phrasal verb",
+     "vi": "tiếp quản",
+     "ex": "She will take over the team when Tom retires.",
+     "gap": "take over",
+     "exVi": "Cô ấy sẽ tiếp quản nhóm khi Tom nghỉ hưu.",
+     "lv": "B2",
+     "img": "👑"
+    },
+    {
+     "w": "run a business",
+     "ipa": "/ˌrʌn ə ˈbɪznəs/",
+     "type": "collocation",
+     "vi": "điều hành doanh nghiệp",
+     "ex": "My parents have run a business for twenty years.",
+     "gap": "run a business",
+     "exVi": "Bố mẹ tôi đã điều hành một doanh nghiệp suốt hai mươi năm.",
+     "lv": "B2",
+     "img": "🏪"
+    },
+    {
+     "w": "ambitious",
+     "ipa": "/æmˈbɪʃəs/",
+     "type": "adjective",
+     "vi": "đầy tham vọng",
+     "ex": "He is ambitious and wants to become a director.",
+     "gap": "ambitious",
+     "exVi": "Anh ấy đầy tham vọng và muốn trở thành giám đốc.",
+     "lv": "B2",
+     "img": "🚀"
+    },
+    {
+     "w": "step down",
+     "ipa": "/ˌstep ˈdaʊn/",
+     "type": "phrasal verb",
+     "vi": "từ chức, rút lui",
+     "ex": "The CEO decided to step down after the scandal.",
+     "gap": "step down",
+     "exVi": "Vị CEO quyết định từ chức sau vụ bê bối.",
+     "lv": "B2",
+     "img": "📉"
+    },
+    {
+     "w": "make progress",
+     "ipa": "/ˌmeɪk ˈprəʊɡres/",
+     "type": "collocation",
+     "vi": "tiến bộ, có tiến triển",
+     "ex": "Our team made progress on the project this week.",
+     "gap": "made progress",
+     "exVi": "Tuần này nhóm chúng tôi đã có tiến triển với dự án.",
+     "lv": "B2",
+     "img": "✅"
+    },
+    {
+     "w": "leadership",
+     "ipa": "/ˈliːdəʃɪp/",
+     "type": "noun",
+     "vi": "khả năng lãnh đạo",
+     "ex": "She showed strong leadership during the crisis.",
+     "gap": "leadership",
+     "exVi": "Cô ấy thể hiện khả năng lãnh đạo vững vàng trong khủng hoảng.",
+     "lv": "B2",
+     "img": "🧭"
+    },
+    {
+     "w": "learn the ropes",
+     "ipa": "/ˌlɜːn ðə ˈrəʊps/",
+     "type": "idiom",
+     "vi": "học việc, làm quen việc",
+     "ex": "It took me a month to learn the ropes.",
+     "gap": "learn the ropes",
+     "exVi": "Tôi mất một tháng để quen việc.",
+     "lv": "B2",
+     "img": "🪢"
+    }
+   ]
+  },
+  {
+   "id": "work-5",
+   "name": "Thách thức nơi công sở",
+   "en": "Workplace challenges",
+   "lv": "C1",
+   "words": [
+    {
+     "w": "delegate",
+     "ipa": "/ˈdelɪɡeɪt/",
+     "type": "verb",
+     "vi": "giao việc, ủy quyền",
+     "ex": "Good managers know how to delegate tasks.",
+     "gap": "delegate",
+     "exVi": "Người quản lý giỏi biết cách giao việc.",
+     "lv": "C1",
+     "img": "👉"
+    },
+    {
+     "w": "burnout",
+     "ipa": "/ˈbɜːnaʊt/",
+     "type": "noun",
+     "vi": "kiệt sức vì công việc",
+     "ex": "Working long hours every week can lead to burnout.",
+     "gap": "burnout",
+     "exVi": "Làm việc nhiều giờ mỗi tuần có thể dẫn đến kiệt sức.",
+     "lv": "C1",
+     "img": "🥵"
+    },
+    {
+     "w": "redundancy",
+     "ipa": "/rɪˈdʌndənsi/",
+     "type": "noun",
+     "vi": "sự cắt giảm nhân sự",
+     "ex": "The factory announced 200 redundancies.",
+     "gap": "redundancies",
+     "exVi": "Nhà máy thông báo cắt giảm 200 nhân sự.",
+     "lv": "C1",
+     "img": "✂️"
+    },
+    {
+     "w": "lay off",
+     "ipa": "/ˌleɪ ˈɒf/",
+     "type": "phrasal verb",
+     "vi": "cho nghỉ việc",
+     "ex": "The company laid off fifty workers last month.",
+     "gap": "laid off",
+     "exVi": "Công ty đã cho năm mươi công nhân nghỉ việc tháng trước.",
+     "lv": "C1",
+     "img": "🚫"
+    },
+    {
+     "w": "cut corners",
+     "ipa": "/ˌkʌt ˈkɔːnəz/",
+     "type": "idiom",
+     "vi": "làm ẩu, đi tắt",
+     "ex": "Never cut corners when safety is involved.",
+     "gap": "cut corners",
+     "exVi": "Đừng bao giờ làm ẩu khi liên quan đến an toàn.",
+     "lv": "C1",
+     "img": "📐"
+    },
+    {
+     "w": "micromanage",
+     "ipa": "/ˈmaɪkrəʊmænɪdʒ/",
+     "type": "verb",
+     "vi": "quản lý quá chi li",
+     "ex": "My boss micromanages every email I send.",
+     "gap": "micromanages",
+     "exVi": "Sếp tôi soi từng email tôi gửi.",
+     "lv": "C1",
+     "img": "🔍"
+    },
+    {
+     "w": "work-life balance",
+     "ipa": "/ˌwɜːk laɪf ˈbæləns/",
+     "type": "noun",
+     "vi": "cân bằng công việc – cuộc sống",
+     "ex": "A good work-life balance keeps employees happy.",
+     "gap": "work-life balance",
+     "exVi": "Cân bằng tốt giữa công việc và cuộc sống giúp nhân viên vui vẻ.",
+     "lv": "C1",
+     "img": "⚖️"
+    },
+    {
+     "w": "raise concerns",
+     "ipa": "/ˌreɪz kənˈsɜːnz/",
+     "type": "collocation",
+     "vi": "nêu lên lo ngại",
+     "ex": "Several staff raised concerns about the new policy.",
+     "gap": "raised concerns",
+     "exVi": "Một số nhân viên đã nêu lo ngại về chính sách mới.",
+     "lv": "C1",
+     "img": "🙋"
+    },
+    {
+     "w": "put in long hours",
+     "ipa": "/ˌpʊt ɪn ˌlɒŋ ˈaʊəz/",
+     "type": "collocation",
+     "vi": "làm việc nhiều giờ liền",
+     "ex": "Junior lawyers often put in long hours.",
+     "gap": "put in long hours",
+     "exVi": "Luật sư trẻ thường phải làm việc nhiều giờ liền.",
+     "lv": "C1",
+     "img": "⌛"
+    },
+    {
+     "w": "understaffed",
+     "ipa": "/ˌʌndəˈstɑːft/",
+     "type": "adjective",
+     "vi": "thiếu nhân sự",
+     "ex": "The hospital is badly understaffed this winter.",
+     "gap": "understaffed",
+     "exVi": "Bệnh viện đang thiếu nhân sự trầm trọng mùa đông này.",
+     "lv": "C1",
+     "img": "😩"
+    }
+   ]
+  }
+ ]
+}

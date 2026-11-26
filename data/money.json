@@ -1,0 +1,575 @@
+{
+ "id": "money",
+ "name": "Tiền bạc & mua sắm",
+ "en": "Money & shopping",
+ "groups": [
+  {
+   "id": "money-1",
+   "name": "Đi mua sắm",
+   "en": "Shopping",
+   "lv": "B1",
+   "words": [
+    {
+     "w": "discount",
+     "ipa": "/ˈdɪskaʊnt/",
+     "type": "noun",
+     "vi": "sự giảm giá",
+     "ex": "Students get a ten percent discount on all books.",
+     "gap": "discount",
+     "exVi": "Sinh viên được giảm giá mười phần trăm cho mọi cuốn sách.",
+     "lv": "B1",
+     "img": "🏷️"
+    },
+    {
+     "w": "receipt",
+     "ipa": "/rɪˈsiːt/",
+     "type": "noun",
+     "vi": "hóa đơn, biên lai",
+     "ex": "Keep the receipt in case you need to return it.",
+     "gap": "receipt",
+     "exVi": "Hãy giữ hóa đơn phòng khi bạn cần trả lại hàng.",
+     "lv": "B1",
+     "img": "🧾"
+    },
+    {
+     "w": "refund",
+     "ipa": "/ˈriːfʌnd/",
+     "type": "noun",
+     "vi": "tiền hoàn lại",
+     "ex": "The shop gave me a full refund without any questions.",
+     "gap": "refund",
+     "exVi": "Cửa hàng hoàn lại toàn bộ tiền cho tôi mà không hỏi gì.",
+     "lv": "B1",
+     "img": "💵"
+    },
+    {
+     "w": "try on",
+     "ipa": "/traɪ ˈɒn/",
+     "type": "phrasal verb",
+     "vi": "mặc thử",
+     "ex": "Can I try on these jeans in a bigger size?",
+     "gap": "try on",
+     "exVi": "Tôi có thể mặc thử chiếc quần jean này cỡ lớn hơn không?",
+     "lv": "B1",
+     "img": "👖"
+    },
+    {
+     "w": "pay by card",
+     "ipa": "/peɪ baɪ kɑːd/",
+     "type": "collocation",
+     "vi": "trả bằng thẻ",
+     "ex": "Can I pay by card here, or is it cash only?",
+     "gap": "pay by card",
+     "exVi": "Tôi có thể trả bằng thẻ ở đây không, hay chỉ nhận tiền mặt?",
+     "lv": "B1",
+     "img": "💳"
+    },
+    {
+     "w": "shop assistant",
+     "ipa": "/ˈʃɒp əˌsɪstənt/",
+     "type": "noun",
+     "vi": "nhân viên bán hàng",
+     "ex": "The shop assistant helped me find the right size.",
+     "gap": "shop assistant",
+     "exVi": "Nhân viên bán hàng đã giúp tôi tìm đúng cỡ.",
+     "lv": "B1",
+     "img": "🧑‍💼"
+    },
+    {
+     "w": "sold out",
+     "ipa": "/ˌsəʊld ˈaʊt/",
+     "type": "adjective",
+     "vi": "bán hết, cháy hàng",
+     "ex": "Sorry, the black trainers are completely sold out.",
+     "gap": "sold out",
+     "exVi": "Xin lỗi, giày thể thao màu đen đã bán hết sạch.",
+     "lv": "B1",
+     "img": "🚫"
+    },
+    {
+     "w": "go window shopping",
+     "ipa": "/ɡəʊ ˈwɪndəʊ ˌʃɒpɪŋ/",
+     "type": "collocation",
+     "vi": "đi ngắm hàng",
+     "ex": "We often go window shopping on Saturday afternoons.",
+     "gap": "go window shopping",
+     "exVi": "Chúng tôi thường đi ngắm hàng vào chiều thứ Bảy.",
+     "lv": "B1",
+     "img": "🛍️"
+    },
+    {
+     "w": "changing room",
+     "ipa": "/ˈtʃeɪndʒɪŋ ruːm/",
+     "type": "noun",
+     "vi": "phòng thử đồ",
+     "ex": "The changing rooms are at the back of the store.",
+     "gap": "changing rooms",
+     "exVi": "Phòng thử đồ ở phía cuối cửa hàng.",
+     "lv": "B1",
+     "img": "🚪"
+    }
+   ]
+  },
+  {
+   "id": "money-2",
+   "name": "Chi trả & giá cả",
+   "en": "Paying & prices",
+   "lv": "B1",
+   "words": [
+    {
+     "w": "afford",
+     "ipa": "/əˈfɔːd/",
+     "type": "verb",
+     "vi": "có đủ tiền để chi trả",
+     "ex": "I can't afford a new car right now.",
+     "gap": "afford",
+     "exVi": "Hiện giờ tôi không đủ tiền mua xe mới.",
+     "lv": "B1",
+     "img": "🚗"
+    },
+    {
+     "w": "save",
+     "ipa": "/seɪv/",
+     "type": "verb",
+     "vi": "tiết kiệm",
+     "ex": "I'm saving money for a holiday in Japan.",
+     "gap": "saving",
+     "exVi": "Tôi đang tiết kiệm tiền cho chuyến du lịch Nhật Bản.",
+     "lv": "B1",
+     "img": "🐷"
+    },
+    {
+     "w": "borrow",
+     "ipa": "/ˈbɒrəʊ/",
+     "type": "verb",
+     "vi": "vay, mượn",
+     "ex": "Can I borrow ten pounds until Friday?",
+     "gap": "borrow",
+     "exVi": "Tôi có thể mượn mười bảng đến thứ Sáu không?",
+     "lv": "B1",
+     "img": "🤲"
+    },
+    {
+     "w": "lend",
+     "ipa": "/lend/",
+     "type": "verb",
+     "vi": "cho vay, cho mượn",
+     "ex": "My sister lent me some money for the deposit.",
+     "gap": "lent",
+     "exVi": "Chị gái tôi cho tôi vay một ít tiền để đặt cọc.",
+     "lv": "B1",
+     "img": "🤝"
+    },
+    {
+     "w": "cash",
+     "ipa": "/kæʃ/",
+     "type": "noun",
+     "vi": "tiền mặt",
+     "ex": "Do you have any cash on you for the taxi?",
+     "gap": "cash",
+     "exVi": "Bạn có mang theo tiền mặt để đi taxi không?",
+     "lv": "B1",
+     "img": "💵"
+    },
+    {
+     "w": "change",
+     "ipa": "/tʃeɪndʒ/",
+     "type": "noun",
+     "vi": "tiền thừa, tiền lẻ",
+     "ex": "The cashier forgot to give me my change.",
+     "gap": "change",
+     "exVi": "Nhân viên thu ngân quên trả tiền thừa cho tôi.",
+     "lv": "B1",
+     "img": "🪙"
+    },
+    {
+     "w": "pay back",
+     "ipa": "/peɪ ˈbæk/",
+     "type": "phrasal verb",
+     "vi": "trả lại (tiền)",
+     "ex": "I'll pay back the money next week, I promise.",
+     "gap": "pay back",
+     "exVi": "Tuần sau tôi sẽ trả lại tiền, tôi hứa đấy.",
+     "lv": "B1",
+     "img": "↩️"
+    },
+    {
+     "w": "spend money on",
+     "ipa": "/spend ˈmʌni ɒn/",
+     "type": "collocation",
+     "vi": "tiêu tiền vào",
+     "ex": "Teenagers spend a lot of money on clothes.",
+     "gap": "spend a lot of money on",
+     "exVi": "Thanh thiếu niên tiêu rất nhiều tiền vào quần áo.",
+     "lv": "B1",
+     "img": "💸"
+    },
+    {
+     "w": "cost a fortune",
+     "ipa": "/kɒst ə ˈfɔːtʃuːn/",
+     "type": "idiom",
+     "vi": "tốn cả gia tài",
+     "ex": "Eating out in London can cost a fortune.",
+     "gap": "cost a fortune",
+     "exVi": "Ăn ngoài ở London có thể tốn cả gia tài.",
+     "lv": "B1",
+     "img": "💰"
+    }
+   ]
+  },
+  {
+   "id": "money-3",
+   "name": "Tiết kiệm & ngân sách",
+   "en": "Saving & budgeting",
+   "lv": "B2",
+   "words": [
+    {
+     "w": "budget",
+     "ipa": "/ˈbʌdʒɪt/",
+     "type": "noun",
+     "vi": "ngân sách",
+     "ex": "We need to stay within our budget this month.",
+     "gap": "budget",
+     "exVi": "Tháng này chúng ta cần chi tiêu trong ngân sách.",
+     "lv": "B2",
+     "img": "📊"
+    },
+    {
+     "w": "bargain",
+     "ipa": "/ˈbɑːɡən/",
+     "type": "noun",
+     "vi": "món hời",
+     "ex": "This jacket was a real bargain in the sales.",
+     "gap": "bargain",
+     "exVi": "Chiếc áo khoác này đúng là món hời trong đợt giảm giá.",
+     "lv": "B2",
+     "img": "🎯"
+    },
+    {
+     "w": "impulse buying",
+     "ipa": "/ˈɪmpʌls ˌbaɪɪŋ/",
+     "type": "noun",
+     "vi": "mua sắm bốc đồng",
+     "ex": "Online ads are designed to encourage impulse buying.",
+     "gap": "impulse buying",
+     "exVi": "Quảng cáo trực tuyến được thiết kế để kích thích mua sắm bốc đồng.",
+     "lv": "B2",
+     "img": "🛒"
+    },
+    {
+     "w": "cut back on",
+     "ipa": "/kʌt ˈbæk ɒn/",
+     "type": "phrasal verb",
+     "vi": "cắt giảm",
+     "ex": "We're trying to cut back on takeaway food.",
+     "gap": "cut back on",
+     "exVi": "Chúng tôi đang cố cắt giảm đồ ăn mang về.",
+     "lv": "B2",
+     "img": "✂️"
+    },
+    {
+     "w": "put aside",
+     "ipa": "/pʊt əˈsaɪd/",
+     "type": "phrasal verb",
+     "vi": "để dành",
+     "ex": "She puts aside a little money every month.",
+     "gap": "puts aside",
+     "exVi": "Mỗi tháng cô ấy để dành một ít tiền.",
+     "lv": "B2",
+     "img": "🫙"
+    },
+    {
+     "w": "splash out",
+     "ipa": "/splæʃ ˈaʊt/",
+     "type": "phrasal verb",
+     "vi": "vung tiền, chi mạnh tay",
+     "ex": "We decided to splash out on a fancy dinner.",
+     "gap": "splash out",
+     "exVi": "Chúng tôi quyết định chi mạnh tay cho một bữa tối sang trọng.",
+     "lv": "B2",
+     "img": "🥂"
+    },
+    {
+     "w": "make ends meet",
+     "ipa": "/meɪk endz ˈmiːt/",
+     "type": "idiom",
+     "vi": "xoay xở đủ sống",
+     "ex": "Many students work part-time to make ends meet.",
+     "gap": "make ends meet",
+     "exVi": "Nhiều sinh viên làm thêm để xoay xở đủ sống.",
+     "lv": "B2",
+     "img": "⚖️"
+    },
+    {
+     "w": "value for money",
+     "ipa": "/ˌvæljuː fə ˈmʌni/",
+     "type": "collocation",
+     "vi": "đáng đồng tiền",
+     "ex": "The set lunch menu is excellent value for money.",
+     "gap": "value for money",
+     "exVi": "Thực đơn bữa trưa cố định rất đáng đồng tiền.",
+     "lv": "B2",
+     "img": "👍"
+    },
+    {
+     "w": "savings",
+     "ipa": "/ˈseɪvɪŋz/",
+     "type": "noun",
+     "vi": "tiền tiết kiệm",
+     "ex": "They spent all their savings on the new house.",
+     "gap": "savings",
+     "exVi": "Họ đã tiêu hết tiền tiết kiệm vào ngôi nhà mới.",
+     "lv": "B2",
+     "img": "🏦"
+    },
+    {
+     "w": "economical",
+     "ipa": "/ˌiːkəˈnɒmɪkl/",
+     "type": "adjective",
+     "vi": "tiết kiệm, đỡ tốn",
+     "ex": "Small cars are more economical to run.",
+     "gap": "economical",
+     "exVi": "Xe nhỏ chạy tiết kiệm hơn.",
+     "lv": "B2",
+     "img": "⛽"
+    }
+   ]
+  },
+  {
+   "id": "money-4",
+   "name": "Ngân hàng & nợ nần",
+   "en": "Banking & debt",
+   "lv": "B2",
+   "words": [
+    {
+     "w": "debt",
+     "ipa": "/det/",
+     "type": "noun",
+     "vi": "khoản nợ",
+     "ex": "He is working two jobs to clear his debts.",
+     "gap": "debts",
+     "exVi": "Anh ấy làm hai công việc để trả hết nợ.",
+     "lv": "B2",
+     "img": "⛓️"
+    },
+    {
+     "w": "loan",
+     "ipa": "/ləʊn/",
+     "type": "noun",
+     "vi": "khoản vay",
+     "ex": "She got a bank loan to start her business.",
+     "gap": "loan",
+     "exVi": "Cô ấy vay ngân hàng để khởi nghiệp.",
+     "lv": "B2",
+     "img": "🏦"
+    },
+    {
+     "w": "mortgage",
+     "ipa": "/ˈmɔːɡɪdʒ/",
+     "type": "noun",
+     "vi": "khoản vay thế chấp mua nhà",
+     "ex": "It will take us 25 years to repay the mortgage.",
+     "gap": "mortgage",
+     "exVi": "Chúng tôi sẽ mất 25 năm để trả hết khoản vay mua nhà.",
+     "lv": "B2",
+     "img": "🏠"
+    },
+    {
+     "w": "deposit",
+     "ipa": "/dɪˈpɒzɪt/",
+     "type": "noun",
+     "vi": "tiền đặt cọc",
+     "ex": "You have to pay a deposit before you move in.",
+     "gap": "deposit",
+     "exVi": "Bạn phải trả tiền đặt cọc trước khi dọn vào.",
+     "lv": "B2",
+     "img": "🔑"
+    },
+    {
+     "w": "withdraw",
+     "ipa": "/wɪðˈdrɔː/",
+     "type": "verb",
+     "vi": "rút (tiền)",
+     "ex": "I need to withdraw some money from the cash machine.",
+     "gap": "withdraw",
+     "exVi": "Tôi cần rút ít tiền ở cây ATM.",
+     "lv": "B2",
+     "img": "🏧"
+    },
+    {
+     "w": "overdrawn",
+     "ipa": "/ˌəʊvəˈdrɔːn/",
+     "type": "adjective",
+     "vi": "bị rút quá số dư",
+     "ex": "I'm overdrawn again, so I can't buy anything.",
+     "gap": "overdrawn",
+     "exVi": "Tài khoản tôi lại bị âm nên chẳng mua được gì.",
+     "lv": "B2",
+     "img": "📉"
+    },
+    {
+     "w": "pay off",
+     "ipa": "/peɪ ˈɒf/",
+     "type": "phrasal verb",
+     "vi": "trả hết (nợ)",
+     "ex": "He is trying to pay off his student loans.",
+     "gap": "pay off",
+     "exVi": "Anh ấy đang cố trả hết khoản vay sinh viên.",
+     "lv": "B2",
+     "img": "✅"
+    },
+    {
+     "w": "run up",
+     "ipa": "/rʌn ˈʌp/",
+     "type": "phrasal verb",
+     "vi": "để nợ chồng chất",
+     "ex": "She ran up a huge bill on her credit card.",
+     "gap": "ran up",
+     "exVi": "Cô ấy để hóa đơn thẻ tín dụng chồng chất.",
+     "lv": "B2",
+     "img": "📈"
+    },
+    {
+     "w": "interest rate",
+     "ipa": "/ˈɪntrəst reɪt/",
+     "type": "collocation",
+     "vi": "lãi suất",
+     "ex": "The bank has raised its interest rate again.",
+     "gap": "interest rate",
+     "exVi": "Ngân hàng lại vừa tăng lãi suất.",
+     "lv": "B2",
+     "img": "💹"
+    },
+    {
+     "w": "in the red",
+     "ipa": "/ɪn ðə ˈred/",
+     "type": "idiom",
+     "vi": "thua lỗ, âm tiền",
+     "ex": "The company has been in the red for two years.",
+     "gap": "in the red",
+     "exVi": "Công ty đã thua lỗ suốt hai năm.",
+     "lv": "B2",
+     "img": "🔴"
+    }
+   ]
+  },
+  {
+   "id": "money-5",
+   "name": "Kinh tế & văn hóa tiêu dùng",
+   "en": "Economy & consumer culture",
+   "lv": "C1",
+   "words": [
+    {
+     "w": "frugal",
+     "ipa": "/ˈfruːɡl/",
+     "type": "adjective",
+     "vi": "tằn tiện, dè sẻn",
+     "ex": "They live a frugal life to save for a house.",
+     "gap": "frugal",
+     "exVi": "Họ sống tằn tiện để dành tiền mua nhà.",
+     "lv": "C1",
+     "img": "🥫"
+    },
+    {
+     "w": "lucrative",
+     "ipa": "/ˈluːkrətɪv/",
+     "type": "adjective",
+     "vi": "sinh lời cao",
+     "ex": "He left a lucrative job in finance to teach.",
+     "gap": "lucrative",
+     "exVi": "Anh ấy bỏ công việc tài chính béo bở để đi dạy.",
+     "lv": "C1",
+     "img": "💎"
+    },
+    {
+     "w": "consumerism",
+     "ipa": "/kənˈsjuːmərɪzəm/",
+     "type": "noun",
+     "vi": "chủ nghĩa tiêu dùng",
+     "ex": "The documentary criticises the excesses of modern consumerism.",
+     "gap": "consumerism",
+     "exVi": "Bộ phim tài liệu phê phán sự thái quá của chủ nghĩa tiêu dùng hiện đại.",
+     "lv": "C1",
+     "img": "🛍️"
+    },
+    {
+     "w": "affluent",
+     "ipa": "/ˈæfluənt/",
+     "type": "adjective",
+     "vi": "giàu có, sung túc",
+     "ex": "They grew up in an affluent suburb of London.",
+     "gap": "affluent",
+     "exVi": "Họ lớn lên ở một vùng ngoại ô giàu có của London.",
+     "lv": "C1",
+     "img": "🏡"
+    },
+    {
+     "w": "squander",
+     "ipa": "/ˈskwɒndə(r)/",
+     "type": "verb",
+     "vi": "phung phí",
+     "ex": "He squandered his inheritance on fast cars.",
+     "gap": "squandered",
+     "exVi": "Anh ta phung phí tài sản thừa kế vào những chiếc xe đua.",
+     "lv": "C1",
+     "img": "🔥"
+    },
+    {
+     "w": "fork out",
+     "ipa": "/fɔːk ˈaʊt/",
+     "type": "phrasal verb",
+     "vi": "miễn cưỡng chi tiền",
+     "ex": "Fans had to fork out £200 for a ticket.",
+     "gap": "fork out",
+     "exVi": "Người hâm mộ phải móc ví 200 bảng cho một tấm vé.",
+     "lv": "C1",
+     "img": "🎫"
+    },
+    {
+     "w": "disposable income",
+     "ipa": "/dɪˌspəʊzəbl ˈɪnkʌm/",
+     "type": "collocation",
+     "vi": "thu nhập khả dụng",
+     "ex": "Young professionals often have a high disposable income.",
+     "gap": "disposable income",
+     "exVi": "Người trẻ đi làm thường có thu nhập khả dụng cao.",
+     "lv": "C1",
+     "img": "💶"
+    },
+    {
+     "w": "brand loyalty",
+     "ipa": "/ˌbrænd ˈlɔɪəlti/",
+     "type": "collocation",
+     "vi": "lòng trung thành thương hiệu",
+     "ex": "Clever marketing helps companies build strong brand loyalty.",
+     "gap": "brand loyalty",
+     "exVi": "Tiếp thị khéo léo giúp các công ty xây dựng lòng trung thành thương hiệu.",
+     "lv": "C1",
+     "img": "❤️"
+    },
+    {
+     "w": "live beyond your means",
+     "ipa": "/lɪv bɪˌjɒnd jɔː ˈmiːnz/",
+     "type": "idiom",
+     "vi": "tiêu xài quá khả năng",
+     "ex": "Too many people live beyond their means on credit.",
+     "gap": "live beyond their means",
+     "exVi": "Quá nhiều người tiêu xài vượt khả năng nhờ tín dụng.",
+     "lv": "C1",
+     "img": "🎢"
+    },
+    {
+     "w": "tighten your belt",
+     "ipa": "/ˌtaɪtn jɔː ˈbelt/",
+     "type": "idiom",
+     "vi": "thắt lưng buộc bụng",
+     "ex": "During the recession, families had to tighten their belts.",
+     "gap": "tighten their belts",
+     "exVi": "Trong thời kỳ suy thoái, các gia đình phải thắt lưng buộc bụng.",
+     "lv": "C1",
+     "img": "🪢"
+    }
+   ]
+  }
+ ]
+}

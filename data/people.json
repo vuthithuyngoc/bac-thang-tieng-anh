@@ -1,0 +1,564 @@
+{
+ "id": "people",
+ "name": "Các mối quan hệ",
+ "en": "Relationships",
+ "groups": [
+  {
+   "id": "people-1",
+   "name": "Gia đình & bạn bè",
+   "en": "Family & friends",
+   "lv": "B1",
+   "words": [
+    {
+     "w": "get on (well) with",
+     "ipa": "/ɡet ˈɒn wɪð/",
+     "type": "phrasal verb",
+     "vi": "hòa hợp với",
+     "ex": "I get on well with my sister's husband.",
+     "gap": "get on well with",
+     "exVi": "Tôi rất hợp với anh rể.",
+     "lv": "B1",
+     "img": "🤝"
+    },
+    {
+     "w": "trust",
+     "ipa": "/trʌst/",
+     "type": "verb",
+     "vi": "tin tưởng",
+     "ex": "You can trust her with a secret.",
+     "gap": "trust",
+     "exVi": "Bạn có thể tin tưởng giao bí mật cho cô ấy.",
+     "lv": "B1",
+     "img": "🔐"
+    },
+    {
+     "w": "support",
+     "ipa": "/səˈpɔːt/",
+     "type": "verb",
+     "vi": "ủng hộ, hỗ trợ",
+     "ex": "My parents always support my decisions.",
+     "gap": "support",
+     "exVi": "Bố mẹ tôi luôn ủng hộ các quyết định của tôi.",
+     "lv": "B1",
+     "img": "🫶"
+    },
+    {
+     "w": "close friend",
+     "ipa": "/ˌkləʊs ˈfrend/",
+     "type": "collocation",
+     "vi": "bạn thân",
+     "ex": "Anna has been my close friend since primary school.",
+     "gap": "close friend",
+     "exVi": "Anna là bạn thân của tôi từ hồi tiểu học.",
+     "lv": "B1",
+     "img": "👭"
+    },
+    {
+     "w": "relative",
+     "ipa": "/ˈrelətɪv/",
+     "type": "noun",
+     "vi": "họ hàng",
+     "ex": "We visit our relatives in Hue every Tet holiday.",
+     "gap": "relatives",
+     "exVi": "Tết nào chúng tôi cũng về thăm họ hàng ở Huế.",
+     "lv": "B1",
+     "img": "👨‍👩‍👧"
+    },
+    {
+     "w": "grow up",
+     "ipa": "/ɡrəʊ ˈʌp/",
+     "type": "phrasal verb",
+     "vi": "lớn lên",
+     "ex": "I grew up in a small village near the sea.",
+     "gap": "grew up",
+     "exVi": "Tôi lớn lên ở một ngôi làng nhỏ gần biển.",
+     "lv": "B1",
+     "img": "🌱"
+    },
+    {
+     "w": "look after",
+     "ipa": "/lʊk ˈɑːftə(r)/",
+     "type": "phrasal verb",
+     "vi": "chăm sóc",
+     "ex": "My grandmother looks after the kids after school.",
+     "gap": "looks after",
+     "exVi": "Bà tôi trông bọn trẻ sau giờ học.",
+     "lv": "B1",
+     "img": "👵"
+    },
+    {
+     "w": "get married",
+     "ipa": "/ɡet ˈmærid/",
+     "type": "collocation",
+     "vi": "kết hôn",
+     "ex": "My cousin is getting married next summer.",
+     "gap": "getting married",
+     "exVi": "Anh họ tôi sẽ kết hôn vào mùa hè tới.",
+     "lv": "B1",
+     "img": "💒"
+    },
+    {
+     "w": "neighbour",
+     "ipa": "/ˈneɪbə(r)/",
+     "type": "noun",
+     "vi": "hàng xóm",
+     "ex": "Our neighbours kindly watered our plants while we were away.",
+     "gap": "neighbours",
+     "exVi": "Hàng xóm đã tử tế tưới cây giúp khi chúng tôi đi vắng.",
+     "lv": "B1",
+     "img": "🏘️"
+    }
+   ]
+  },
+  {
+   "id": "people-2",
+   "name": "Cảm xúc & tính cách",
+   "en": "Feelings & personality",
+   "lv": "B1",
+   "words": [
+    {
+     "w": "argue",
+     "ipa": "/ˈɑːɡjuː/",
+     "type": "verb",
+     "vi": "cãi nhau",
+     "ex": "My brother and I often argue about small things.",
+     "gap": "argue",
+     "exVi": "Anh trai và tôi hay cãi nhau vì chuyện vặt.",
+     "lv": "B1",
+     "img": "🗯️"
+    },
+    {
+     "w": "apologise",
+     "ipa": "/əˈpɒlədʒaɪz/",
+     "type": "verb",
+     "vi": "xin lỗi",
+     "ex": "He apologised for being late to the party.",
+     "gap": "apologised",
+     "exVi": "Anh ấy xin lỗi vì đến bữa tiệc muộn.",
+     "lv": "B1",
+     "img": "🙏"
+    },
+    {
+     "w": "jealous",
+     "ipa": "/ˈdʒeləs/",
+     "type": "adjective",
+     "vi": "ghen tị",
+     "ex": "She felt jealous when her friend got the job.",
+     "gap": "jealous",
+     "exVi": "Cô ấy thấy ghen tị khi bạn mình được nhận việc.",
+     "lv": "B1",
+     "img": "😒"
+    },
+    {
+     "w": "generous",
+     "ipa": "/ˈdʒenərəs/",
+     "type": "adjective",
+     "vi": "hào phóng",
+     "ex": "It was very generous of you to pay for dinner.",
+     "gap": "generous",
+     "exVi": "Bạn thật hào phóng khi trả tiền bữa tối.",
+     "lv": "B1",
+     "img": "🎁"
+    },
+    {
+     "w": "selfish",
+     "ipa": "/ˈselfɪʃ/",
+     "type": "adjective",
+     "vi": "ích kỷ",
+     "ex": "Don't be so selfish and share your sweets.",
+     "gap": "selfish",
+     "exVi": "Đừng ích kỷ thế, chia kẹo đi nào.",
+     "lv": "B1",
+     "img": "🙅"
+    },
+    {
+     "w": "polite",
+     "ipa": "/pəˈlaɪt/",
+     "type": "adjective",
+     "vi": "lịch sự",
+     "ex": "It's polite to say thank you to the driver.",
+     "gap": "polite",
+     "exVi": "Cảm ơn tài xế là phép lịch sự.",
+     "lv": "B1",
+     "img": "🎩"
+    },
+    {
+     "w": "cheer up",
+     "ipa": "/tʃɪə(r) ˈʌp/",
+     "type": "phrasal verb",
+     "vi": "làm vui lên",
+     "ex": "We bought her flowers to cheer her up.",
+     "gap": "cheer her up",
+     "exVi": "Chúng tôi mua hoa để làm cô ấy vui lên.",
+     "lv": "B1",
+     "img": "😊"
+    },
+    {
+     "w": "make friends",
+     "ipa": "/meɪk ˈfrendz/",
+     "type": "collocation",
+     "vi": "kết bạn",
+     "ex": "It's easy to make friends at university.",
+     "gap": "make friends",
+     "exVi": "Kết bạn ở đại học rất dễ.",
+     "lv": "B1",
+     "img": "🧑‍🤝‍🧑"
+    },
+    {
+     "w": "lose your temper",
+     "ipa": "/luːz jɔː ˈtempə(r)/",
+     "type": "collocation",
+     "vi": "nổi nóng",
+     "ex": "My dad rarely loses his temper with us.",
+     "gap": "loses his temper",
+     "exVi": "Bố tôi hiếm khi nổi nóng với chúng tôi.",
+     "lv": "B1",
+     "img": "😡"
+    }
+   ]
+  },
+  {
+   "id": "people-3",
+   "name": "Hẹn hò & bạn đời",
+   "en": "Dating & partners",
+   "lv": "B2",
+   "words": [
+    {
+     "w": "rely on",
+     "ipa": "/rɪˈlaɪ ɒn/",
+     "type": "phrasal verb",
+     "vi": "dựa vào, tin cậy",
+     "ex": "You can always rely on him in a crisis.",
+     "gap": "rely on",
+     "exVi": "Bạn luôn có thể dựa vào anh ấy lúc khó khăn.",
+     "lv": "B2",
+     "img": "🧱"
+    },
+    {
+     "w": "ask out",
+     "ipa": "/ɑːsk ˈaʊt/",
+     "type": "phrasal verb",
+     "vi": "mời đi hẹn hò",
+     "ex": "He finally asked her out after months of hesitation.",
+     "gap": "asked her out",
+     "exVi": "Sau nhiều tháng do dự, cuối cùng anh ấy cũng mời cô đi chơi.",
+     "lv": "B2",
+     "img": "🌹"
+    },
+    {
+     "w": "split up",
+     "ipa": "/splɪt ˈʌp/",
+     "type": "phrasal verb",
+     "vi": "chia tay",
+     "ex": "They split up after five years together.",
+     "gap": "split up",
+     "exVi": "Họ chia tay sau năm năm bên nhau.",
+     "lv": "B2",
+     "img": "💔"
+    },
+    {
+     "w": "fall in love",
+     "ipa": "/fɔːl ɪn ˈlʌv/",
+     "type": "collocation",
+     "vi": "phải lòng, yêu",
+     "ex": "They fell in love while studying abroad in Paris.",
+     "gap": "fell in love",
+     "exVi": "Họ yêu nhau khi đi du học ở Paris.",
+     "lv": "B2",
+     "img": "😍"
+    },
+    {
+     "w": "date",
+     "ipa": "/deɪt/",
+     "type": "verb",
+     "vi": "hẹn hò",
+     "ex": "They dated for three years before getting engaged.",
+     "gap": "dated",
+     "exVi": "Họ hẹn hò ba năm trước khi đính hôn.",
+     "lv": "B2",
+     "img": "🍷"
+    },
+    {
+     "w": "engaged",
+     "ipa": "/ɪnˈɡeɪdʒd/",
+     "type": "adjective",
+     "vi": "đã đính hôn",
+     "ex": "My best friend just got engaged to her boyfriend.",
+     "gap": "engaged",
+     "exVi": "Bạn thân tôi vừa đính hôn với bạn trai.",
+     "lv": "B2",
+     "img": "💍"
+    },
+    {
+     "w": "faithful",
+     "ipa": "/ˈfeɪθfl/",
+     "type": "adjective",
+     "vi": "chung thủy",
+     "ex": "He has always been faithful to his wife.",
+     "gap": "faithful",
+     "exVi": "Anh ấy luôn chung thủy với vợ.",
+     "lv": "B2",
+     "img": "🦢"
+    },
+    {
+     "w": "commitment",
+     "ipa": "/kəˈmɪtmənt/",
+     "type": "noun",
+     "vi": "sự gắn bó, cam kết",
+     "ex": "Marriage is a serious long-term commitment.",
+     "gap": "commitment",
+     "exVi": "Hôn nhân là một sự cam kết lâu dài nghiêm túc.",
+     "lv": "B2",
+     "img": "🔗"
+    },
+    {
+     "w": "tie the knot",
+     "ipa": "/taɪ ðə ˈnɒt/",
+     "type": "idiom",
+     "vi": "kết hôn, nên duyên",
+     "ex": "After ten years together, they finally tied the knot.",
+     "gap": "tied the knot",
+     "exVi": "Sau mười năm bên nhau, cuối cùng họ cũng nên duyên.",
+     "lv": "B2",
+     "img": "🎀"
+    }
+   ]
+  },
+  {
+   "id": "people-4",
+   "name": "Mâu thuẫn & hòa giải",
+   "en": "Conflict & resolving it",
+   "lv": "B2",
+   "words": [
+    {
+     "w": "fall out (with)",
+     "ipa": "/fɔːl ˈaʊt wɪð/",
+     "type": "phrasal verb",
+     "vi": "bất hòa, cạch mặt",
+     "ex": "She fell out with her best friend over money.",
+     "gap": "fell out with",
+     "exVi": "Cô ấy cạch mặt bạn thân vì chuyện tiền bạc.",
+     "lv": "B2",
+     "img": "🙄"
+    },
+    {
+     "w": "compromise",
+     "ipa": "/ˈkɒmprəmaɪz/",
+     "type": "noun",
+     "vi": "sự thỏa hiệp",
+     "ex": "A good relationship needs compromise on both sides.",
+     "gap": "compromise",
+     "exVi": "Một mối quan hệ tốt cần sự thỏa hiệp từ cả hai phía.",
+     "lv": "B2",
+     "img": "⚖️"
+    },
+    {
+     "w": "make up",
+     "ipa": "/meɪk ˈʌp/",
+     "type": "phrasal verb",
+     "vi": "làm lành",
+     "ex": "They argued all morning but made up by lunchtime.",
+     "gap": "made up",
+     "exVi": "Họ cãi nhau cả buổi sáng nhưng đến trưa đã làm lành.",
+     "lv": "B2",
+     "img": "🫂"
+    },
+    {
+     "w": "sort out",
+     "ipa": "/sɔːt ˈaʊt/",
+     "type": "phrasal verb",
+     "vi": "giải quyết",
+     "ex": "Let's sit down and sort out this problem together.",
+     "gap": "sort out",
+     "exVi": "Hãy ngồi lại và cùng giải quyết vấn đề này.",
+     "lv": "B2",
+     "img": "🧩"
+    },
+    {
+     "w": "misunderstanding",
+     "ipa": "/ˌmɪsʌndəˈstændɪŋ/",
+     "type": "noun",
+     "vi": "sự hiểu lầm",
+     "ex": "The whole argument was caused by a simple misunderstanding.",
+     "gap": "misunderstanding",
+     "exVi": "Cả cuộc cãi vã chỉ do một sự hiểu lầm đơn giản.",
+     "lv": "B2",
+     "img": "❓"
+    },
+    {
+     "w": "row",
+     "ipa": "/raʊ/",
+     "type": "noun",
+     "vi": "trận cãi vã",
+     "ex": "The neighbours had a terrible row last night.",
+     "gap": "row",
+     "exVi": "Tối qua nhà hàng xóm cãi nhau một trận kinh khủng.",
+     "lv": "B2",
+     "img": "💥"
+    },
+    {
+     "w": "peer pressure",
+     "ipa": "/ˈpɪə ˌpreʃə(r)/",
+     "type": "noun",
+     "vi": "áp lực từ bạn bè",
+     "ex": "Teenagers often give in to peer pressure.",
+     "gap": "peer pressure",
+     "exVi": "Thanh thiếu niên thường chịu thua áp lực từ bạn bè.",
+     "lv": "B2",
+     "img": "👥"
+    },
+    {
+     "w": "settle an argument",
+     "ipa": "/ˌsetl ən ˈɑːɡjumənt/",
+     "type": "collocation",
+     "vi": "dàn xếp cuộc tranh cãi",
+     "ex": "We asked our teacher to settle the argument.",
+     "gap": "settle the argument",
+     "exVi": "Chúng tôi nhờ thầy giáo dàn xếp cuộc tranh cãi.",
+     "lv": "B2",
+     "img": "🤚"
+    },
+    {
+     "w": "clear the air",
+     "ipa": "/ˌklɪə ði ˈeə(r)/",
+     "type": "idiom",
+     "vi": "nói rõ để hết căng thẳng",
+     "ex": "We had a long talk to clear the air.",
+     "gap": "clear the air",
+     "exVi": "Chúng tôi nói chuyện lâu để xóa tan căng thẳng.",
+     "lv": "B2",
+     "img": "🌤️"
+    },
+    {
+     "w": "get on someone's nerves",
+     "ipa": "/ɡet ɒn ˌsʌmwʌnz ˈnɜːvz/",
+     "type": "idiom",
+     "vi": "làm ai phát bực",
+     "ex": "His constant complaining really gets on my nerves.",
+     "gap": "gets on my nerves",
+     "exVi": "Việc anh ta than phiền liên tục thật sự làm tôi phát bực.",
+     "lv": "B2",
+     "img": "😤"
+    }
+   ]
+  },
+  {
+   "id": "people-5",
+   "name": "Gắn kết & động lực xã hội",
+   "en": "Social bonds & dynamics",
+   "lv": "C1",
+   "words": [
+    {
+     "w": "rapport",
+     "ipa": "/ræˈpɔː(r)/",
+     "type": "noun",
+     "vi": "sự hòa hợp, thấu hiểu",
+     "ex": "She quickly built a rapport with her new clients.",
+     "gap": "rapport",
+     "exVi": "Cô ấy nhanh chóng tạo được sự thân thiết với khách hàng mới.",
+     "lv": "C1",
+     "img": "🔄"
+    },
+    {
+     "w": "estranged",
+     "ipa": "/ɪˈstreɪndʒd/",
+     "type": "adjective",
+     "vi": "xa cách, ghẻ lạnh",
+     "ex": "He has been estranged from his father for years.",
+     "gap": "estranged",
+     "exVi": "Anh ấy đã xa cách cha mình nhiều năm.",
+     "lv": "C1",
+     "img": "🧊"
+    },
+    {
+     "w": "reconcile",
+     "ipa": "/ˈrekənsaɪl/",
+     "type": "verb",
+     "vi": "hòa giải",
+     "ex": "The two brothers finally reconciled after a decade apart.",
+     "gap": "reconciled",
+     "exVi": "Hai anh em cuối cùng đã hòa giải sau mười năm xa cách.",
+     "lv": "C1",
+     "img": "🕊️"
+    },
+    {
+     "w": "close-knit",
+     "ipa": "/ˌkləʊs ˈnɪt/",
+     "type": "adjective",
+     "vi": "gắn bó khăng khít",
+     "ex": "They come from a close-knit farming community.",
+     "gap": "close-knit",
+     "exVi": "Họ đến từ một cộng đồng nông dân gắn bó khăng khít.",
+     "lv": "C1",
+     "img": "🧶"
+    },
+    {
+     "w": "confide in",
+     "ipa": "/kənˈfaɪd ɪn/",
+     "type": "phrasal verb",
+     "vi": "tâm sự với",
+     "ex": "She has nobody to confide in at work.",
+     "gap": "confide in",
+     "exVi": "Ở chỗ làm cô ấy chẳng có ai để tâm sự.",
+     "lv": "C1",
+     "img": "🤫"
+    },
+    {
+     "w": "drift apart",
+     "ipa": "/drɪft əˈpɑːt/",
+     "type": "phrasal verb",
+     "vi": "xa dần nhau",
+     "ex": "We drifted apart after we left university.",
+     "gap": "drifted apart",
+     "exVi": "Chúng tôi xa dần nhau sau khi ra trường.",
+     "lv": "C1",
+     "img": "⛵"
+    },
+    {
+     "w": "strike up a friendship",
+     "ipa": "/straɪk ʌp ə ˈfrendʃɪp/",
+     "type": "collocation",
+     "vi": "bắt đầu kết thân",
+     "ex": "They struck up a friendship on a long train journey.",
+     "gap": "struck up a friendship",
+     "exVi": "Họ kết thân với nhau trên một chuyến tàu dài.",
+     "lv": "C1",
+     "img": "🚆"
+    },
+    {
+     "w": "mutual respect",
+     "ipa": "/ˌmjuːtʃuəl rɪˈspekt/",
+     "type": "collocation",
+     "vi": "sự tôn trọng lẫn nhau",
+     "ex": "Their partnership is built on mutual respect.",
+     "gap": "mutual respect",
+     "exVi": "Mối quan hệ đối tác của họ dựa trên sự tôn trọng lẫn nhau.",
+     "lv": "C1",
+     "img": "🙇"
+    },
+    {
+     "w": "on the same wavelength",
+     "ipa": "/ɒn ðə ˌseɪm ˈweɪvleŋθ/",
+     "type": "idiom",
+     "vi": "cùng tần số, hợp ý",
+     "ex": "We were on the same wavelength from the first meeting.",
+     "gap": "on the same wavelength",
+     "exVi": "Chúng tôi hợp ý nhau ngay từ lần gặp đầu.",
+     "lv": "C1",
+     "img": "📡"
+    },
+    {
+     "w": "alienate",
+     "ipa": "/ˈeɪliəneɪt/",
+     "type": "verb",
+     "vi": "làm xa lánh",
+     "ex": "His arrogance alienated most of his colleagues.",
+     "gap": "alienated",
+     "exVi": "Sự kiêu ngạo của anh ta khiến hầu hết đồng nghiệp xa lánh.",
+     "lv": "C1",
+     "img": "🏝️"
+    }
+   ]
+  }
+ ]
+}

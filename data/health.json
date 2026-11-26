@@ -1,0 +1,564 @@
+{
+ "id": "health",
+ "name": "Sức khỏe",
+ "en": "Health & fitness",
+ "groups": [
+  {
+   "id": "health-1",
+   "name": "Ốm đau & khám bệnh",
+   "en": "Illness & seeing a doctor",
+   "lv": "B1",
+   "words": [
+    {
+     "w": "symptom",
+     "ipa": "/ˈsɪmptəm/",
+     "type": "noun",
+     "vi": "triệu chứng",
+     "ex": "A high temperature is a common symptom of flu.",
+     "gap": "symptom",
+     "exVi": "Sốt cao là một triệu chứng phổ biến của bệnh cúm.",
+     "img": "📋",
+     "lv": "B1"
+    },
+    {
+     "w": "injury",
+     "ipa": "/ˈɪndʒəri/",
+     "type": "noun",
+     "vi": "chấn thương",
+     "ex": "He missed the match because of a knee injury.",
+     "gap": "injury",
+     "exVi": "Anh ấy lỡ trận đấu vì chấn thương đầu gối.",
+     "img": "🩹",
+     "lv": "B1"
+    },
+    {
+     "w": "fever",
+     "ipa": "/ˈfiːvə(r)/",
+     "type": "noun",
+     "vi": "cơn sốt",
+     "ex": "The baby has had a fever since last night.",
+     "gap": "fever",
+     "exVi": "Em bé bị sốt từ tối qua.",
+     "img": "🤒",
+     "lv": "B1"
+    },
+    {
+     "w": "prescription",
+     "ipa": "/prɪˈskrɪpʃn/",
+     "type": "noun",
+     "vi": "đơn thuốc",
+     "ex": "The doctor gave me a prescription for antibiotics.",
+     "gap": "prescription",
+     "exVi": "Bác sĩ kê cho tôi đơn thuốc kháng sinh.",
+     "img": "📝",
+     "lv": "B1"
+    },
+    {
+     "w": "recover",
+     "ipa": "/rɪˈkʌvə(r)/",
+     "type": "verb",
+     "vi": "hồi phục",
+     "ex": "It took him a week to recover from the cold.",
+     "gap": "recover",
+     "exVi": "Anh ấy mất một tuần để hồi phục sau cơn cảm lạnh.",
+     "img": "🌱",
+     "lv": "B1"
+    },
+    {
+     "w": "sore",
+     "ipa": "/sɔː(r)/",
+     "type": "adjective",
+     "vi": "đau, rát",
+     "ex": "I have a sore throat and a runny nose.",
+     "gap": "sore",
+     "exVi": "Tôi bị đau họng và sổ mũi.",
+     "img": "😖",
+     "lv": "B1"
+    },
+    {
+     "w": "catch a cold",
+     "ipa": "/ˌkætʃ ə ˈkəʊld/",
+     "type": "collocation",
+     "vi": "bị cảm lạnh",
+     "ex": "I caught a cold after walking in the rain.",
+     "gap": "caught a cold",
+     "exVi": "Tôi bị cảm lạnh sau khi đi bộ dưới mưa.",
+     "img": "🤧",
+     "lv": "B1"
+    },
+    {
+     "w": "make an appointment",
+     "ipa": "/ˌmeɪk ən əˈpɔɪntmənt/",
+     "type": "collocation",
+     "vi": "đặt lịch hẹn",
+     "ex": "I need to make an appointment with the dentist.",
+     "gap": "make an appointment",
+     "exVi": "Tôi cần đặt lịch hẹn với nha sĩ.",
+     "img": "📅",
+     "lv": "B1"
+    },
+    {
+     "w": "throw up",
+     "ipa": "/ˌθrəʊ ˈʌp/",
+     "type": "phrasal verb",
+     "vi": "nôn, ói",
+     "ex": "The boy threw up after eating too many sweets.",
+     "gap": "threw up",
+     "exVi": "Cậu bé bị nôn sau khi ăn quá nhiều kẹo.",
+     "img": "🤮",
+     "lv": "B1"
+    }
+   ]
+  },
+  {
+   "id": "health-2",
+   "name": "Thói quen lành mạnh",
+   "en": "Healthy habits",
+   "lv": "B1",
+   "words": [
+    {
+     "w": "diet",
+     "ipa": "/ˈdaɪət/",
+     "type": "noun",
+     "vi": "chế độ ăn uống",
+     "ex": "A balanced diet keeps you healthy and full of energy.",
+     "gap": "diet",
+     "exVi": "Chế độ ăn cân bằng giúp bạn khỏe mạnh và tràn đầy năng lượng.",
+     "img": "🥗",
+     "lv": "B1"
+    },
+    {
+     "w": "junk food",
+     "ipa": "/ˈdʒʌŋk fuːd/",
+     "type": "noun",
+     "vi": "đồ ăn vặt không lành mạnh",
+     "ex": "Try to eat less junk food and more fruit.",
+     "gap": "junk food",
+     "exVi": "Hãy cố ăn ít đồ ăn vặt và nhiều trái cây hơn.",
+     "img": "🍟",
+     "lv": "B1"
+    },
+    {
+     "w": "exercise",
+     "ipa": "/ˈeksəsaɪz/",
+     "type": "verb",
+     "vi": "tập thể dục",
+     "ex": "Try to exercise for at least thirty minutes a day.",
+     "gap": "exercise",
+     "exVi": "Hãy cố tập thể dục ít nhất ba mươi phút mỗi ngày.",
+     "img": "🚴",
+     "lv": "B1"
+    },
+    {
+     "w": "overweight",
+     "ipa": "/ˌəʊvəˈweɪt/",
+     "type": "adjective",
+     "vi": "thừa cân",
+     "ex": "Being overweight can lead to heart problems.",
+     "gap": "overweight",
+     "exVi": "Thừa cân có thể dẫn đến các bệnh về tim.",
+     "img": "🍔",
+     "lv": "B1"
+    },
+    {
+     "w": "regularly",
+     "ipa": "/ˈreɡjələli/",
+     "type": "adverb",
+     "vi": "thường xuyên, đều đặn",
+     "ex": "People who exercise regularly tend to live longer.",
+     "gap": "regularly",
+     "exVi": "Những người tập thể dục đều đặn thường sống lâu hơn.",
+     "img": "🔁",
+     "lv": "B1"
+    },
+    {
+     "w": "work out",
+     "ipa": "/ˌwɜːk ˈaʊt/",
+     "type": "phrasal verb",
+     "vi": "tập luyện thể thao",
+     "ex": "I work out at the gym three times a week.",
+     "gap": "work out",
+     "exVi": "Tôi tập ở phòng gym ba lần một tuần.",
+     "img": "💪",
+     "lv": "B1"
+    },
+    {
+     "w": "cut down on",
+     "ipa": "/ˌkʌt ˈdaʊn ɒn/",
+     "type": "phrasal verb",
+     "vi": "cắt giảm",
+     "ex": "My doctor told me to cut down on sugar.",
+     "gap": "cut down on",
+     "exVi": "Bác sĩ bảo tôi cắt giảm đường.",
+     "img": "🍬",
+     "lv": "B1"
+    },
+    {
+     "w": "warm up",
+     "ipa": "/ˌwɔːm ˈʌp/",
+     "type": "phrasal verb",
+     "vi": "khởi động",
+     "ex": "Always warm up before you go for a run.",
+     "gap": "warm up",
+     "exVi": "Luôn khởi động trước khi đi chạy bộ.",
+     "img": "🤸",
+     "lv": "B1"
+    },
+    {
+     "w": "keep fit",
+     "ipa": "/ˌkiːp ˈfɪt/",
+     "type": "collocation",
+     "vi": "giữ dáng, giữ sức khỏe",
+     "ex": "She goes swimming every morning to keep fit.",
+     "gap": "keep fit",
+     "exVi": "Cô ấy đi bơi mỗi sáng để giữ dáng.",
+     "img": "🏊",
+     "lv": "B1"
+    },
+    {
+     "w": "get enough sleep",
+     "ipa": "/ˌɡet ɪˌnʌf ˈsliːp/",
+     "type": "collocation",
+     "vi": "ngủ đủ giấc",
+     "ex": "Many teenagers don't get enough sleep on school nights.",
+     "gap": "get enough sleep",
+     "exVi": "Nhiều thanh thiếu niên không ngủ đủ giấc vào những tối trước ngày đi học.",
+     "img": "😴",
+     "lv": "B1"
+    }
+   ]
+  },
+  {
+   "id": "health-3",
+   "name": "Bệnh tật & điều trị",
+   "en": "Illness & treatment",
+   "lv": "B2",
+   "words": [
+    {
+     "w": "chronic",
+     "ipa": "/ˈkrɒnɪk/",
+     "type": "adjective",
+     "vi": "mãn tính",
+     "ex": "She has suffered from chronic back pain for years.",
+     "gap": "chronic",
+     "exVi": "Cô ấy bị đau lưng mãn tính nhiều năm nay.",
+     "img": "🦴",
+     "lv": "B2"
+    },
+    {
+     "w": "contagious",
+     "ipa": "/kənˈteɪdʒəs/",
+     "type": "adjective",
+     "vi": "dễ lây lan",
+     "ex": "Chickenpox is highly contagious, so stay at home.",
+     "gap": "contagious",
+     "exVi": "Bệnh thủy đậu rất dễ lây, nên hãy ở nhà.",
+     "img": "🦠",
+     "lv": "B2"
+    },
+    {
+     "w": "side effect",
+     "ipa": "/ˈsaɪd ɪˌfekt/",
+     "type": "noun",
+     "vi": "tác dụng phụ",
+     "ex": "Feeling sleepy is a common side effect of this drug.",
+     "gap": "side effect",
+     "exVi": "Buồn ngủ là tác dụng phụ thường gặp của thuốc này.",
+     "img": "😵",
+     "lv": "B2"
+    },
+    {
+     "w": "infection",
+     "ipa": "/ɪnˈfekʃn/",
+     "type": "noun",
+     "vi": "sự nhiễm trùng",
+     "ex": "The cut became red and swollen because of an infection.",
+     "gap": "infection",
+     "exVi": "Vết cắt bị đỏ và sưng lên do nhiễm trùng.",
+     "img": "🔬",
+     "lv": "B2"
+    },
+    {
+     "w": "painkiller",
+     "ipa": "/ˈpeɪnkɪlə(r)/",
+     "type": "noun",
+     "vi": "thuốc giảm đau",
+     "ex": "Take a painkiller if your headache gets worse.",
+     "gap": "painkiller",
+     "exVi": "Hãy uống thuốc giảm đau nếu cơn đau đầu nặng hơn.",
+     "img": "💊",
+     "lv": "B2"
+    },
+    {
+     "w": "vaccine",
+     "ipa": "/ˈvæksiːn/",
+     "type": "noun",
+     "vi": "vắc-xin",
+     "ex": "All children should receive the vaccine against measles.",
+     "gap": "vaccine",
+     "exVi": "Tất cả trẻ em nên được tiêm vắc-xin phòng sởi.",
+     "img": "💉",
+     "lv": "B2"
+    },
+    {
+     "w": "come down with",
+     "ipa": "/ˌkʌm ˈdaʊn wɪð/",
+     "type": "phrasal verb",
+     "vi": "bị mắc (bệnh nhẹ)",
+     "ex": "I think I'm coming down with the flu.",
+     "gap": "coming down with",
+     "exVi": "Tôi nghĩ mình sắp bị cúm rồi.",
+     "img": "🤒",
+     "lv": "B2"
+    },
+    {
+     "w": "undergo surgery",
+     "ipa": "/ʌndəˌɡəʊ ˈsɜːdʒəri/",
+     "type": "collocation",
+     "vi": "trải qua phẫu thuật",
+     "ex": "My grandfather had to undergo surgery on his heart.",
+     "gap": "undergo surgery",
+     "exVi": "Ông tôi đã phải phẫu thuật tim.",
+     "img": "🏥",
+     "lv": "B2"
+    },
+    {
+     "w": "under the weather",
+     "ipa": "/ˌʌndə ðə ˈweðə(r)/",
+     "type": "idiom",
+     "vi": "hơi mệt, không khỏe",
+     "ex": "I'm feeling a bit under the weather today.",
+     "gap": "under the weather",
+     "exVi": "Hôm nay tôi thấy hơi mệt trong người.",
+     "img": "☔",
+     "lv": "B2"
+    }
+   ]
+  },
+  {
+   "id": "health-4",
+   "name": "Sức khỏe tinh thần",
+   "en": "Mental health & wellbeing",
+   "lv": "B2",
+   "words": [
+    {
+     "w": "wellbeing",
+     "ipa": "/ˌwelˈbiːɪŋ/",
+     "type": "noun",
+     "vi": "sức khỏe và sự an lạc",
+     "ex": "Regular exercise improves both physical and mental wellbeing.",
+     "gap": "wellbeing",
+     "exVi": "Tập thể dục đều đặn cải thiện cả sức khỏe thể chất lẫn tinh thần.",
+     "img": "🌈",
+     "lv": "B2"
+    },
+    {
+     "w": "anxiety",
+     "ipa": "/æŋˈzaɪəti/",
+     "type": "noun",
+     "vi": "sự lo âu",
+     "ex": "Many students suffer from anxiety before exams.",
+     "gap": "anxiety",
+     "exVi": "Nhiều học sinh bị lo âu trước kỳ thi.",
+     "img": "😰",
+     "lv": "B2"
+    },
+    {
+     "w": "sedentary",
+     "ipa": "/ˈsedntri/",
+     "type": "adjective",
+     "vi": "ít vận động",
+     "ex": "A sedentary lifestyle increases the risk of heart disease.",
+     "gap": "sedentary",
+     "exVi": "Lối sống ít vận động làm tăng nguy cơ mắc bệnh tim.",
+     "img": "📺",
+     "lv": "B2"
+    },
+    {
+     "w": "cope",
+     "ipa": "/kəʊp/",
+     "type": "verb",
+     "vi": "đương đầu, xoay xở",
+     "ex": "She found it hard to cope with the pressure at work.",
+     "gap": "cope",
+     "exVi": "Cô ấy thấy khó đương đầu với áp lực công việc.",
+     "img": "🤹",
+     "lv": "B2"
+    },
+    {
+     "w": "unwind",
+     "ipa": "/ʌnˈwaɪnd/",
+     "type": "verb",
+     "vi": "thư giãn",
+     "ex": "I like to unwind with a good book after work.",
+     "gap": "unwind",
+     "exVi": "Tôi thích thư giãn với một cuốn sách hay sau giờ làm.",
+     "img": "📖",
+     "lv": "B2"
+    },
+    {
+     "w": "burn out",
+     "ipa": "/ˌbɜːn ˈaʊt/",
+     "type": "phrasal verb",
+     "vi": "kiệt sức",
+     "ex": "Nurses who work long shifts often burn out quickly.",
+     "gap": "burn out",
+     "exVi": "Các y tá làm ca dài thường nhanh chóng kiệt sức.",
+     "img": "🔥",
+     "lv": "B2"
+    },
+    {
+     "w": "take up",
+     "ipa": "/ˌteɪk ˈʌp/",
+     "type": "phrasal verb",
+     "vi": "bắt đầu (một thú vui)",
+     "ex": "I've decided to take up yoga to reduce stress.",
+     "gap": "take up",
+     "exVi": "Tôi đã quyết định bắt đầu tập yoga để giảm căng thẳng.",
+     "img": "🧘",
+     "lv": "B2"
+    },
+    {
+     "w": "mental health",
+     "ipa": "/ˌmentl ˈhelθ/",
+     "type": "collocation",
+     "vi": "sức khỏe tinh thần",
+     "ex": "Talking to friends is good for your mental health.",
+     "gap": "mental health",
+     "exVi": "Trò chuyện với bạn bè rất tốt cho sức khỏe tinh thần.",
+     "img": "🧠",
+     "lv": "B2"
+    },
+    {
+     "w": "work-life balance",
+     "ipa": "/ˌwɜːk ˈlaɪf ˌbæləns/",
+     "type": "collocation",
+     "vi": "cân bằng công việc – cuộc sống",
+     "ex": "A healthy work-life balance helps to prevent stress.",
+     "gap": "work-life balance",
+     "exVi": "Cân bằng tốt giữa công việc và cuộc sống giúp phòng ngừa căng thẳng.",
+     "img": "🏡",
+     "lv": "B2"
+    },
+    {
+     "w": "on edge",
+     "ipa": "/ɒn ˈedʒ/",
+     "type": "idiom",
+     "vi": "bồn chồn, căng thẳng",
+     "ex": "She has been on edge all week waiting for the results.",
+     "gap": "on edge",
+     "exVi": "Cô ấy bồn chồn cả tuần chờ kết quả.",
+     "img": "😬",
+     "lv": "B2"
+    }
+   ]
+  },
+  {
+   "id": "health-5",
+   "name": "Y học chuyên sâu",
+   "en": "Medicine in depth",
+   "lv": "C1",
+   "words": [
+    {
+     "w": "susceptible (to)",
+     "ipa": "/səˈseptəbl/",
+     "type": "adjective",
+     "vi": "dễ mắc, dễ bị ảnh hưởng",
+     "ex": "Older people are more susceptible to infection in winter.",
+     "gap": "susceptible",
+     "exVi": "Người cao tuổi dễ bị nhiễm bệnh hơn vào mùa đông.",
+     "img": "🧓",
+     "lv": "C1"
+    },
+    {
+     "w": "detrimental",
+     "ipa": "/ˌdetrɪˈmentl/",
+     "type": "adjective",
+     "vi": "có hại",
+     "ex": "Lack of sleep is detrimental to your health.",
+     "gap": "detrimental",
+     "exVi": "Thiếu ngủ có hại cho sức khỏe của bạn.",
+     "img": "🚫",
+     "lv": "C1"
+    },
+    {
+     "w": "alleviate",
+     "ipa": "/əˈliːvieɪt/",
+     "type": "verb",
+     "vi": "làm dịu, giảm nhẹ",
+     "ex": "This cream helps alleviate the pain of insect bites.",
+     "gap": "alleviate",
+     "exVi": "Loại kem này giúp làm dịu cơn đau do côn trùng cắn.",
+     "img": "🧴",
+     "lv": "C1"
+    },
+    {
+     "w": "prognosis",
+     "ipa": "/prɒɡˈnəʊsɪs/",
+     "type": "noun",
+     "vi": "tiên lượng bệnh",
+     "ex": "The doctors say the prognosis is very good.",
+     "gap": "prognosis",
+     "exVi": "Các bác sĩ nói tiên lượng bệnh rất khả quan.",
+     "img": "📈",
+     "lv": "C1"
+    },
+    {
+     "w": "flare up",
+     "ipa": "/ˌfleər ˈʌp/",
+     "type": "phrasal verb",
+     "vi": "tái phát, bùng lên",
+     "ex": "My eczema tends to flare up in cold weather.",
+     "gap": "flare up",
+     "exVi": "Bệnh chàm của tôi hay tái phát khi trời lạnh.",
+     "img": "🔥",
+     "lv": "C1"
+    },
+    {
+     "w": "pull through",
+     "ipa": "/ˌpʊl ˈθruː/",
+     "type": "phrasal verb",
+     "vi": "qua khỏi",
+     "ex": "Doctors are confident that she will pull through.",
+     "gap": "pull through",
+     "exVi": "Các bác sĩ tin rằng cô ấy sẽ qua khỏi.",
+     "img": "🙏",
+     "lv": "C1"
+    },
+    {
+     "w": "boost your immune system",
+     "ipa": "/ˌbuːst jɔːr ɪˈmjuːn ˌsɪstəm/",
+     "type": "collocation",
+     "vi": "tăng cường hệ miễn dịch",
+     "ex": "Vitamin C may help boost your immune system.",
+     "gap": "boost your immune system",
+     "exVi": "Vitamin C có thể giúp tăng cường hệ miễn dịch.",
+     "img": "🍊",
+     "lv": "C1"
+    },
+    {
+     "w": "take its toll",
+     "ipa": "/ˌteɪk ɪts ˈtəʊl/",
+     "type": "idiom",
+     "vi": "gây tổn hại dần",
+     "ex": "Years of heavy smoking had taken its toll on his lungs.",
+     "gap": "taken its toll",
+     "exVi": "Nhiều năm hút thuốc nặng đã gây tổn hại cho phổi của ông.",
+     "img": "🚬",
+     "lv": "C1"
+    },
+    {
+     "w": "fit as a fiddle",
+     "ipa": "/ˌfɪt əz ə ˈfɪdl/",
+     "type": "idiom",
+     "vi": "khỏe như vâm",
+     "ex": "My grandmother is eighty but still fit as a fiddle.",
+     "gap": "fit as a fiddle",
+     "exVi": "Bà tôi đã tám mươi tuổi nhưng vẫn khỏe như vâm.",
+     "img": "🎻",
+     "lv": "C1"
+    }
+   ]
+  }
+ ]
+}

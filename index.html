@@ -3,18 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#FFFFFF">
+<title>Bậc Thang Tiếng Anh</title>
+<meta name="description" content="Học từ vựng theo chủ đề và ngữ pháp tiếng Anh từ B1 đến C1, có hình minh họa và trò chơi ôn tập.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Crect x='2' y='19' width='8' height='9' rx='2' fill='%230F8458'/%3E%3Crect x='11' y='12' width='8' height='16' rx='2' fill='%232160D6'/%3E%3Crect x='20' y='4' width='8' height='24' rx='2' fill='%238331C2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&display=swap">
 <style>
 :root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 body{margin:0}
 img{max-width:100%}
 [hidden]{display:none!important}
-</style>
-<title>Bậc Thang Tiếng Anh</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&display=swap">
-<style>
 /* Layout: sticky top bar (desktop) / bottom tab bar (phone); content column 1080px; dictionary-entry cards with a highlighter mark on headwords; levels shown as rising steps. */
 :root{
   --paper:#F2F4F8;
@@ -68,16 +68,16 @@ button{font:inherit;color:inherit;cursor:pointer}
 .brand{display:flex;align-items:center;gap:10px;font-family:var(--f-display);font-weight:800;font-size:1.12rem;background:none;border:0;padding:0}
 .brand svg{flex:none}
 .nav{display:flex;gap:4px;margin-left:auto}
-.nav button{background:none;border:0;padding:8px 14px;border-radius:999px;font-weight:600;color:var(--muted)}
-.nav button[aria-current="page"]{background:var(--sunk);color:var(--ink)}
-.nav button:hover{color:var(--ink)}
+.nav a{background:none;border:0;padding:8px 14px;border-radius:999px;font-weight:600;color:var(--muted)}
+.nav a[aria-current="page"]{background:var(--sunk);color:var(--ink)}
+.nav a:hover{color:var(--ink)}
 .tabbar{display:none}
 @media (max-width:720px){
   .nav{display:none}
   .tabbar{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--surface);border-top:1px solid var(--line);
     padding:6px max(8px,env(safe-area-inset-right,0px)) calc(6px + env(safe-area-inset-bottom,0px)) max(8px,env(safe-area-inset-left,0px))}
-  .tabbar button{background:none;border:0;display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 0;font-size:.74rem;font-weight:600;color:var(--muted)}
-  .tabbar button[aria-current="page"]{color:var(--accent)}
+  .tabbar a{background:none;border:0;display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 0;font-size:.74rem;font-weight:600;color:var(--muted)}
+  .tabbar a[aria-current="page"]{color:var(--accent)}
   .tabbar svg{width:22px;height:22px}
   main{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}
 }
@@ -238,166 +238,144 @@ mark.hl{background:linear-gradient(transparent 52%,var(--hl) 52%,var(--hl) 92%,t
 .note{color:var(--muted)}
 .review-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
 .empty{color:var(--muted);text-align:center;padding:30px}
+
+/* ---------- v2 additions: groups, pictures, games ---------- */
+a.topic,a.next,a.gcard,a.lesson,a.game,a.brand{color:inherit;text-decoration:none}
+a.lesson{display:grid}
+.pic{display:inline-grid;place-items:center;flex:none;width:var(--s,48px);height:var(--s,48px);border-radius:12px;background:var(--sunk);font-size:calc(var(--s,48px)*.6);line-height:1}
+.pic img{width:72%;height:72%;object-fit:contain}
+.pic.lg{--s:120px;border-radius:24px}
+.pic.xl{--s:150px;border-radius:28px}
+.tt{display:inline-flex;align-items:center;gap:5px;font-size:.72rem;font-weight:600;padding:2px 8px;border-radius:6px;border:1px solid var(--line);color:var(--muted);white-space:nowrap}
+.tt::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--tc)}
+.t-noun{--tc:#E0922B}.t-verb{--tc:#2E9E6A}.t-adjective{--tc:#3B7BE0}.t-adverb{--tc:#7E8CA8}.t-phrasal{--tc:#C64FB0}.t-collocation{--tc:#D9534A}.t-idiom{--tc:#8A5CE6}
+
+.entry{grid-template-columns:56px 1fr auto}
+.entry .pic{grid-row:1 / span 3}
+.entry .acts{grid-column:3}
+.entry .exvi{color:var(--muted);font-size:.86rem}
+@media (max-width:520px){
+  .entry{grid-template-columns:48px 1fr}
+  .entry .pic{--s:44px;grid-row:1 / span 2}
+  .entry .acts{grid-column:1 / -1;grid-row:auto}
+}
+
+/* WOD with picture */
+.wod-head{display:flex;gap:20px;align-items:center;flex-wrap:wrap;margin-top:12px}
+.wod .hw{margin:0}
+
+/* Topic: group cards */
+.groups{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.gcard{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px;display:flex;flex-direction:column;gap:10px}
+.gcard:hover{border-color:var(--accent)}
+.gcard .pics{display:flex;gap:6px}
+.gcard .pics .pic{--s:40px;border-radius:10px}
+.gcard .meta{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-size:.84rem;color:var(--muted)}
+.gcard .types{display:flex;flex-wrap:wrap;gap:6px}
+.gcard.done{border-color:color-mix(in srgb,var(--good) 50%,var(--line))}
+.stars{display:inline-flex;gap:2px}
+.stars svg{width:18px;height:18px}
+.stars .on{fill:#F2B705;stroke:#C99500}
+.stars .off{fill:none;stroke:var(--line)}
+.cta{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:16px;padding:18px 20px;border-radius:var(--r);background:color-mix(in srgb,var(--accent) 10%,var(--surface));border:1px solid color-mix(in srgb,var(--accent) 35%,var(--line))}
+
+/* Games menu */
+.games{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.game{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px;display:flex;flex-direction:column;gap:8px;text-align:left}
+.game:hover{border-color:var(--accent)}
+.game .gi{width:40px;height:40px;border-radius:10px;display:grid;place-items:center;background:var(--sunk);color:var(--accent)}
+.game .gi svg{width:22px;height:22px}
+.game p{color:var(--muted);font-size:.88rem}
+.game .best{font-size:.8rem;font-weight:600;color:var(--good);margin-top:auto}
+.game.hero{grid-column:1 / -1;background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+.game.hero p,.game.hero .best{color:inherit;opacity:.9}
+.game.hero .gi{background:color-mix(in srgb,var(--on-accent) 18%,transparent);color:inherit}
+.gamebar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px;flex-wrap:wrap}
+
+/* Choice games: picture options */
+.opts.pics4{grid-template-columns:repeat(2,1fr)}
+.opt.picopt{display:grid;place-items:center;padding:12px}
+.opt.picopt .pic{--s:84px;background:transparent}
+.qcenter{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center}
+.playbig{width:84px;height:84px;border-radius:50%;border:0;background:var(--accent);color:var(--on-accent);display:grid;place-items:center}
+.playbig svg{width:36px;height:36px}
+
+/* Match */
+.match{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.match .col{display:flex;flex-direction:column;gap:10px}
+.tile{padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--paper);font-weight:600;min-height:54px;text-align:center;line-height:1.3}
+.tile.vi{font-weight:500}
+.tile.sel{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,var(--surface))}
+.tile.ok{border-color:var(--good);background:color-mix(in srgb,var(--good) 14%,var(--surface));opacity:.55;cursor:default}
+.tile.err{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 14%,var(--surface));animation:shake .35s}
+@keyframes shake{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+
+/* Memory */
+.mem{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+@media (max-width:520px){.mem{grid-template-columns:repeat(3,1fr)}}
+.mcard{aspect-ratio:1;border-radius:12px;border:1px solid var(--line);background:var(--accent);color:var(--on-accent);display:grid;place-items:center;padding:6px;font-weight:700;font-size:.9rem;line-height:1.2;text-align:center;max-width:100%}
+.mcard .q{font-family:var(--f-display);font-size:1.6rem;opacity:.7}
+.mcard.up{background:var(--surface);color:var(--ink)}
+.mcard.up .pic{--s:60px;background:transparent}
+.mcard.ok{background:color-mix(in srgb,var(--good) 16%,var(--surface));color:var(--ink);border-color:var(--good);cursor:default}
+.mcard.ok .pic{--s:60px;background:transparent}
+
+/* Spell */
+.slots{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+.slot{width:34px;height:42px;border-bottom:3px solid var(--line);display:grid;place-items:center;font-family:var(--f-display);font-size:1.4rem;font-weight:800}
+.slot.sp{width:14px;border:0}
+.slot.fixed{border-color:transparent}
+.slots.ok .slot{color:var(--good);border-color:var(--good)}
+.slots.err{animation:shake .35s}
+.slots.err .slot{color:var(--bad);border-color:var(--bad)}
+.letters{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.letter{width:44px;height:48px;border-radius:10px;border:1px solid var(--line);background:var(--paper);font-family:var(--f-display);font-size:1.3rem;font-weight:800}
+.letter:disabled{opacity:.2;cursor:default}
+
+/* Speed */
+.timer{font-variant-numeric:tabular-nums;font-weight:800;font-family:var(--f-display);font-size:1.3rem}
+.tf{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.tf .btn{min-height:60px;font-size:1.1rem}
+.tf .yes{border-color:var(--good);color:var(--good)}
+.tf .no{border-color:var(--bad);color:var(--bad)}
+.flashfb{min-height:1.5em;font-weight:700;text-align:center}
+
+.result .stars svg{width:34px;height:34px}
+.face .pic{background:transparent}
+.face.back .exvi{color:var(--muted);font-size:.9rem}
+@media (prefers-reduced-motion:reduce){.tile.err,.slots.err{animation:none}}
+.glyph{width:42px;height:42px;border-radius:10px;display:grid;place-items:center;background:var(--sunk);color:var(--accent);flex:none}
+.glyph svg{width:22px;height:22px}
+a.back,a.btn{text-decoration:none}
+
+.nav a,.tabbar a{text-decoration:none}
+.nav a{padding:8px 14px;border-radius:999px;font-weight:600;color:var(--muted)}
+.nav a[aria-current="page"]{background:var(--sunk);color:var(--ink)}
+.brand{color:var(--ink)}
+
 </style>
 </head>
 <body>
-
 <header class="top">
   <div class="wrap">
-    <button class="brand" data-go="home" aria-label="Trang chủ">
+    <a class="brand" href="#/" aria-label="Trang chủ">
       <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect x="2" y="19" width="8" height="9" rx="2" fill="var(--b1)"/><rect x="11" y="12" width="8" height="16" rx="2" fill="var(--b2)"/><rect x="20" y="4" width="8" height="24" rx="2" fill="var(--c1)"/></svg>
       Bậc Thang
-    </button>
+    </a>
     <nav class="nav" aria-label="Chính">
-      <button data-go="home">Tổng quan</button>
-      <button data-go="vocab">Từ vựng</button>
-      <button data-go="grammar">Ngữ pháp</button>
-      <button data-go="review">Ôn tập</button>
+      <a href="#/">Tổng quan</a><a href="#/vocab">Từ vựng</a><a href="#/grammar">Ngữ pháp</a><a href="#/review">Ôn tập</a>
     </nav>
   </div>
 </header>
-
 <main class="wrap" id="app"></main>
-
 <nav class="tabbar" aria-label="Chính">
-  <button data-go="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h5v-6h5V9h5V4h3"/></svg>Tổng quan</button>
-  <button data-go="vocab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5M9 8h6"/></svg>Từ vựng</button>
-  <button data-go="grammar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7V5h16v2M9 19h6M12 5v14"/></svg>Ngữ pháp</button>
-  <button data-go="review"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5M12 8v4l3 2"/></svg>Ôn tập</button>
+  <a href="#/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h5v-6h5V9h5V4h3"/></svg>Tổng quan</a>
+  <a href="#/vocab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5M9 8h6"/></svg>Từ vựng</a>
+  <a href="#/grammar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7V5h16v2M9 19h6M12 5v14"/></svg>Ngữ pháp</a>
+  <a href="#/review"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5M12 8v4l3 2"/></svg>Ôn tập</a>
 </nav>
-
 <script>
-/* ===================== DATA ===================== */
-const LEVELS = ["B1","B2","C1"];
-const LVINFO = {
-  B1:{name:"Trung cấp",desc:"Giao tiếp tự tin về công việc, du lịch và đời sống hằng ngày."},
-  B2:{name:"Trung cao cấp",desc:"Nêu quan điểm, thảo luận, đọc hiểu báo chí."},
-  C1:{name:"Cao cấp",desc:"Diễn đạt tinh tế, trang trọng và học thuật."}
-};
-const ICONS = {
-  work:'<path d="M3 8h18v11H3zM9 8V5h6v3M3 13h18"/>',
-  travel:'<path d="M2 16l20-8-5 12-4-5-5 2z"/>',
-  health:'<path d="M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-3 4.5 4.5 0 0 1 8 3c0 6-8 11-8 11z"/>',
-  env:'<path d="M5 19c0-8 6-14 15-14 0 9-6 15-14 15M5 19l7-7"/>',
-  tech:'<rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/>',
-  edu:'<path d="M2 9l10-5 10 5-10 5zM6 11v5c3 2 9 2 12 0v-5"/>',
-  money:'<rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="3"/>',
-  people:'<circle cx="9" cy="8" r="3.5"/><circle cx="17" cy="9" r="2.5"/><path d="M2 20c0-4 3-6 7-6s7 2 7 6M16 14c3 0 6 2 6 5"/>'
-};
-// [word, ipa, part of speech, Vietnamese meaning, example, level]
-const TOPICS = [
- {id:"work",name:"Công việc",en:"Work & careers",words:[
-  ["colleague","/ˈkɒliːɡ/","n.","đồng nghiệp","My colleague helped me finish the report.","B1"],
-  ["deadline","/ˈdedlaɪn/","n.","hạn chót","We have to meet the deadline on Friday.","B1"],
-  ["salary","/ˈsæləri/","n.","tiền lương","She asked her manager for a higher salary.","B1"],
-  ["apply (for)","/əˈplaɪ/","v.","nộp đơn, ứng tuyển","He applied for a job at a bank.","B1"],
-  ["experience","/ɪkˈspɪəriəns/","n.","kinh nghiệm","Do you have any experience in sales?","B1"],
-  ["promotion","/prəˈməʊʃn/","n.","sự thăng chức","She got a promotion after two years.","B2"],
-  ["negotiate","/nɪˈɡəʊʃieɪt/","v.","đàm phán","We negotiated a better contract with the supplier.","B2"],
-  ["workload","/ˈwɜːkləʊd/","n.","khối lượng công việc","My workload has doubled this month.","B2"],
-  ["resign","/rɪˈzaɪn/","v.","từ chức, xin nghỉ việc","He resigned to start his own business.","B2"],
-  ["delegate","/ˈdelɪɡeɪt/","v.","giao việc, ủy quyền","Good managers know how to delegate tasks.","C1"],
-  ["burnout","/ˈbɜːnaʊt/","n.","sự kiệt sức vì công việc","Working long hours every week can lead to burnout.","C1"],
-  ["redundancy","/rɪˈdʌndənsi/","n.","sự cắt giảm nhân sự","The factory announced 200 redundancies.","C1"]]},
- {id:"travel",name:"Du lịch",en:"Travel & holidays",words:[
-  ["destination","/ˌdestɪˈneɪʃn/","n.","điểm đến","Da Nang is a popular holiday destination.","B1"],
-  ["luggage","/ˈlʌɡɪdʒ/","n.","hành lý","Please don't leave your luggage unattended.","B1"],
-  ["book","/bʊk/","v.","đặt (vé, phòng)","I booked a hotel room for two nights.","B1"],
-  ["delay","/dɪˈleɪ/","v./n.","làm chậm trễ; sự chậm trễ","Our flight was delayed by three hours.","B1"],
-  ["sightseeing","/ˈsaɪtsiːɪŋ/","n.","việc tham quan","We spent the whole day sightseeing in Hue.","B1"],
-  ["itinerary","/aɪˈtɪnərəri/","n.","lịch trình chuyến đi","Our itinerary includes three cities in Japan.","B2"],
-  ["accommodation","/əˌkɒməˈdeɪʃn/","n.","chỗ ở","Accommodation is very expensive in the summer.","B2"],
-  ["off the beaten track","/ɒf ðə ˈbiːtn træk/","idiom","nơi hẻo lánh, ít khách du lịch","We prefer villages off the beaten track.","B2"],
-  ["jet lag","/ˈdʒet læɡ/","n.","mệt mỏi do lệch múi giờ","I had terrible jet lag after flying to London.","B2"],
-  ["wanderlust","/ˈwɒndəlʌst/","n.","khao khát được xê dịch","Her wanderlust has taken her to forty countries.","C1"],
-  ["immerse yourself (in)","/ɪˈmɜːs/","v.","đắm mình vào","Travelling lets you immerse yourself in a new culture.","C1"],
-  ["overtourism","/ˌəʊvəˈtʊərɪzəm/","n.","tình trạng du lịch quá tải","Venice has suffered from overtourism for years.","C1"]]},
- {id:"health",name:"Sức khỏe",en:"Health & fitness",words:[
-  ["symptom","/ˈsɪmptəm/","n.","triệu chứng","A fever is a common symptom of flu.","B1"],
-  ["prescription","/prɪˈskrɪpʃn/","n.","đơn thuốc","You need a prescription for this medicine.","B1"],
-  ["recover","/rɪˈkʌvə(r)/","v.","hồi phục","It took him a week to recover from the cold.","B1"],
-  ["diet","/ˈdaɪət/","n.","chế độ ăn uống","A balanced diet keeps you healthy.","B1"],
-  ["injury","/ˈɪndʒəri/","n.","chấn thương","He missed the match because of a knee injury.","B1"],
-  ["wellbeing","/ˌwelˈbiːɪŋ/","n.","sức khỏe và sự an lạc","Regular exercise improves mental wellbeing.","B2"],
-  ["sedentary","/ˈsedntri/","adj.","ít vận động","A sedentary lifestyle increases health risks.","B2"],
-  ["chronic","/ˈkrɒnɪk/","adj.","mãn tính","She suffers from chronic back pain.","B2"],
-  ["side effect","/ˈsaɪd ɪfekt/","n.","tác dụng phụ","Feeling sleepy is a side effect of this drug.","B2"],
-  ["susceptible (to)","/səˈseptəbl/","adj.","dễ mắc, dễ bị ảnh hưởng","Older people are more susceptible to infection.","C1"],
-  ["alleviate","/əˈliːvieɪt/","v.","làm dịu, giảm nhẹ","This cream helps alleviate the pain.","C1"],
-  ["detrimental","/ˌdetrɪˈmentl/","adj.","có hại","Lack of sleep is detrimental to your health.","C1"]]},
- {id:"env",name:"Môi trường",en:"The environment",words:[
-  ["pollution","/pəˈluːʃn/","n.","sự ô nhiễm","Air pollution is a serious problem in big cities.","B1"],
-  ["recycle","/ˌriːˈsaɪkl/","v.","tái chế","We recycle plastic bottles and paper.","B1"],
-  ["waste","/weɪst/","n.","rác thải; sự lãng phí","Restaurants produce a lot of food waste.","B1"],
-  ["climate","/ˈklaɪmət/","n.","khí hậu","The climate is getting warmer every year.","B1"],
-  ["protect","/prəˈtekt/","v.","bảo vệ","We must protect endangered animals.","B1"],
-  ["emissions","/iˈmɪʃnz/","n.","khí thải","Cars are a major source of carbon emissions.","B2"],
-  ["renewable","/rɪˈnjuːəbl/","adj.","có thể tái tạo","Solar power is a renewable source of energy.","B2"],
-  ["deforestation","/diːˌfɒrɪˈsteɪʃn/","n.","nạn phá rừng","Deforestation destroys the habitats of many animals.","B2"],
-  ["sustainable","/səˈsteɪnəbl/","adj.","bền vững","Farmers need more sustainable ways of growing food.","B2"],
-  ["biodiversity","/ˌbaɪəʊdaɪˈvɜːsəti/","n.","đa dạng sinh học","Coral reefs are rich in biodiversity.","C1"],
-  ["mitigate","/ˈmɪtɪɡeɪt/","v.","giảm thiểu (tác hại)","Planting trees can help mitigate climate change.","C1"],
-  ["depletion","/dɪˈpliːʃn/","n.","sự cạn kiệt","Overfishing has led to the depletion of fish stocks.","C1"]]},
- {id:"tech",name:"Công nghệ",en:"Technology",words:[
-  ["device","/dɪˈvaɪs/","n.","thiết bị","Please turn off all electronic devices.","B1"],
-  ["download","/ˌdaʊnˈləʊd/","v.","tải xuống","You can download the app for free.","B1"],
-  ["password","/ˈpɑːswɜːd/","n.","mật khẩu","Never share your password with anyone.","B1"],
-  ["update","/ˌʌpˈdeɪt/","v.","cập nhật","Remember to update your software regularly.","B1"],
-  ["online","/ˌɒnˈlaɪn/","adj./adv.","trực tuyến","I do most of my shopping online.","B1"],
-  ["breakthrough","/ˈbreɪkθruː/","n.","bước đột phá","Scientists have made a breakthrough in battery technology.","B2"],
-  ["cutting-edge","/ˌkʌtɪŋ ˈedʒ/","adj.","tiên tiến nhất","The lab uses cutting-edge equipment.","B2"],
-  ["privacy","/ˈprɪvəsi/","n.","quyền riêng tư","Many users worry about their online privacy.","B2"],
-  ["user-friendly","/ˌjuːzə ˈfrendli/","adj.","dễ sử dụng","The new app is very user-friendly.","B2"],
-  ["obsolete","/ˈɒbsəliːt/","adj.","lỗi thời","Fax machines are almost obsolete.","C1"],
-  ["automate","/ˈɔːtəmeɪt/","v.","tự động hóa","Many factories have automated their production lines.","C1"],
-  ["ubiquitous","/juːˈbɪkwɪtəs/","adj.","có mặt ở khắp nơi","Smartphones have become ubiquitous.","C1"]]},
- {id:"edu",name:"Giáo dục",en:"Education",words:[
-  ["subject","/ˈsʌbdʒɪkt/","n.","môn học","Maths is my favourite subject.","B1"],
-  ["revise","/rɪˈvaɪz/","v.","ôn bài","I need to revise for my exam tomorrow.","B1"],
-  ["degree","/dɪˈɡriː/","n.","bằng đại học","She has a degree in economics.","B1"],
-  ["assignment","/əˈsaɪnmənt/","n.","bài tập lớn","The assignment is due next Monday.","B1"],
-  ["fail","/feɪl/","v.","thi trượt","He failed the test because he didn't study.","B1"],
-  ["curriculum","/kəˈrɪkjələm/","n.","chương trình học","Coding is now part of the school curriculum.","B2"],
-  ["scholarship","/ˈskɒləʃɪp/","n.","học bổng","She won a scholarship to study in Australia.","B2"],
-  ["tuition fees","/tjuˈɪʃn fiːz/","n.","học phí","Tuition fees have risen sharply this year.","B2"],
-  ["plagiarism","/ˈpleɪdʒərɪzəm/","n.","đạo văn","Plagiarism is taken very seriously at university.","B2"],
-  ["rote learning","/ˌrəʊt ˈlɜːnɪŋ/","n.","học vẹt","Rote learning doesn't develop critical thinking.","C1"],
-  ["pedagogy","/ˈpedəɡɒdʒi/","n.","phương pháp sư phạm","Modern pedagogy puts the learner at the centre.","C1"],
-  ["lifelong learning","/ˌlaɪflɒŋ ˈlɜːnɪŋ/","n.","học tập suốt đời","Lifelong learning is essential in a changing job market.","C1"]]},
- {id:"money",name:"Tiền bạc & mua sắm",en:"Money & shopping",words:[
-  ["afford","/əˈfɔːd/","v.","có đủ tiền để chi trả","I can't afford a new car right now.","B1"],
-  ["discount","/ˈdɪskaʊnt/","n.","sự giảm giá","Students get a 10% discount.","B1"],
-  ["receipt","/rɪˈsiːt/","n.","hóa đơn, biên lai","Keep the receipt in case you need to return it.","B1"],
-  ["save","/seɪv/","v.","tiết kiệm","I'm saving money for a holiday.","B1"],
-  ["refund","/ˈriːfʌnd/","n.","tiền hoàn lại","The shop gave me a full refund.","B1"],
-  ["budget","/ˈbʌdʒɪt/","n.","ngân sách","We need to stay within our budget.","B2"],
-  ["debt","/det/","n.","khoản nợ","He is trying to pay off his debts.","B2"],
-  ["bargain","/ˈbɑːɡən/","n.","món hời","This jacket was a real bargain.","B2"],
-  ["impulse buying","/ˈɪmpʌls ˌbaɪɪŋ/","n.","mua sắm bốc đồng","Online ads encourage impulse buying.","B2"],
-  ["frugal","/ˈfruːɡl/","adj.","tằn tiện, chi tiêu dè sẻn","They live a frugal life to save for a house.","C1"],
-  ["lucrative","/ˈluːkrətɪv/","adj.","sinh lời cao","He left a lucrative job to become a teacher.","C1"],
-  ["consumerism","/kənˈsjuːmərɪzəm/","n.","chủ nghĩa tiêu dùng","The film criticises modern consumerism.","C1"]]},
- {id:"people",name:"Các mối quan hệ",en:"Relationships",words:[
-  ["get on (well) with","/ɡet ˈɒn wɪð/","phr. v.","hòa hợp với","I get on well with my neighbours.","B1"],
-  ["argue","/ˈɑːɡjuː/","v.","cãi nhau","My brother and I often argue about small things.","B1"],
-  ["trust","/trʌst/","v./n.","tin tưởng; lòng tin","You can trust her with a secret.","B1"],
-  ["apologise","/əˈpɒlədʒaɪz/","v.","xin lỗi","He apologised for being late.","B1"],
-  ["support","/səˈpɔːt/","v.","ủng hộ, hỗ trợ","My parents always support my decisions.","B1"],
-  ["rely on","/rɪˈlaɪ ɒn/","phr. v.","dựa vào, tin cậy","You can always rely on him in a crisis.","B2"],
-  ["fall out (with)","/fɔːl ˈaʊt/","phr. v.","bất hòa, cạch mặt","She fell out with her best friend over money.","B2"],
-  ["compromise","/ˈkɒmprəmaɪz/","n./v.","sự thỏa hiệp; thỏa hiệp","A good relationship needs compromise.","B2"],
-  ["peer pressure","/ˈpɪə ˌpreʃə(r)/","n.","áp lực từ bạn bè","Teenagers often give in to peer pressure.","B2"],
-  ["rapport","/ræˈpɔː(r)/","n.","sự hòa hợp, thấu hiểu","She quickly built a rapport with her clients.","C1"],
-  ["estranged","/ɪˈstreɪndʒd/","adj.","xa cách, ghẻ lạnh","He has been estranged from his father for years.","C1"],
-  ["reconcile","/ˈrekənsaɪl/","v.","hòa giải","The two brothers finally reconciled.","C1"]]}
-];
-const WORDS = [];
-TOPICS.forEach(t => t.words = t.words.map(a => {
-  const w = {id:t.id+":"+a[0],topic:t.id,w:a[0],ipa:a[1],pos:a[2],vi:a[3],ex:a[4],lv:a[5]};
-  WORDS.push(w); return w;
-}));
-
-// Grammar lessons; quiz item = [sentence with ___, options, correct index, explanation]
+const TOPICS = [{"id": "work", "name": "Công việc", "en": "Work & careers", "groups": [{"id": "work-1", "name": "Tìm việc & ứng tuyển", "en": "Job hunting & applications", "lv": "B1", "words": [{"w": "apply (for)", "ipa": "/əˈplaɪ fɔː(r)/", "type": "phrasal verb", "vi": "nộp đơn, ứng tuyển", "ex": "He applied for a job at a bank.", "gap": "applied for", "exVi": "Anh ấy đã nộp đơn xin việc ở một ngân hàng.", "lv": "B1", "img": "📝"}, {"w": "experience", "ipa": "/ɪkˈspɪəriəns/", "type": "noun", "vi": "kinh nghiệm", "ex": "Do you have any experience in sales?", "gap": "experience", "exVi": "Bạn có kinh nghiệm bán hàng không?", "lv": "B1", "img": "🏅"}, {"w": "salary", "ipa": "/ˈsæləri/", "type": "noun", "vi": "tiền lương", "ex": "She asked her manager for a higher salary.", "gap": "salary", "exVi": "Cô ấy đề nghị quản lý tăng lương.", "lv": "B1", "img": "💰"}, {"w": "interview", "ipa": "/ˈɪntəvjuː/", "type": "noun", "vi": "buổi phỏng vấn", "ex": "I have a job interview tomorrow morning.", "gap": "interview", "exVi": "Sáng mai tôi có một buổi phỏng vấn xin việc.", "lv": "B1", "img": "🎤"}, {"w": "CV", "ipa": "/ˌsiː ˈviː/", "type": "noun", "vi": "sơ yếu lý lịch", "ex": "Please send your CV to our HR department.", "gap": "CV", "exVi": "Vui lòng gửi CV của bạn tới phòng nhân sự.", "lv": "B1", "img": "📄"}, {"w": "fill in", "ipa": "/ˌfɪl ˈɪn/", "type": "phrasal verb", "vi": "điền (vào mẫu đơn)", "ex": "Please fill in the application form carefully.", "gap": "fill in", "exVi": "Vui lòng điền cẩn thận vào mẫu đơn ứng tuyển.", "lv": "B1", "img": "📋"}, {"w": "qualification", "ipa": "/ˌkwɒlɪfɪˈkeɪʃn/", "type": "noun", "vi": "bằng cấp, trình độ", "ex": "What qualifications do you need for this job?", "gap": "qualifications", "exVi": "Bạn cần bằng cấp gì cho công việc này?", "lv": "B1", "img": "🎓"}, {"w": "full-time", "ipa": "/ˌfʊl ˈtaɪm/", "type": "adjective", "vi": "toàn thời gian", "ex": "She is looking for a full-time job in marketing.", "gap": "full-time", "exVi": "Cô ấy đang tìm một công việc toàn thời gian về marketing.", "lv": "B1", "img": "🕘"}, {"w": "get the job", "ipa": "/ˌɡet ðə ˈdʒɒb/", "type": "collocation", "vi": "được nhận vào làm", "ex": "I was so happy when I got the job.", "gap": "got the job", "exVi": "Tôi đã rất vui khi được nhận vào làm.", "lv": "B1", "img": "🎉"}]}, {"id": "work-2", "name": "Việc văn phòng hằng ngày", "en": "Daily office tasks", "lv": "B1", "words": [{"w": "colleague", "ipa": "/ˈkɒliːɡ/", "type": "noun", "vi": "đồng nghiệp", "ex": "My colleague helped me finish the report.", "gap": "colleague", "exVi": "Đồng nghiệp đã giúp tôi hoàn thành báo cáo.", "lv": "B1", "img": "👥"}, {"w": "deadline", "ipa": "/ˈdedlaɪn/", "type": "noun", "vi": "hạn chót", "ex": "We have to finish everything before the deadline on Friday.", "gap": "deadline", "exVi": "Chúng tôi phải xong mọi thứ trước hạn chót vào thứ Sáu.", "lv": "B1", "img": "⏰"}, {"w": "attend a meeting", "ipa": "/əˌtend ə ˈmiːtɪŋ/", "type": "collocation", "vi": "dự họp", "ex": "All staff must attend a meeting on Monday morning.", "gap": "attend a meeting", "exVi": "Toàn bộ nhân viên phải dự họp vào sáng thứ Hai.", "lv": "B1", "img": "📅"}, {"w": "take a break", "ipa": "/ˌteɪk ə ˈbreɪk/", "type": "collocation", "vi": "nghỉ giải lao", "ex": "Let's take a break and get some coffee.", "gap": "take a break", "exVi": "Mình nghỉ giải lao rồi đi uống cà phê nhé.", "lv": "B1", "img": "☕"}, {"w": "print out", "ipa": "/ˌprɪnt ˈaʊt/", "type": "phrasal verb", "vi": "in ra", "ex": "Can you print out the report for me?", "gap": "print out", "exVi": "Bạn in báo cáo ra giúp tôi được không?", "lv": "B1", "img": "🖨️"}, {"w": "set up", "ipa": "/ˌset ˈʌp/", "type": "phrasal verb", "vi": "sắp xếp, thiết lập", "ex": "Could you set up a call with the client?", "gap": "set up", "exVi": "Bạn có thể sắp xếp một cuộc gọi với khách hàng không?", "lv": "B1", "img": "📞"}, {"w": "organised", "ipa": "/ˈɔːɡənaɪzd/", "type": "adjective", "vi": "ngăn nắp, có tổ chức", "ex": "She is very organised and never misses a deadline.", "gap": "organised", "exVi": "Cô ấy rất ngăn nắp và không bao giờ trễ hạn.", "lv": "B1", "img": "📁"}, {"w": "department", "ipa": "/dɪˈpɑːtmənt/", "type": "noun", "vi": "phòng, ban", "ex": "He works in the sales department.", "gap": "department", "exVi": "Anh ấy làm ở phòng kinh doanh.", "lv": "B1", "img": "🏢"}, {"w": "hand in", "ipa": "/ˌhænd ˈɪn/", "type": "phrasal verb", "vi": "nộp (bài, báo cáo)", "ex": "Please hand in your report by Thursday.", "gap": "hand in", "exVi": "Vui lòng nộp báo cáo trước thứ Năm.", "lv": "B1", "img": "📤"}]}, {"id": "work-3", "name": "Lương & chế độ", "en": "Pay & conditions", "lv": "B2", "words": [{"w": "negotiate", "ipa": "/nɪˈɡəʊʃieɪt/", "type": "verb", "vi": "đàm phán", "ex": "We negotiated a better contract with the supplier.", "gap": "negotiated", "exVi": "Chúng tôi đã đàm phán được hợp đồng tốt hơn với nhà cung cấp.", "lv": "B2", "img": "🤝"}, {"w": "workload", "ipa": "/ˈwɜːkləʊd/", "type": "noun", "vi": "khối lượng công việc", "ex": "My workload has doubled this month.", "gap": "workload", "exVi": "Khối lượng công việc của tôi đã tăng gấp đôi tháng này.", "lv": "B2", "img": "📚"}, {"w": "turn down", "ipa": "/ˌtɜːn ˈdaʊn/", "type": "phrasal verb", "vi": "từ chối", "ex": "She turned down the offer because the pay was low.", "gap": "turned down", "exVi": "Cô ấy từ chối lời mời làm việc vì lương thấp.", "lv": "B2", "img": "👎"}, {"w": "pay rise", "ipa": "/ˈpeɪ raɪz/", "type": "noun", "vi": "sự tăng lương", "ex": "I'm going to ask my boss for a pay rise.", "gap": "pay rise", "exVi": "Tôi định xin sếp tăng lương.", "lv": "B2", "img": "📈"}, {"w": "work flexible hours", "ipa": "/ˌwɜːk ˌfleksəbl ˈaʊəz/", "type": "collocation", "vi": "làm giờ linh hoạt", "ex": "Many companies now let staff work flexible hours.", "gap": "work flexible hours", "exVi": "Nhiều công ty giờ cho nhân viên làm giờ linh hoạt.", "lv": "B2", "img": "🕒"}, {"w": "overtime", "ipa": "/ˈəʊvətaɪm/", "type": "adverb", "vi": "(làm) thêm giờ", "ex": "He often works overtime to earn extra money.", "gap": "overtime", "exVi": "Anh ấy thường làm thêm giờ để kiếm thêm tiền.", "lv": "B2", "img": "🌙"}, {"w": "take on", "ipa": "/ˌteɪk ˈɒn/", "type": "phrasal verb", "vi": "nhận thêm (việc)", "ex": "I can't take on any more work this month.", "gap": "take on", "exVi": "Tháng này tôi không thể nhận thêm việc nữa.", "lv": "B2", "img": "💪"}, {"w": "earn a living", "ipa": "/ˌɜːn ə ˈlɪvɪŋ/", "type": "collocation", "vi": "kiếm sống", "ex": "She earns a living as a freelance designer.", "gap": "earns a living", "exVi": "Cô ấy kiếm sống bằng nghề thiết kế tự do.", "lv": "B2", "img": "💵"}, {"w": "permanent", "ipa": "/ˈpɜːmənənt/", "type": "adjective", "vi": "lâu dài, cố định", "ex": "After six months, he got a permanent contract.", "gap": "permanent", "exVi": "Sau sáu tháng, anh ấy được ký hợp đồng dài hạn.", "lv": "B2", "img": "📜"}, {"w": "annual leave", "ipa": "/ˌænjuəl ˈliːv/", "type": "noun", "vi": "nghỉ phép năm", "ex": "I get twenty days of annual leave a year.", "gap": "annual leave", "exVi": "Mỗi năm tôi có hai mươi ngày nghỉ phép.", "lv": "B2", "img": "🌴"}]}, {"id": "work-4", "name": "Thăng tiến & lãnh đạo", "en": "Career growth & leadership", "lv": "B2", "words": [{"w": "promotion", "ipa": "/prəˈməʊʃn/", "type": "noun", "vi": "sự thăng chức", "ex": "She got a promotion after two years.", "gap": "promotion", "exVi": "Cô ấy được thăng chức sau hai năm.", "lv": "B2", "img": "🏆"}, {"w": "resign", "ipa": "/rɪˈzaɪn/", "type": "verb", "vi": "từ chức, xin nghỉ việc", "ex": "He resigned to start his own business.", "gap": "resigned", "exVi": "Anh ấy nghỉ việc để tự kinh doanh.", "lv": "B2", "img": "🚪"}, {"w": "climb the career ladder", "ipa": "/ˌklaɪm ðə kəˈrɪə lædə(r)/", "type": "idiom", "vi": "leo nấc thang sự nghiệp", "ex": "She worked hard to climb the career ladder.", "gap": "climb the career ladder", "exVi": "Cô ấy làm việc chăm chỉ để thăng tiến trong sự nghiệp.", "lv": "B2", "img": "🪜"}, {"w": "take over", "ipa": "/ˌteɪk ˈəʊvə(r)/", "type": "phrasal verb", "vi": "tiếp quản", "ex": "She will take over the team when Tom retires.", "gap": "take over", "exVi": "Cô ấy sẽ tiếp quản nhóm khi Tom nghỉ hưu.", "lv": "B2", "img": "👑"}, {"w": "run a business", "ipa": "/ˌrʌn ə ˈbɪznəs/", "type": "collocation", "vi": "điều hành doanh nghiệp", "ex": "My parents have run a business for twenty years.", "gap": "run a business", "exVi": "Bố mẹ tôi đã điều hành một doanh nghiệp suốt hai mươi năm.", "lv": "B2", "img": "🏪"}, {"w": "ambitious", "ipa": "/æmˈbɪʃəs/", "type": "adjective", "vi": "đầy tham vọng", "ex": "He is ambitious and wants to become a director.", "gap": "ambitious", "exVi": "Anh ấy đầy tham vọng và muốn trở thành giám đốc.", "lv": "B2", "img": "🚀"}, {"w": "step down", "ipa": "/ˌstep ˈdaʊn/", "type": "phrasal verb", "vi": "từ chức, rút lui", "ex": "The CEO decided to step down after the scandal.", "gap": "step down", "exVi": "Vị CEO quyết định từ chức sau vụ bê bối.", "lv": "B2", "img": "📉"}, {"w": "make progress", "ipa": "/ˌmeɪk ˈprəʊɡres/", "type": "collocation", "vi": "tiến bộ, có tiến triển", "ex": "Our team made progress on the project this week.", "gap": "made progress", "exVi": "Tuần này nhóm chúng tôi đã có tiến triển với dự án.", "lv": "B2", "img": "✅"}, {"w": "leadership", "ipa": "/ˈliːdəʃɪp/", "type": "noun", "vi": "khả năng lãnh đạo", "ex": "She showed strong leadership during the crisis.", "gap": "leadership", "exVi": "Cô ấy thể hiện khả năng lãnh đạo vững vàng trong khủng hoảng.", "lv": "B2", "img": "🧭"}, {"w": "learn the ropes", "ipa": "/ˌlɜːn ðə ˈrəʊps/", "type": "idiom", "vi": "học việc, làm quen việc", "ex": "It took me a month to learn the ropes.", "gap": "learn the ropes", "exVi": "Tôi mất một tháng để quen việc.", "lv": "B2", "img": "🪢"}]}, {"id": "work-5", "name": "Thách thức nơi công sở", "en": "Workplace challenges", "lv": "C1", "words": [{"w": "delegate", "ipa": "/ˈdelɪɡeɪt/", "type": "verb", "vi": "giao việc, ủy quyền", "ex": "Good managers know how to delegate tasks.", "gap": "delegate", "exVi": "Người quản lý giỏi biết cách giao việc.", "lv": "C1", "img": "👉"}, {"w": "burnout", "ipa": "/ˈbɜːnaʊt/", "type": "noun", "vi": "kiệt sức vì công việc", "ex": "Working long hours every week can lead to burnout.", "gap": "burnout", "exVi": "Làm việc nhiều giờ mỗi tuần có thể dẫn đến kiệt sức.", "lv": "C1", "img": "🥵"}, {"w": "redundancy", "ipa": "/rɪˈdʌndənsi/", "type": "noun", "vi": "sự cắt giảm nhân sự", "ex": "The factory announced 200 redundancies.", "gap": "redundancies", "exVi": "Nhà máy thông báo cắt giảm 200 nhân sự.", "lv": "C1", "img": "✂️"}, {"w": "lay off", "ipa": "/ˌleɪ ˈɒf/", "type": "phrasal verb", "vi": "cho nghỉ việc", "ex": "The company laid off fifty workers last month.", "gap": "laid off", "exVi": "Công ty đã cho năm mươi công nhân nghỉ việc tháng trước.", "lv": "C1", "img": "🚫"}, {"w": "cut corners", "ipa": "/ˌkʌt ˈkɔːnəz/", "type": "idiom", "vi": "làm ẩu, đi tắt", "ex": "Never cut corners when safety is involved.", "gap": "cut corners", "exVi": "Đừng bao giờ làm ẩu khi liên quan đến an toàn.", "lv": "C1", "img": "📐"}, {"w": "micromanage", "ipa": "/ˈmaɪkrəʊmænɪdʒ/", "type": "verb", "vi": "quản lý quá chi li", "ex": "My boss micromanages every email I send.", "gap": "micromanages", "exVi": "Sếp tôi soi từng email tôi gửi.", "lv": "C1", "img": "🔍"}, {"w": "work-life balance", "ipa": "/ˌwɜːk laɪf ˈbæləns/", "type": "noun", "vi": "cân bằng công việc – cuộc sống", "ex": "A good work-life balance keeps employees happy.", "gap": "work-life balance", "exVi": "Cân bằng tốt giữa công việc và cuộc sống giúp nhân viên vui vẻ.", "lv": "C1", "img": "⚖️"}, {"w": "raise concerns", "ipa": "/ˌreɪz kənˈsɜːnz/", "type": "collocation", "vi": "nêu lên lo ngại", "ex": "Several staff raised concerns about the new policy.", "gap": "raised concerns", "exVi": "Một số nhân viên đã nêu lo ngại về chính sách mới.", "lv": "C1", "img": "🙋"}, {"w": "put in long hours", "ipa": "/ˌpʊt ɪn ˌlɒŋ ˈaʊəz/", "type": "collocation", "vi": "làm việc nhiều giờ liền", "ex": "Junior lawyers often put in long hours.", "gap": "put in long hours", "exVi": "Luật sư trẻ thường phải làm việc nhiều giờ liền.", "lv": "C1", "img": "⌛"}, {"w": "understaffed", "ipa": "/ˌʌndəˈstɑːft/", "type": "adjective", "vi": "thiếu nhân sự", "ex": "The hospital is badly understaffed this winter.", "gap": "understaffed", "exVi": "Bệnh viện đang thiếu nhân sự trầm trọng mùa đông này.", "lv": "C1", "img": "😩"}]}]}, {"id": "travel", "name": "Du lịch", "en": "Travel & holidays", "groups": [{"id": "travel-1", "name": "Lên kế hoạch chuyến đi", "en": "Planning a trip", "lv": "B1", "words": [{"w": "destination", "ipa": "/ˌdestɪˈneɪʃn/", "type": "noun", "vi": "điểm đến", "ex": "Da Nang is a popular holiday destination.", "gap": "destination", "exVi": "Đà Nẵng là điểm đến du lịch được yêu thích.", "lv": "B1", "img": "📍"}, {"w": "luggage", "ipa": "/ˈlʌɡɪdʒ/", "type": "noun", "vi": "hành lý", "ex": "Please don't leave your luggage unattended.", "gap": "luggage", "exVi": "Xin đừng để hành lý của bạn không có người trông.", "lv": "B1", "img": "🧳"}, {"w": "book", "ipa": "/bʊk/", "type": "verb", "vi": "đặt (vé, phòng)", "ex": "I booked a hotel room for two nights.", "gap": "booked", "exVi": "Tôi đã đặt một phòng khách sạn hai đêm.", "lv": "B1", "img": "🏨"}, {"w": "sightseeing", "ipa": "/ˈsaɪtsiːɪŋ/", "type": "noun", "vi": "việc tham quan", "ex": "We spent the whole day sightseeing in Hue.", "gap": "sightseeing", "exVi": "Chúng tôi dành cả ngày tham quan Huế.", "lv": "B1", "img": "📸"}, {"w": "pack your bags", "ipa": "/ˌpæk jɔː ˈbæɡz/", "type": "collocation", "vi": "đóng gói hành lý", "ex": "Don't forget to pack your bags tonight.", "gap": "pack your bags", "exVi": "Đừng quên xếp đồ vào vali tối nay nhé.", "lv": "B1", "img": "🎒"}, {"w": "passport", "ipa": "/ˈpɑːspɔːt/", "type": "noun", "vi": "hộ chiếu", "ex": "Make sure your passport is still valid.", "gap": "passport", "exVi": "Hãy chắc chắn hộ chiếu của bạn còn hạn.", "lv": "B1", "img": "🛂"}, {"w": "return ticket", "ipa": "/rɪˌtɜːn ˈtɪkɪt/", "type": "noun", "vi": "vé khứ hồi", "ex": "A return ticket to Hanoi costs about two million dong.", "gap": "return ticket", "exVi": "Vé khứ hồi đi Hà Nội giá khoảng hai triệu đồng.", "lv": "B1", "img": "🎟️"}, {"w": "look forward to", "ipa": "/ˌlʊk ˈfɔːwəd tə/", "type": "phrasal verb", "vi": "mong chờ", "ex": "We're really looking forward to our trip to Phu Quoc.", "gap": "looking forward to", "exVi": "Chúng tôi rất mong chờ chuyến đi Phú Quốc.", "lv": "B1", "img": "😍"}, {"w": "abroad", "ipa": "/əˈbrɔːd/", "type": "adverb", "vi": "ở nước ngoài", "ex": "She has never travelled abroad before.", "gap": "abroad", "exVi": "Cô ấy chưa từng đi nước ngoài.", "lv": "B1", "img": "🌍"}]}, {"id": "travel-2", "name": "Sân bay & đi lại", "en": "Airports & getting around", "lv": "B1", "words": [{"w": "delay", "ipa": "/dɪˈleɪ/", "type": "verb", "vi": "làm chậm trễ", "ex": "Our flight was delayed by three hours.", "gap": "delayed", "exVi": "Chuyến bay của chúng tôi bị hoãn ba tiếng.", "lv": "B1", "img": "⏳"}, {"w": "check in", "ipa": "/ˌtʃek ˈɪn/", "type": "phrasal verb", "vi": "làm thủ tục", "ex": "We need to check in two hours before the flight.", "gap": "check in", "exVi": "Chúng ta cần làm thủ tục hai tiếng trước giờ bay.", "lv": "B1", "img": "🛄"}, {"w": "take off", "ipa": "/ˌteɪk ˈɒf/", "type": "phrasal verb", "vi": "cất cánh", "ex": "The plane took off on time despite the rain.", "gap": "took off", "exVi": "Máy bay cất cánh đúng giờ dù trời mưa.", "lv": "B1", "img": "🛫"}, {"w": "miss a flight", "ipa": "/ˌmɪs ə ˈflaɪt/", "type": "collocation", "vi": "lỡ chuyến bay", "ex": "Hurry up or we'll miss our flight!", "gap": "miss our flight", "exVi": "Nhanh lên kẻo chúng ta lỡ chuyến bay!", "lv": "B1", "img": "🏃"}, {"w": "boarding pass", "ipa": "/ˈbɔːdɪŋ pɑːs/", "type": "noun", "vi": "thẻ lên máy bay", "ex": "Please show your boarding pass at the gate.", "gap": "boarding pass", "exVi": "Vui lòng xuất trình thẻ lên máy bay tại cửa.", "lv": "B1", "img": "🎫"}, {"w": "get on", "ipa": "/ˌɡet ˈɒn/", "type": "phrasal verb", "vi": "lên (xe, tàu)", "ex": "We got on the wrong bus by mistake.", "gap": "got on", "exVi": "Chúng tôi lên nhầm xe buýt.", "lv": "B1", "img": "🚌"}, {"w": "crowded", "ipa": "/ˈkraʊdɪd/", "type": "adjective", "vi": "đông đúc", "ex": "The train was so crowded that we had to stand.", "gap": "crowded", "exVi": "Tàu đông đến mức chúng tôi phải đứng.", "lv": "B1", "img": "🚇"}, {"w": "catch a train", "ipa": "/ˌkætʃ ə ˈtreɪn/", "type": "collocation", "vi": "bắt tàu", "ex": "We need to catch a train at six tomorrow.", "gap": "catch a train", "exVi": "Sáng mai chúng ta cần bắt chuyến tàu lúc sáu giờ.", "lv": "B1", "img": "🚆"}, {"w": "departure", "ipa": "/dɪˈpɑːtʃə(r)/", "type": "noun", "vi": "sự khởi hành", "ex": "Departure is at nine o'clock from Gate 12.", "gap": "Departure", "exVi": "Giờ khởi hành là chín giờ tại cửa số 12.", "lv": "B1", "img": "🕘"}]}, {"id": "travel-3", "name": "Chỗ ở & hành trình", "en": "Accommodation & itineraries", "lv": "B2", "words": [{"w": "itinerary", "ipa": "/aɪˈtɪnərəri/", "type": "noun", "vi": "lịch trình chuyến đi", "ex": "Our itinerary includes three cities in Japan.", "gap": "itinerary", "exVi": "Lịch trình của chúng tôi gồm ba thành phố ở Nhật.", "lv": "B2", "img": "🗺️"}, {"w": "accommodation", "ipa": "/əˌkɒməˈdeɪʃn/", "type": "noun", "vi": "chỗ ở", "ex": "Accommodation is very expensive in the summer.", "gap": "Accommodation", "exVi": "Chỗ ở rất đắt vào mùa hè.", "lv": "B2", "img": "🛏️"}, {"w": "off the beaten track", "ipa": "/ɒf ðə ˌbiːtn ˈtræk/", "type": "idiom", "vi": "nơi hẻo lánh, ít khách", "ex": "We prefer villages off the beaten track.", "gap": "off the beaten track", "exVi": "Chúng tôi thích những ngôi làng hẻo lánh, ít khách du lịch.", "lv": "B2", "img": "🏞️"}, {"w": "jet lag", "ipa": "/ˈdʒet læɡ/", "type": "noun", "vi": "mệt do lệch múi giờ", "ex": "I had terrible jet lag after flying to London.", "gap": "jet lag", "exVi": "Tôi bị lệch múi giờ nặng sau khi bay sang London.", "lv": "B2", "img": "😴"}, {"w": "set off", "ipa": "/ˌset ˈɒf/", "type": "phrasal verb", "vi": "khởi hành, lên đường", "ex": "We set off early to avoid the traffic.", "gap": "set off", "exVi": "Chúng tôi khởi hành sớm để tránh tắc đường.", "lv": "B2", "img": "🌅"}, {"w": "self-catering", "ipa": "/ˌself ˈkeɪtərɪŋ/", "type": "adjective", "vi": "tự nấu ăn (chỗ ở)", "ex": "We rented a self-catering apartment near the beach.", "gap": "self-catering", "exVi": "Chúng tôi thuê một căn hộ tự nấu ăn gần biển.", "lv": "B2", "img": "🍳"}, {"w": "make a reservation", "ipa": "/ˌmeɪk ə ˌrezəˈveɪʃn/", "type": "collocation", "vi": "đặt chỗ trước", "ex": "I'd like to make a reservation for four people.", "gap": "make a reservation", "exVi": "Tôi muốn đặt chỗ trước cho bốn người.", "lv": "B2", "img": "📞"}, {"w": "breathtaking", "ipa": "/ˈbreθteɪkɪŋ/", "type": "adjective", "vi": "đẹp ngoạn mục", "ex": "The view from the mountain was breathtaking.", "gap": "breathtaking", "exVi": "Cảnh nhìn từ trên núi đẹp ngoạn mục.", "lv": "B2", "img": "🌄"}, {"w": "travel light", "ipa": "/ˌtrævl ˈlaɪt/", "type": "collocation", "vi": "mang ít đồ", "ex": "I always travel light with just a backpack.", "gap": "travel light", "exVi": "Tôi luôn đi gọn nhẹ chỉ với một chiếc ba lô.", "lv": "B2", "img": "🪶"}, {"w": "get away", "ipa": "/ˌɡet əˈweɪ/", "type": "phrasal verb", "vi": "đi nghỉ, thoát khỏi", "ex": "We need to get away from the city for a few days.", "gap": "get away", "exVi": "Chúng tôi cần rời thành phố đi nghỉ vài ngày.", "lv": "B2", "img": "🌴"}]}, {"id": "travel-4", "name": "Rắc rối & chi phí", "en": "Travel problems & costs", "lv": "B2", "words": [{"w": "get lost", "ipa": "/ˌɡet ˈlɒst/", "type": "collocation", "vi": "bị lạc", "ex": "We got lost in the narrow streets of Hoi An.", "gap": "got lost", "exVi": "Chúng tôi bị lạc trong những con phố hẹp ở Hội An.", "lv": "B2", "img": "🧭"}, {"w": "rip off", "ipa": "/ˌrɪp ˈɒf/", "type": "phrasal verb", "vi": "chặt chém, lừa giá", "ex": "We got ripped off by a taxi driver at the airport.", "gap": "ripped off", "exVi": "Chúng tôi bị một tài xế taxi ở sân bay chặt chém.", "lv": "B2", "img": "💸"}, {"w": "tourist trap", "ipa": "/ˈtʊərɪst træp/", "type": "noun", "vi": "chỗ chặt chém du khách", "ex": "That restaurant is a tourist trap with terrible food.", "gap": "tourist trap", "exVi": "Nhà hàng đó là chỗ chặt chém du khách, đồ ăn lại dở.", "lv": "B2", "img": "🪤"}, {"w": "cancellation", "ipa": "/ˌkænsəˈleɪʃn/", "type": "noun", "vi": "sự hủy bỏ", "ex": "There is a fee for late cancellation.", "gap": "cancellation", "exVi": "Hủy muộn sẽ bị tính phí.", "lv": "B2", "img": "❌"}, {"w": "travel insurance", "ipa": "/ˈtrævl ɪnˌʃʊərəns/", "type": "noun", "vi": "bảo hiểm du lịch", "ex": "Never go abroad without travel insurance.", "gap": "travel insurance", "exVi": "Đừng bao giờ ra nước ngoài mà không có bảo hiểm du lịch.", "lv": "B2", "img": "🛡️"}, {"w": "exchange money", "ipa": "/ɪksˌtʃeɪndʒ ˈmʌni/", "type": "collocation", "vi": "đổi tiền", "ex": "You can exchange money at the airport.", "gap": "exchange money", "exVi": "Bạn có thể đổi tiền ở sân bay.", "lv": "B2", "img": "💱"}, {"w": "stop over", "ipa": "/ˌstɒp ˈəʊvə(r)/", "type": "phrasal verb", "vi": "dừng chân quá cảnh", "ex": "We stopped over in Singapore for two nights.", "gap": "stopped over", "exVi": "Chúng tôi dừng chân ở Singapore hai đêm.", "lv": "B2", "img": "🛬"}, {"w": "hit the road", "ipa": "/ˌhɪt ðə ˈrəʊd/", "type": "idiom", "vi": "lên đường", "ex": "It's getting late, so let's hit the road.", "gap": "hit the road", "exVi": "Muộn rồi, chúng ta lên đường thôi.", "lv": "B2", "img": "🚗"}, {"w": "pick up", "ipa": "/ˌpɪk ˈʌp/", "type": "phrasal verb", "vi": "đón (người)", "ex": "The shuttle bus picks up guests outside the hotel.", "gap": "picks up", "exVi": "Xe đưa đón đón khách ở ngoài khách sạn.", "lv": "B2", "img": "🚐"}, {"w": "overbooked", "ipa": "/ˌəʊvəˈbʊkt/", "type": "adjective", "vi": "bị đặt quá số chỗ", "ex": "The flight was overbooked, so we took the next one.", "gap": "overbooked", "exVi": "Chuyến bay bị bán quá số chỗ nên chúng tôi đi chuyến sau.", "lv": "B2", "img": "😤"}]}, {"id": "travel-5", "name": "Du lịch bền vững & trải nghiệm", "en": "Sustainable & immersive travel", "lv": "C1", "words": [{"w": "wanderlust", "ipa": "/ˈwɒndəlʌst/", "type": "noun", "vi": "khao khát xê dịch", "ex": "Her wanderlust has taken her to forty countries.", "gap": "wanderlust", "exVi": "Niềm đam mê xê dịch đã đưa cô ấy đến bốn mươi quốc gia.", "lv": "C1", "img": "🌏"}, {"w": "immerse yourself (in)", "ipa": "/ɪˈmɜːs jɔːˌself ɪn/", "type": "verb", "vi": "đắm mình vào", "ex": "Travelling lets you immerse yourself in a new culture.", "gap": "immerse yourself in", "exVi": "Du lịch giúp bạn đắm mình vào một nền văn hóa mới.", "lv": "C1", "img": "🤿"}, {"w": "overtourism", "ipa": "/ˌəʊvəˈtʊərɪzəm/", "type": "noun", "vi": "du lịch quá tải", "ex": "Venice has suffered from overtourism for years.", "gap": "overtourism", "exVi": "Venice đã chịu cảnh du lịch quá tải nhiều năm nay.", "lv": "C1", "img": "👥"}, {"w": "sustainable tourism", "ipa": "/səˌsteɪnəbl ˈtʊərɪzəm/", "type": "collocation", "vi": "du lịch bền vững", "ex": "Sustainable tourism helps protect local communities.", "gap": "Sustainable tourism", "exVi": "Du lịch bền vững giúp bảo vệ cộng đồng địa phương.", "lv": "C1", "img": "🌱"}, {"w": "soak up", "ipa": "/ˌsəʊk ˈʌp/", "type": "phrasal verb", "vi": "tận hưởng, thấm đẫm", "ex": "We sat in the square, soaking up the atmosphere.", "gap": "soaking up", "exVi": "Chúng tôi ngồi ở quảng trường, tận hưởng bầu không khí.", "lv": "C1", "img": "🌞"}, {"w": "picturesque", "ipa": "/ˌpɪktʃəˈresk/", "type": "adjective", "vi": "đẹp như tranh", "ex": "We stayed in a picturesque village in the Alps.", "gap": "picturesque", "exVi": "Chúng tôi ở trong một ngôi làng đẹp như tranh trên dãy Alps.", "lv": "C1", "img": "🏡"}, {"w": "the trip of a lifetime", "ipa": "/ðə ˌtrɪp əv ə ˈlaɪftaɪm/", "type": "collocation", "vi": "chuyến đi để đời", "ex": "Our safari in Kenya was the trip of a lifetime.", "gap": "the trip of a lifetime", "exVi": "Chuyến safari ở Kenya là chuyến đi để đời của chúng tôi.", "lv": "C1", "img": "🦁"}, {"w": "venture", "ipa": "/ˈventʃə(r)/", "type": "verb", "vi": "mạo hiểm đi tới", "ex": "Few tourists venture beyond the old town.", "gap": "venture", "exVi": "Ít du khách dám đi xa hơn khu phố cổ.", "lv": "C1", "img": "🧗"}, {"w": "unspoilt", "ipa": "/ˌʌnˈspɔɪlt/", "type": "adjective", "vi": "còn hoang sơ", "ex": "The island has unspoilt beaches and clear water.", "gap": "unspoilt", "exVi": "Hòn đảo có những bãi biển hoang sơ và nước trong vắt.", "lv": "C1", "img": "🐚"}, {"w": "catch the travel bug", "ipa": "/ˌkætʃ ðə ˈtrævl bʌɡ/", "type": "idiom", "vi": "mê xê dịch", "ex": "She caught the travel bug after a year in Spain.", "gap": "caught the travel bug", "exVi": "Cô ấy mê xê dịch sau một năm ở Tây Ban Nha.", "lv": "C1", "img": "🐞"}]}]}, {"id": "health", "name": "Sức khỏe", "en": "Health & fitness", "groups": [{"id": "health-1", "name": "Ốm đau & khám bệnh", "en": "Illness & seeing a doctor", "lv": "B1", "words": [{"w": "symptom", "ipa": "/ˈsɪmptəm/", "type": "noun", "vi": "triệu chứng", "ex": "A high temperature is a common symptom of flu.", "gap": "symptom", "exVi": "Sốt cao là một triệu chứng phổ biến của bệnh cúm.", "img": "📋", "lv": "B1"}, {"w": "injury", "ipa": "/ˈɪndʒəri/", "type": "noun", "vi": "chấn thương", "ex": "He missed the match because of a knee injury.", "gap": "injury", "exVi": "Anh ấy lỡ trận đấu vì chấn thương đầu gối.", "img": "🩹", "lv": "B1"}, {"w": "fever", "ipa": "/ˈfiːvə(r)/", "type": "noun", "vi": "cơn sốt", "ex": "The baby has had a fever since last night.", "gap": "fever", "exVi": "Em bé bị sốt từ tối qua.", "img": "🤒", "lv": "B1"}, {"w": "prescription", "ipa": "/prɪˈskrɪpʃn/", "type": "noun", "vi": "đơn thuốc", "ex": "The doctor gave me a prescription for antibiotics.", "gap": "prescription", "exVi": "Bác sĩ kê cho tôi đơn thuốc kháng sinh.", "img": "📝", "lv": "B1"}, {"w": "recover", "ipa": "/rɪˈkʌvə(r)/", "type": "verb", "vi": "hồi phục", "ex": "It took him a week to recover from the cold.", "gap": "recover", "exVi": "Anh ấy mất một tuần để hồi phục sau cơn cảm lạnh.", "img": "🌱", "lv": "B1"}, {"w": "sore", "ipa": "/sɔː(r)/", "type": "adjective", "vi": "đau, rát", "ex": "I have a sore throat and a runny nose.", "gap": "sore", "exVi": "Tôi bị đau họng và sổ mũi.", "img": "😖", "lv": "B1"}, {"w": "catch a cold", "ipa": "/ˌkætʃ ə ˈkəʊld/", "type": "collocation", "vi": "bị cảm lạnh", "ex": "I caught a cold after walking in the rain.", "gap": "caught a cold", "exVi": "Tôi bị cảm lạnh sau khi đi bộ dưới mưa.", "img": "🤧", "lv": "B1"}, {"w": "make an appointment", "ipa": "/ˌmeɪk ən əˈpɔɪntmənt/", "type": "collocation", "vi": "đặt lịch hẹn", "ex": "I need to make an appointment with the dentist.", "gap": "make an appointment", "exVi": "Tôi cần đặt lịch hẹn với nha sĩ.", "img": "📅", "lv": "B1"}, {"w": "throw up", "ipa": "/ˌθrəʊ ˈʌp/", "type": "phrasal verb", "vi": "nôn, ói", "ex": "The boy threw up after eating too many sweets.", "gap": "threw up", "exVi": "Cậu bé bị nôn sau khi ăn quá nhiều kẹo.", "img": "🤮", "lv": "B1"}]}, {"id": "health-2", "name": "Thói quen lành mạnh", "en": "Healthy habits", "lv": "B1", "words": [{"w": "diet", "ipa": "/ˈdaɪət/", "type": "noun", "vi": "chế độ ăn uống", "ex": "A balanced diet keeps you healthy and full of energy.", "gap": "diet", "exVi": "Chế độ ăn cân bằng giúp bạn khỏe mạnh và tràn đầy năng lượng.", "img": "🥗", "lv": "B1"}, {"w": "junk food", "ipa": "/ˈdʒʌŋk fuːd/", "type": "noun", "vi": "đồ ăn vặt không lành mạnh", "ex": "Try to eat less junk food and more fruit.", "gap": "junk food", "exVi": "Hãy cố ăn ít đồ ăn vặt và nhiều trái cây hơn.", "img": "🍟", "lv": "B1"}, {"w": "exercise", "ipa": "/ˈeksəsaɪz/", "type": "verb", "vi": "tập thể dục", "ex": "Try to exercise for at least thirty minutes a day.", "gap": "exercise", "exVi": "Hãy cố tập thể dục ít nhất ba mươi phút mỗi ngày.", "img": "🚴", "lv": "B1"}, {"w": "overweight", "ipa": "/ˌəʊvəˈweɪt/", "type": "adjective", "vi": "thừa cân", "ex": "Being overweight can lead to heart problems.", "gap": "overweight", "exVi": "Thừa cân có thể dẫn đến các bệnh về tim.", "img": "🍔", "lv": "B1"}, {"w": "regularly", "ipa": "/ˈreɡjələli/", "type": "adverb", "vi": "thường xuyên, đều đặn", "ex": "People who exercise regularly tend to live longer.", "gap": "regularly", "exVi": "Những người tập thể dục đều đặn thường sống lâu hơn.", "img": "🔁", "lv": "B1"}, {"w": "work out", "ipa": "/ˌwɜːk ˈaʊt/", "type": "phrasal verb", "vi": "tập luyện thể thao", "ex": "I work out at the gym three times a week.", "gap": "work out", "exVi": "Tôi tập ở phòng gym ba lần một tuần.", "img": "💪", "lv": "B1"}, {"w": "cut down on", "ipa": "/ˌkʌt ˈdaʊn ɒn/", "type": "phrasal verb", "vi": "cắt giảm", "ex": "My doctor told me to cut down on sugar.", "gap": "cut down on", "exVi": "Bác sĩ bảo tôi cắt giảm đường.", "img": "🍬", "lv": "B1"}, {"w": "warm up", "ipa": "/ˌwɔːm ˈʌp/", "type": "phrasal verb", "vi": "khởi động", "ex": "Always warm up before you go for a run.", "gap": "warm up", "exVi": "Luôn khởi động trước khi đi chạy bộ.", "img": "🤸", "lv": "B1"}, {"w": "keep fit", "ipa": "/ˌkiːp ˈfɪt/", "type": "collocation", "vi": "giữ dáng, giữ sức khỏe", "ex": "She goes swimming every morning to keep fit.", "gap": "keep fit", "exVi": "Cô ấy đi bơi mỗi sáng để giữ dáng.", "img": "🏊", "lv": "B1"}, {"w": "get enough sleep", "ipa": "/ˌɡet ɪˌnʌf ˈsliːp/", "type": "collocation", "vi": "ngủ đủ giấc", "ex": "Many teenagers don't get enough sleep on school nights.", "gap": "get enough sleep", "exVi": "Nhiều thanh thiếu niên không ngủ đủ giấc vào những tối trước ngày đi học.", "img": "😴", "lv": "B1"}]}, {"id": "health-3", "name": "Bệnh tật & điều trị", "en": "Illness & treatment", "lv": "B2", "words": [{"w": "chronic", "ipa": "/ˈkrɒnɪk/", "type": "adjective", "vi": "mãn tính", "ex": "She has suffered from chronic back pain for years.", "gap": "chronic", "exVi": "Cô ấy bị đau lưng mãn tính nhiều năm nay.", "img": "🦴", "lv": "B2"}, {"w": "contagious", "ipa": "/kənˈteɪdʒəs/", "type": "adjective", "vi": "dễ lây lan", "ex": "Chickenpox is highly contagious, so stay at home.", "gap": "contagious", "exVi": "Bệnh thủy đậu rất dễ lây, nên hãy ở nhà.", "img": "🦠", "lv": "B2"}, {"w": "side effect", "ipa": "/ˈsaɪd ɪˌfekt/", "type": "noun", "vi": "tác dụng phụ", "ex": "Feeling sleepy is a common side effect of this drug.", "gap": "side effect", "exVi": "Buồn ngủ là tác dụng phụ thường gặp của thuốc này.", "img": "😵", "lv": "B2"}, {"w": "infection", "ipa": "/ɪnˈfekʃn/", "type": "noun", "vi": "sự nhiễm trùng", "ex": "The cut became red and swollen because of an infection.", "gap": "infection", "exVi": "Vết cắt bị đỏ và sưng lên do nhiễm trùng.", "img": "🔬", "lv": "B2"}, {"w": "painkiller", "ipa": "/ˈpeɪnkɪlə(r)/", "type": "noun", "vi": "thuốc giảm đau", "ex": "Take a painkiller if your headache gets worse.", "gap": "painkiller", "exVi": "Hãy uống thuốc giảm đau nếu cơn đau đầu nặng hơn.", "img": "💊", "lv": "B2"}, {"w": "vaccine", "ipa": "/ˈvæksiːn/", "type": "noun", "vi": "vắc-xin", "ex": "All children should receive the vaccine against measles.", "gap": "vaccine", "exVi": "Tất cả trẻ em nên được tiêm vắc-xin phòng sởi.", "img": "💉", "lv": "B2"}, {"w": "come down with", "ipa": "/ˌkʌm ˈdaʊn wɪð/", "type": "phrasal verb", "vi": "bị mắc (bệnh nhẹ)", "ex": "I think I'm coming down with the flu.", "gap": "coming down with", "exVi": "Tôi nghĩ mình sắp bị cúm rồi.", "img": "🤒", "lv": "B2"}, {"w": "undergo surgery", "ipa": "/ʌndəˌɡəʊ ˈsɜːdʒəri/", "type": "collocation", "vi": "trải qua phẫu thuật", "ex": "My grandfather had to undergo surgery on his heart.", "gap": "undergo surgery", "exVi": "Ông tôi đã phải phẫu thuật tim.", "img": "🏥", "lv": "B2"}, {"w": "under the weather", "ipa": "/ˌʌndə ðə ˈweðə(r)/", "type": "idiom", "vi": "hơi mệt, không khỏe", "ex": "I'm feeling a bit under the weather today.", "gap": "under the weather", "exVi": "Hôm nay tôi thấy hơi mệt trong người.", "img": "☔", "lv": "B2"}]}, {"id": "health-4", "name": "Sức khỏe tinh thần", "en": "Mental health & wellbeing", "lv": "B2", "words": [{"w": "wellbeing", "ipa": "/ˌwelˈbiːɪŋ/", "type": "noun", "vi": "sức khỏe và sự an lạc", "ex": "Regular exercise improves both physical and mental wellbeing.", "gap": "wellbeing", "exVi": "Tập thể dục đều đặn cải thiện cả sức khỏe thể chất lẫn tinh thần.", "img": "🌈", "lv": "B2"}, {"w": "anxiety", "ipa": "/æŋˈzaɪəti/", "type": "noun", "vi": "sự lo âu", "ex": "Many students suffer from anxiety before exams.", "gap": "anxiety", "exVi": "Nhiều học sinh bị lo âu trước kỳ thi.", "img": "😰", "lv": "B2"}, {"w": "sedentary", "ipa": "/ˈsedntri/", "type": "adjective", "vi": "ít vận động", "ex": "A sedentary lifestyle increases the risk of heart disease.", "gap": "sedentary", "exVi": "Lối sống ít vận động làm tăng nguy cơ mắc bệnh tim.", "img": "📺", "lv": "B2"}, {"w": "cope", "ipa": "/kəʊp/", "type": "verb", "vi": "đương đầu, xoay xở", "ex": "She found it hard to cope with the pressure at work.", "gap": "cope", "exVi": "Cô ấy thấy khó đương đầu với áp lực công việc.", "img": "🤹", "lv": "B2"}, {"w": "unwind", "ipa": "/ʌnˈwaɪnd/", "type": "verb", "vi": "thư giãn", "ex": "I like to unwind with a good book after work.", "gap": "unwind", "exVi": "Tôi thích thư giãn với một cuốn sách hay sau giờ làm.", "img": "📖", "lv": "B2"}, {"w": "burn out", "ipa": "/ˌbɜːn ˈaʊt/", "type": "phrasal verb", "vi": "kiệt sức", "ex": "Nurses who work long shifts often burn out quickly.", "gap": "burn out", "exVi": "Các y tá làm ca dài thường nhanh chóng kiệt sức.", "img": "🔥", "lv": "B2"}, {"w": "take up", "ipa": "/ˌteɪk ˈʌp/", "type": "phrasal verb", "vi": "bắt đầu (một thú vui)", "ex": "I've decided to take up yoga to reduce stress.", "gap": "take up", "exVi": "Tôi đã quyết định bắt đầu tập yoga để giảm căng thẳng.", "img": "🧘", "lv": "B2"}, {"w": "mental health", "ipa": "/ˌmentl ˈhelθ/", "type": "collocation", "vi": "sức khỏe tinh thần", "ex": "Talking to friends is good for your mental health.", "gap": "mental health", "exVi": "Trò chuyện với bạn bè rất tốt cho sức khỏe tinh thần.", "img": "🧠", "lv": "B2"}, {"w": "work-life balance", "ipa": "/ˌwɜːk ˈlaɪf ˌbæləns/", "type": "collocation", "vi": "cân bằng công việc – cuộc sống", "ex": "A healthy work-life balance helps to prevent stress.", "gap": "work-life balance", "exVi": "Cân bằng tốt giữa công việc và cuộc sống giúp phòng ngừa căng thẳng.", "img": "🏡", "lv": "B2"}, {"w": "on edge", "ipa": "/ɒn ˈedʒ/", "type": "idiom", "vi": "bồn chồn, căng thẳng", "ex": "She has been on edge all week waiting for the results.", "gap": "on edge", "exVi": "Cô ấy bồn chồn cả tuần chờ kết quả.", "img": "😬", "lv": "B2"}]}, {"id": "health-5", "name": "Y học chuyên sâu", "en": "Medicine in depth", "lv": "C1", "words": [{"w": "susceptible (to)", "ipa": "/səˈseptəbl/", "type": "adjective", "vi": "dễ mắc, dễ bị ảnh hưởng", "ex": "Older people are more susceptible to infection in winter.", "gap": "susceptible", "exVi": "Người cao tuổi dễ bị nhiễm bệnh hơn vào mùa đông.", "img": "🧓", "lv": "C1"}, {"w": "detrimental", "ipa": "/ˌdetrɪˈmentl/", "type": "adjective", "vi": "có hại", "ex": "Lack of sleep is detrimental to your health.", "gap": "detrimental", "exVi": "Thiếu ngủ có hại cho sức khỏe của bạn.", "img": "🚫", "lv": "C1"}, {"w": "alleviate", "ipa": "/əˈliːvieɪt/", "type": "verb", "vi": "làm dịu, giảm nhẹ", "ex": "This cream helps alleviate the pain of insect bites.", "gap": "alleviate", "exVi": "Loại kem này giúp làm dịu cơn đau do côn trùng cắn.", "img": "🧴", "lv": "C1"}, {"w": "prognosis", "ipa": "/prɒɡˈnəʊsɪs/", "type": "noun", "vi": "tiên lượng bệnh", "ex": "The doctors say the prognosis is very good.", "gap": "prognosis", "exVi": "Các bác sĩ nói tiên lượng bệnh rất khả quan.", "img": "📈", "lv": "C1"}, {"w": "flare up", "ipa": "/ˌfleər ˈʌp/", "type": "phrasal verb", "vi": "tái phát, bùng lên", "ex": "My eczema tends to flare up in cold weather.", "gap": "flare up", "exVi": "Bệnh chàm của tôi hay tái phát khi trời lạnh.", "img": "🔥", "lv": "C1"}, {"w": "pull through", "ipa": "/ˌpʊl ˈθruː/", "type": "phrasal verb", "vi": "qua khỏi", "ex": "Doctors are confident that she will pull through.", "gap": "pull through", "exVi": "Các bác sĩ tin rằng cô ấy sẽ qua khỏi.", "img": "🙏", "lv": "C1"}, {"w": "boost your immune system", "ipa": "/ˌbuːst jɔːr ɪˈmjuːn ˌsɪstəm/", "type": "collocation", "vi": "tăng cường hệ miễn dịch", "ex": "Vitamin C may help boost your immune system.", "gap": "boost your immune system", "exVi": "Vitamin C có thể giúp tăng cường hệ miễn dịch.", "img": "🍊", "lv": "C1"}, {"w": "take its toll", "ipa": "/ˌteɪk ɪts ˈtəʊl/", "type": "idiom", "vi": "gây tổn hại dần", "ex": "Years of heavy smoking had taken its toll on his lungs.", "gap": "taken its toll", "exVi": "Nhiều năm hút thuốc nặng đã gây tổn hại cho phổi của ông.", "img": "🚬", "lv": "C1"}, {"w": "fit as a fiddle", "ipa": "/ˌfɪt əz ə ˈfɪdl/", "type": "idiom", "vi": "khỏe như vâm", "ex": "My grandmother is eighty but still fit as a fiddle.", "gap": "fit as a fiddle", "exVi": "Bà tôi đã tám mươi tuổi nhưng vẫn khỏe như vâm.", "img": "🎻", "lv": "C1"}]}]}, {"id": "env", "name": "Môi trường", "en": "The environment", "groups": [{"id": "env-1", "name": "Ô nhiễm & rác thải", "en": "Pollution & waste", "lv": "B1", "words": [{"w": "pollution", "ipa": "/pəˈluːʃn/", "type": "noun", "vi": "sự ô nhiễm", "ex": "Air pollution is a serious problem in big cities.", "gap": "pollution", "exVi": "Ô nhiễm không khí là vấn đề nghiêm trọng ở các thành phố lớn.", "img": "🏭", "lv": "B1"}, {"w": "waste", "ipa": "/weɪst/", "type": "noun", "vi": "rác thải; sự lãng phí", "ex": "Restaurants produce a lot of food waste every day.", "gap": "waste", "exVi": "Các nhà hàng thải ra rất nhiều rác thực phẩm mỗi ngày.", "img": "🚮", "lv": "B1"}, {"w": "litter", "ipa": "/ˈlɪtə(r)/", "type": "noun", "vi": "rác vứt bừa bãi", "ex": "The beach was covered in litter after the festival.", "gap": "litter", "exVi": "Bãi biển ngập rác sau lễ hội.", "img": "🥤", "lv": "B1"}, {"w": "recycle", "ipa": "/ˌriːˈsaɪkl/", "type": "verb", "vi": "tái chế", "ex": "We recycle plastic bottles, glass and paper.", "gap": "recycle", "exVi": "Chúng tôi tái chế chai nhựa, thủy tinh và giấy.", "img": "♻️", "lv": "B1"}, {"w": "reuse", "ipa": "/ˌriːˈjuːz/", "type": "verb", "vi": "tái sử dụng", "ex": "You can reuse glass jars to store food.", "gap": "reuse", "exVi": "Bạn có thể tái sử dụng lọ thủy tinh để đựng thức ăn.", "img": "🔄", "lv": "B1"}, {"w": "harmful", "ipa": "/ˈhɑːmfl/", "type": "adjective", "vi": "có hại", "ex": "Smoke from factories is harmful to our health.", "gap": "harmful", "exVi": "Khói từ các nhà máy có hại cho sức khỏe của chúng ta.", "img": "😷", "lv": "B1"}, {"w": "throw away", "ipa": "/ˌθrəʊ əˈweɪ/", "type": "phrasal verb", "vi": "vứt đi", "ex": "Don't throw away old clothes; give them to charity.", "gap": "throw away", "exVi": "Đừng vứt quần áo cũ đi; hãy tặng cho từ thiện.", "img": "👕", "lv": "B1"}, {"w": "clean up", "ipa": "/ˌkliːn ˈʌp/", "type": "phrasal verb", "vi": "dọn sạch", "ex": "Volunteers helped clean up the river last weekend.", "gap": "clean up", "exVi": "Các tình nguyện viên đã giúp dọn sạch dòng sông cuối tuần trước.", "img": "🧹", "lv": "B1"}, {"w": "plastic bag", "ipa": "/ˌplæstɪk ˈbæɡ/", "type": "collocation", "vi": "túi ni-lông", "ex": "Many shops now charge for every plastic bag.", "gap": "plastic bag", "exVi": "Nhiều cửa hàng giờ tính phí cho mỗi túi ni-lông.", "img": "👜", "lv": "B1"}]}, {"id": "env-2", "name": "Thiên nhiên & khí hậu", "en": "Nature & climate", "lv": "B1", "words": [{"w": "climate", "ipa": "/ˈklaɪmət/", "type": "noun", "vi": "khí hậu", "ex": "The climate is getting warmer every year.", "gap": "climate", "exVi": "Khí hậu đang ấm dần lên mỗi năm.", "img": "🌍", "lv": "B1"}, {"w": "wildlife", "ipa": "/ˈwaɪldlaɪf/", "type": "noun", "vi": "động vật hoang dã", "ex": "The national park is home to a lot of wildlife.", "gap": "wildlife", "exVi": "Vườn quốc gia là nơi sinh sống của nhiều động vật hoang dã.", "img": "🦌", "lv": "B1"}, {"w": "flood", "ipa": "/flʌd/", "type": "noun", "vi": "lũ lụt", "ex": "Heavy rain caused floods in the north of the country.", "gap": "floods", "exVi": "Mưa lớn gây ra lũ lụt ở miền bắc đất nước.", "img": "🌊", "lv": "B1"}, {"w": "protect", "ipa": "/prəˈtekt/", "type": "verb", "vi": "bảo vệ", "ex": "We must protect forests and the animals that live there.", "gap": "protect", "exVi": "Chúng ta phải bảo vệ rừng và các loài động vật sống ở đó.", "img": "🌳", "lv": "B1"}, {"w": "natural", "ipa": "/ˈnætʃrəl/", "type": "adjective", "vi": "tự nhiên", "ex": "Forests are an important natural resource.", "gap": "natural", "exVi": "Rừng là một nguồn tài nguyên thiên nhiên quan trọng.", "img": "🍃", "lv": "B1"}, {"w": "turn off", "ipa": "/ˌtɜːn ˈɒf/", "type": "phrasal verb", "vi": "tắt", "ex": "Turn off the lights when you leave the room.", "gap": "Turn off", "exVi": "Hãy tắt đèn khi bạn ra khỏi phòng.", "img": "💡", "lv": "B1"}, {"w": "run out of", "ipa": "/ˌrʌn ˈaʊt əv/", "type": "phrasal verb", "vi": "cạn kiệt, hết", "ex": "One day we might run out of clean water.", "gap": "run out of", "exVi": "Một ngày nào đó chúng ta có thể cạn kiệt nước sạch.", "img": "🚰", "lv": "B1"}, {"w": "global warming", "ipa": "/ˌɡləʊbl ˈwɔːmɪŋ/", "type": "collocation", "vi": "sự nóng lên toàn cầu", "ex": "Global warming is causing sea levels to rise.", "gap": "Global warming", "exVi": "Sự nóng lên toàn cầu đang khiến mực nước biển dâng cao.", "img": "🥵", "lv": "B1"}, {"w": "save energy", "ipa": "/ˌseɪv ˈenədʒi/", "type": "collocation", "vi": "tiết kiệm năng lượng", "ex": "Using LED bulbs is a simple way to save energy.", "gap": "save energy", "exVi": "Dùng bóng đèn LED là cách đơn giản để tiết kiệm năng lượng.", "img": "🔋", "lv": "B1"}]}, {"id": "env-3", "name": "Năng lượng & tài nguyên", "en": "Energy & resources", "lv": "B2", "words": [{"w": "emissions", "ipa": "/iˈmɪʃnz/", "type": "noun", "vi": "khí thải", "ex": "Cars are a major source of carbon emissions.", "gap": "emissions", "exVi": "Ô tô là nguồn khí thải carbon chính.", "img": "🚗", "lv": "B2"}, {"w": "consumption", "ipa": "/kənˈsʌmpʃn/", "type": "noun", "vi": "sự tiêu thụ", "ex": "Energy consumption rises sharply during the summer months.", "gap": "consumption", "exVi": "Mức tiêu thụ năng lượng tăng mạnh trong những tháng hè.", "img": "📊", "lv": "B2"}, {"w": "wind turbine", "ipa": "/ˈwɪnd ˌtɜːbaɪn/", "type": "noun", "vi": "tua-bin gió", "ex": "A huge wind turbine was built on the hill.", "gap": "wind turbine", "exVi": "Một tua-bin gió khổng lồ đã được xây trên đồi.", "img": "💨", "lv": "B2"}, {"w": "renewable", "ipa": "/rɪˈnjuːəbl/", "type": "adjective", "vi": "có thể tái tạo", "ex": "Solar power is a renewable source of energy.", "gap": "renewable", "exVi": "Năng lượng mặt trời là nguồn năng lượng tái tạo.", "img": "🌞", "lv": "B2"}, {"w": "sustainable", "ipa": "/səˈsteɪnəbl/", "type": "adjective", "vi": "bền vững", "ex": "Farmers need more sustainable ways of growing food.", "gap": "sustainable", "exVi": "Nông dân cần những cách trồng trọt bền vững hơn.", "img": "🌾", "lv": "B2"}, {"w": "conserve", "ipa": "/kənˈsɜːv/", "type": "verb", "vi": "bảo tồn, tiết kiệm", "ex": "We should conserve water during the dry season.", "gap": "conserve", "exVi": "Chúng ta nên tiết kiệm nước trong mùa khô.", "img": "💧", "lv": "B2"}, {"w": "switch to", "ipa": "/ˈswɪtʃ tə/", "type": "phrasal verb", "vi": "chuyển sang", "ex": "Many families are switching to electric cars.", "gap": "switching to", "exVi": "Nhiều gia đình đang chuyển sang dùng ô tô điện.", "img": "🔌", "lv": "B2"}, {"w": "phase out", "ipa": "/ˌfeɪz ˈaʊt/", "type": "phrasal verb", "vi": "loại bỏ dần", "ex": "The government plans to phase out coal power by 2035.", "gap": "phase out", "exVi": "Chính phủ có kế hoạch loại bỏ dần điện than trước năm 2035.", "img": "🪨", "lv": "B2"}, {"w": "fossil fuels", "ipa": "/ˌfɒsl ˈfjuːəlz/", "type": "collocation", "vi": "nhiên liệu hóa thạch", "ex": "Most of our electricity still comes from fossil fuels.", "gap": "fossil fuels", "exVi": "Phần lớn điện năng của chúng ta vẫn đến từ nhiên liệu hóa thạch.", "img": "⛽", "lv": "B2"}, {"w": "carbon footprint", "ipa": "/ˌkɑːbən ˈfʊtprɪnt/", "type": "collocation", "vi": "dấu chân carbon", "ex": "Flying less is a good way to reduce your carbon footprint.", "gap": "carbon footprint", "exVi": "Đi máy bay ít hơn là cách tốt để giảm dấu chân carbon.", "img": "👣", "lv": "B2"}]}, {"id": "env-4", "name": "Hiểm họa môi trường", "en": "Environmental threats", "lv": "B2", "words": [{"w": "deforestation", "ipa": "/diːˌfɒrɪˈsteɪʃn/", "type": "noun", "vi": "nạn phá rừng", "ex": "Deforestation destroys the homes of many animals.", "gap": "Deforestation", "exVi": "Nạn phá rừng phá hủy nơi ở của nhiều loài động vật.", "img": "🪓", "lv": "B2"}, {"w": "habitat", "ipa": "/ˈhæbɪtæt/", "type": "noun", "vi": "môi trường sống", "ex": "Pollution is destroying the natural habitat of many birds.", "gap": "habitat", "exVi": "Ô nhiễm đang phá hủy môi trường sống tự nhiên của nhiều loài chim.", "img": "🐦", "lv": "B2"}, {"w": "drought", "ipa": "/draʊt/", "type": "noun", "vi": "hạn hán", "ex": "The long drought ruined the farmers' crops.", "gap": "drought", "exVi": "Đợt hạn hán kéo dài đã làm hỏng mùa màng của nông dân.", "img": "🌵", "lv": "B2"}, {"w": "endangered", "ipa": "/ɪnˈdeɪndʒəd/", "type": "adjective", "vi": "có nguy cơ tuyệt chủng", "ex": "The tiger is an endangered species in Asia.", "gap": "endangered", "exVi": "Hổ là loài có nguy cơ tuyệt chủng ở châu Á.", "img": "🐅", "lv": "B2"}, {"w": "extinct", "ipa": "/ɪkˈstɪŋkt/", "type": "adjective", "vi": "tuyệt chủng", "ex": "Dinosaurs became extinct millions of years ago.", "gap": "extinct", "exVi": "Khủng long đã tuyệt chủng từ hàng triệu năm trước.", "img": "🦖", "lv": "B2"}, {"w": "die out", "ipa": "/ˌdaɪ ˈaʊt/", "type": "phrasal verb", "vi": "chết dần, biến mất", "ex": "Many species could die out by the end of the century.", "gap": "die out", "exVi": "Nhiều loài có thể biến mất vào cuối thế kỷ này.", "img": "🦤", "lv": "B2"}, {"w": "cut down", "ipa": "/ˌkʌt ˈdaʊn/", "type": "phrasal verb", "vi": "chặt hạ", "ex": "Thousands of trees are cut down every single day.", "gap": "cut down", "exVi": "Hàng nghìn cây bị chặt hạ mỗi ngày.", "img": "🌲", "lv": "B2"}, {"w": "natural disaster", "ipa": "/ˌnætʃrəl dɪˈzɑːstə(r)/", "type": "collocation", "vi": "thiên tai", "ex": "Earthquakes and floods are examples of natural disasters.", "gap": "natural disasters", "exVi": "Động đất và lũ lụt là những ví dụ về thiên tai.", "img": "🌋", "lv": "B2"}, {"w": "pose a threat", "ipa": "/ˌpəʊz ə ˈθret/", "type": "collocation", "vi": "gây ra mối đe dọa", "ex": "Rising sea levels pose a threat to coastal cities.", "gap": "pose a threat", "exVi": "Mực nước biển dâng gây ra mối đe dọa cho các thành phố ven biển.", "img": "🌊", "lv": "B2"}, {"w": "the tip of the iceberg", "ipa": "/ðə ˌtɪp əv ði ˈaɪsbɜːɡ/", "type": "idiom", "vi": "bề nổi của vấn đề", "ex": "Plastic in the sea is only the tip of the iceberg.", "gap": "the tip of the iceberg", "exVi": "Rác nhựa trên biển mới chỉ là bề nổi của vấn đề.", "img": "🧊", "lv": "B2"}]}, {"id": "env-5", "name": "Hành động vì khí hậu", "en": "Climate action", "lv": "C1", "words": [{"w": "biodiversity", "ipa": "/ˌbaɪəʊdaɪˈvɜːsəti/", "type": "noun", "vi": "đa dạng sinh học", "ex": "Coral reefs are extremely rich in biodiversity.", "gap": "biodiversity", "exVi": "Các rạn san hô vô cùng phong phú về đa dạng sinh học.", "img": "🐠", "lv": "C1"}, {"w": "depletion", "ipa": "/dɪˈpliːʃn/", "type": "noun", "vi": "sự cạn kiệt", "ex": "Overfishing has led to the depletion of fish stocks.", "gap": "depletion", "exVi": "Đánh bắt quá mức đã dẫn đến sự cạn kiệt nguồn cá.", "img": "🎣", "lv": "C1"}, {"w": "ecosystem", "ipa": "/ˈiːkəʊsɪstəm/", "type": "noun", "vi": "hệ sinh thái", "ex": "Plastic waste can seriously damage marine ecosystems.", "gap": "ecosystems", "exVi": "Rác thải nhựa có thể gây hại nghiêm trọng cho hệ sinh thái biển.", "img": "🐢", "lv": "C1"}, {"w": "mitigate", "ipa": "/ˈmɪtɪɡeɪt/", "type": "verb", "vi": "giảm thiểu (tác hại)", "ex": "Planting trees can help mitigate the effects of climate change.", "gap": "mitigate", "exVi": "Trồng cây có thể giúp giảm thiểu tác động của biến đổi khí hậu.", "img": "🌱", "lv": "C1"}, {"w": "irreversible", "ipa": "/ˌɪrɪˈvɜːsəbl/", "type": "adjective", "vi": "không thể đảo ngược", "ex": "Some scientists fear the damage may be irreversible.", "gap": "irreversible", "exVi": "Một số nhà khoa học lo ngại thiệt hại có thể không thể đảo ngược.", "img": "⏳", "lv": "C1"}, {"w": "carbon neutral", "ipa": "/ˌkɑːbən ˈnjuːtrəl/", "type": "adjective", "vi": "trung hòa carbon", "ex": "The company aims to become carbon neutral by 2030.", "gap": "carbon neutral", "exVi": "Công ty đặt mục tiêu trung hòa carbon trước năm 2030.", "img": "🌐", "lv": "C1"}, {"w": "wipe out", "ipa": "/ˌwaɪp ˈaʊt/", "type": "phrasal verb", "vi": "xóa sổ", "ex": "Rising temperatures could wipe out entire coral reefs.", "gap": "wipe out", "exVi": "Nhiệt độ tăng có thể xóa sổ toàn bộ các rạn san hô.", "img": "💥", "lv": "C1"}, {"w": "tackle climate change", "ipa": "/ˌtækl ˈklaɪmət tʃeɪndʒ/", "type": "collocation", "vi": "giải quyết biến đổi khí hậu", "ex": "World leaders met to discuss how to tackle climate change.", "gap": "tackle climate change", "exVi": "Các nhà lãnh đạo thế giới họp bàn cách giải quyết biến đổi khí hậu.", "img": "🤝", "lv": "C1"}, {"w": "go green", "ipa": "/ˌɡəʊ ˈɡriːn/", "type": "idiom", "vi": "chuyển sang lối sống xanh", "ex": "More businesses are going green to attract young customers.", "gap": "going green", "exVi": "Ngày càng nhiều doanh nghiệp chuyển sang xanh để thu hút khách hàng trẻ.", "img": "💚", "lv": "C1"}, {"w": "a drop in the ocean", "ipa": "/ə ˌdrɒp ɪn ði ˈəʊʃn/", "type": "idiom", "vi": "muối bỏ bể", "ex": "One person recycling is just a drop in the ocean.", "gap": "a drop in the ocean", "exVi": "Một người tái chế thì chỉ như muối bỏ bể.", "img": "💧", "lv": "C1"}]}]}, {"id": "tech", "name": "Công nghệ", "en": "Technology", "groups": [{"id": "tech-1", "name": "Thiết bị & đồ dùng", "en": "Devices & gadgets", "lv": "B1", "words": [{"w": "device", "ipa": "/dɪˈvaɪs/", "type": "noun", "vi": "thiết bị", "ex": "Please turn off all electronic devices during the flight.", "gap": "devices", "exVi": "Vui lòng tắt mọi thiết bị điện tử trong suốt chuyến bay.", "lv": "B1", "img": "📱"}, {"w": "password", "ipa": "/ˈpɑːswɜːd/", "type": "noun", "vi": "mật khẩu", "ex": "Never share your password with anyone, even your friends.", "gap": "password", "exVi": "Đừng bao giờ chia sẻ mật khẩu với ai, kể cả bạn bè.", "lv": "B1", "img": "🔑"}, {"w": "update", "ipa": "/ˌʌpˈdeɪt/", "type": "verb", "vi": "cập nhật", "ex": "Remember to update your software regularly.", "gap": "update", "exVi": "Nhớ cập nhật phần mềm của bạn thường xuyên.", "lv": "B1", "img": "🔄"}, {"w": "charge", "ipa": "/tʃɑːdʒ/", "type": "verb", "vi": "sạc (pin)", "ex": "I usually charge my phone overnight.", "gap": "charge", "exVi": "Tôi thường sạc điện thoại qua đêm.", "lv": "B1", "img": "🔌"}, {"w": "wireless", "ipa": "/ˈwaɪələs/", "type": "adjective", "vi": "không dây", "ex": "These wireless headphones work for ten hours.", "gap": "wireless", "exVi": "Chiếc tai nghe không dây này dùng được mười tiếng.", "lv": "B1", "img": "🎧"}, {"w": "screen", "ipa": "/skriːn/", "type": "noun", "vi": "màn hình", "ex": "The screen on my laptop is cracked.", "gap": "screen", "exVi": "Màn hình máy tính xách tay của tôi bị nứt.", "lv": "B1", "img": "🖥️"}, {"w": "switch off", "ipa": "/ˌswɪtʃ ˈɒf/", "type": "phrasal verb", "vi": "tắt (thiết bị)", "ex": "Don't forget to switch off the computer before you leave.", "gap": "switch off", "exVi": "Đừng quên tắt máy tính trước khi về.", "lv": "B1", "img": "📴"}, {"w": "plug in", "ipa": "/ˌplʌɡ ˈɪn/", "type": "phrasal verb", "vi": "cắm điện", "ex": "You need to plug in the printer first.", "gap": "plug in", "exVi": "Bạn cần cắm điện máy in trước đã.", "lv": "B1", "img": "🔋"}, {"w": "battery life", "ipa": "/ˈbætəri laɪf/", "type": "collocation", "vi": "thời lượng pin", "ex": "This phone has excellent battery life.", "gap": "battery life", "exVi": "Chiếc điện thoại này có thời lượng pin rất tốt.", "lv": "B1", "img": "🪫"}]}, {"id": "tech-2", "name": "Sử dụng Internet", "en": "Using the internet", "lv": "B1", "words": [{"w": "download", "ipa": "/ˌdaʊnˈləʊd/", "type": "verb", "vi": "tải xuống", "ex": "You can download the app for free.", "gap": "download", "exVi": "Bạn có thể tải ứng dụng xuống miễn phí.", "lv": "B1", "img": "📥"}, {"w": "online", "ipa": "/ˌɒnˈlaɪn/", "type": "adverb", "vi": "trực tuyến", "ex": "I do most of my shopping online these days.", "gap": "online", "exVi": "Dạo này tôi mua sắm chủ yếu trên mạng.", "lv": "B1", "img": "🌐"}, {"w": "log in", "ipa": "/ˌlɒɡ ˈɪn/", "type": "phrasal verb", "vi": "đăng nhập", "ex": "You need a password to log in.", "gap": "log in", "exVi": "Bạn cần mật khẩu để đăng nhập.", "lv": "B1", "img": "🚪"}, {"w": "sign up", "ipa": "/ˌsaɪn ˈʌp/", "type": "phrasal verb", "vi": "đăng ký (tài khoản)", "ex": "It only takes a minute to sign up for an account.", "gap": "sign up", "exVi": "Chỉ mất một phút để đăng ký tài khoản.", "lv": "B1", "img": "📝"}, {"w": "back up", "ipa": "/ˌbæk ˈʌp/", "type": "phrasal verb", "vi": "sao lưu", "ex": "Always back up your photos before changing phones.", "gap": "back up", "exVi": "Hãy luôn sao lưu ảnh trước khi đổi điện thoại.", "lv": "B1", "img": "💾"}, {"w": "browse", "ipa": "/braʊz/", "type": "verb", "vi": "lướt (web)", "ex": "I spent the evening browsing travel websites.", "gap": "browsing", "exVi": "Tôi dành cả buổi tối lướt các trang web du lịch.", "lv": "B1", "img": "🧭"}, {"w": "attachment", "ipa": "/əˈtætʃmənt/", "type": "noun", "vi": "tệp đính kèm", "ex": "Please open the attachment to see the full report.", "gap": "attachment", "exVi": "Vui lòng mở tệp đính kèm để xem toàn bộ báo cáo.", "lv": "B1", "img": "📎"}, {"w": "search engine", "ipa": "/ˈsɜːtʃ ˌendʒɪn/", "type": "collocation", "vi": "công cụ tìm kiếm", "ex": "Most people use a search engine to find information.", "gap": "search engine", "exVi": "Hầu hết mọi người dùng công cụ tìm kiếm để tìm thông tin.", "lv": "B1", "img": "🔍"}, {"w": "website", "ipa": "/ˈwebsaɪt/", "type": "noun", "vi": "trang web", "ex": "You can book tickets on the cinema's website.", "gap": "website", "exVi": "Bạn có thể đặt vé trên trang web của rạp chiếu phim.", "lv": "B1", "img": "💻"}]}, {"id": "tech-3", "name": "Mạng xã hội & giao tiếp", "en": "Social media & communication", "lv": "B2", "words": [{"w": "privacy", "ipa": "/ˈprɪvəsi/", "type": "noun", "vi": "quyền riêng tư", "ex": "Many users worry about their privacy on social media.", "gap": "privacy", "exVi": "Nhiều người dùng lo lắng về quyền riêng tư trên mạng xã hội.", "lv": "B2", "img": "🔒"}, {"w": "user-friendly", "ipa": "/ˌjuːzə ˈfrendli/", "type": "adjective", "vi": "dễ sử dụng", "ex": "The new messaging app is very user-friendly.", "gap": "user-friendly", "exVi": "Ứng dụng nhắn tin mới rất dễ sử dụng.", "lv": "B2", "img": "👍"}, {"w": "notification", "ipa": "/ˌnəʊtɪfɪˈkeɪʃn/", "type": "noun", "vi": "thông báo", "ex": "I turned off notifications so I could concentrate.", "gap": "notifications", "exVi": "Tôi đã tắt thông báo để có thể tập trung.", "lv": "B2", "img": "🔔"}, {"w": "cyberbullying", "ipa": "/ˈsaɪbəbʊliɪŋ/", "type": "noun", "vi": "bắt nạt trên mạng", "ex": "Schools are doing more to stop cyberbullying.", "gap": "cyberbullying", "exVi": "Các trường học đang làm nhiều hơn để ngăn chặn bắt nạt trên mạng.", "lv": "B2", "img": "😢"}, {"w": "scroll through", "ipa": "/ˌskrəʊl ˈθruː/", "type": "phrasal verb", "vi": "cuộn xem, lướt qua", "ex": "She spent an hour scrolling through her news feed.", "gap": "scrolling through", "exVi": "Cô ấy dành một tiếng lướt bảng tin của mình.", "lv": "B2", "img": "📜"}, {"w": "keep up with", "ipa": "/ˌkiːp ˈʌp wɪð/", "type": "phrasal verb", "vi": "theo kịp", "ex": "It's hard to keep up with the latest trends.", "gap": "keep up with", "exVi": "Thật khó để theo kịp những xu hướng mới nhất.", "lv": "B2", "img": "🏃"}, {"w": "go viral", "ipa": "/ˌɡəʊ ˈvaɪrəl/", "type": "collocation", "vi": "lan truyền chóng mặt", "ex": "Her video went viral overnight.", "gap": "went viral", "exVi": "Video của cô ấy lan truyền chóng mặt chỉ sau một đêm.", "lv": "B2", "img": "🚀"}, {"w": "screen time", "ipa": "/ˈskriːn taɪm/", "type": "collocation", "vi": "thời gian dùng màn hình", "ex": "Parents often try to limit their children's screen time.", "gap": "screen time", "exVi": "Cha mẹ thường cố hạn chế thời gian dùng màn hình của con.", "lv": "B2", "img": "⏳"}, {"w": "glued to the screen", "ipa": "/ˌɡluːd tə ðə ˈskriːn/", "type": "idiom", "vi": "dán mắt vào màn hình", "ex": "The kids were glued to the screen all afternoon.", "gap": "glued to the screen", "exVi": "Bọn trẻ dán mắt vào màn hình suốt cả buổi chiều.", "lv": "B2", "img": "👀"}]}, {"id": "tech-4", "name": "Đổi mới & trí tuệ nhân tạo", "en": "Innovation & AI", "lv": "B2", "words": [{"w": "breakthrough", "ipa": "/ˈbreɪkθruː/", "type": "noun", "vi": "bước đột phá", "ex": "Scientists have made a breakthrough in battery technology.", "gap": "breakthrough", "exVi": "Các nhà khoa học đã có bước đột phá trong công nghệ pin.", "lv": "B2", "img": "💡"}, {"w": "cutting-edge", "ipa": "/ˌkʌtɪŋ ˈedʒ/", "type": "adjective", "vi": "tiên tiến nhất", "ex": "The lab uses cutting-edge equipment for its research.", "gap": "cutting-edge", "exVi": "Phòng thí nghiệm sử dụng thiết bị tiên tiến nhất cho nghiên cứu.", "lv": "B2", "img": "🔬"}, {"w": "innovative", "ipa": "/ˈɪnəveɪtɪv/", "type": "adjective", "vi": "đổi mới, sáng tạo", "ex": "The company is famous for its innovative designs.", "gap": "innovative", "exVi": "Công ty nổi tiếng với những thiết kế sáng tạo.", "lv": "B2", "img": "✨"}, {"w": "launch", "ipa": "/lɔːntʃ/", "type": "verb", "vi": "ra mắt (sản phẩm)", "ex": "The firm will launch its new phone in March.", "gap": "launch", "exVi": "Công ty sẽ ra mắt điện thoại mới vào tháng Ba.", "lv": "B2", "img": "🎉"}, {"w": "come up with", "ipa": "/ˌkʌm ˈʌp wɪð/", "type": "phrasal verb", "vi": "nghĩ ra", "ex": "The engineers came up with a clever solution.", "gap": "came up with", "exVi": "Các kỹ sư đã nghĩ ra một giải pháp thông minh.", "lv": "B2", "img": "🧠"}, {"w": "artificial intelligence", "ipa": "/ˌɑːtɪfɪʃl ɪnˈtelɪdʒəns/", "type": "collocation", "vi": "trí tuệ nhân tạo", "ex": "Artificial intelligence is changing the way we work.", "gap": "Artificial intelligence", "exVi": "Trí tuệ nhân tạo đang thay đổi cách chúng ta làm việc.", "lv": "B2", "img": "🤖"}, {"w": "algorithm", "ipa": "/ˈælɡərɪðəm/", "type": "noun", "vi": "thuật toán", "ex": "The algorithm decides which videos you see next.", "gap": "algorithm", "exVi": "Thuật toán quyết định bạn sẽ xem video nào tiếp theo.", "lv": "B2", "img": "🧮"}, {"w": "remotely", "ipa": "/rɪˈməʊtli/", "type": "adverb", "vi": "từ xa", "ex": "Thanks to the internet, many people now work remotely.", "gap": "remotely", "exVi": "Nhờ có Internet, nhiều người giờ đây làm việc từ xa.", "lv": "B2", "img": "🏠"}, {"w": "behind the times", "ipa": "/bɪˌhaɪnd ðə ˈtaɪmz/", "type": "idiom", "vi": "lạc hậu, lỗi thời", "ex": "My dad is a bit behind the times with technology.", "gap": "behind the times", "exVi": "Bố tôi hơi lạc hậu về công nghệ.", "lv": "B2", "img": "🐢"}]}, {"id": "tech-5", "name": "Công nghệ & xã hội", "en": "Technology & society", "lv": "C1", "words": [{"w": "obsolete", "ipa": "/ˈɒbsəliːt/", "type": "adjective", "vi": "lỗi thời", "ex": "Fax machines are now almost completely obsolete.", "gap": "obsolete", "exVi": "Máy fax giờ đây gần như hoàn toàn lỗi thời.", "lv": "C1", "img": "📠"}, {"w": "automate", "ipa": "/ˈɔːtəmeɪt/", "type": "verb", "vi": "tự động hóa", "ex": "Many factories have automated their production lines.", "gap": "automated", "exVi": "Nhiều nhà máy đã tự động hóa dây chuyền sản xuất.", "lv": "C1", "img": "🦾"}, {"w": "ubiquitous", "ipa": "/juːˈbɪkwɪtəs/", "type": "adjective", "vi": "có mặt ở khắp nơi", "ex": "Smartphones have become ubiquitous in modern life.", "gap": "ubiquitous", "exVi": "Điện thoại thông minh đã trở nên phổ biến khắp nơi trong cuộc sống hiện đại.", "lv": "C1", "img": "🌍"}, {"w": "disruptive", "ipa": "/dɪsˈrʌptɪv/", "type": "adjective", "vi": "mang tính đột phá, gây xáo trộn", "ex": "Streaming was a disruptive technology for the music industry.", "gap": "disruptive", "exVi": "Phát trực tuyến là công nghệ gây xáo trộn ngành âm nhạc.", "lv": "C1", "img": "💥"}, {"w": "surveillance", "ipa": "/səˈveɪləns/", "type": "noun", "vi": "sự giám sát", "ex": "The use of facial recognition for surveillance is controversial.", "gap": "surveillance", "exVi": "Việc dùng nhận diện khuôn mặt để giám sát đang gây tranh cãi.", "lv": "C1", "img": "📹"}, {"w": "phase out", "ipa": "/ˌfeɪz ˈaʊt/", "type": "phrasal verb", "vi": "loại bỏ dần", "ex": "The government plans to phase out petrol cars by 2035.", "gap": "phase out", "exVi": "Chính phủ dự định loại bỏ dần ô tô chạy xăng trước năm 2035.", "lv": "C1", "img": "🌅"}, {"w": "data breach", "ipa": "/ˈdeɪtə briːtʃ/", "type": "collocation", "vi": "vụ rò rỉ dữ liệu", "ex": "The bank apologised after a major data breach.", "gap": "data breach", "exVi": "Ngân hàng đã xin lỗi sau một vụ rò rỉ dữ liệu lớn.", "lv": "C1", "img": "🚨"}, {"w": "digital divide", "ipa": "/ˌdɪdʒɪtl dɪˈvaɪd/", "type": "collocation", "vi": "khoảng cách số", "ex": "Free laptops can help close the digital divide.", "gap": "digital divide", "exVi": "Máy tính xách tay miễn phí có thể giúp thu hẹp khoảng cách số.", "lv": "C1", "img": "🌉"}, {"w": "pull the plug", "ipa": "/ˌpʊl ðə ˈplʌɡ/", "type": "idiom", "vi": "chấm dứt, ngừng hỗ trợ", "ex": "The investors decided to pull the plug on the project.", "gap": "pull the plug", "exVi": "Các nhà đầu tư quyết định chấm dứt dự án.", "lv": "C1", "img": "⛔"}, {"w": "teething problems", "ipa": "/ˈtiːðɪŋ ˌprɒbləmz/", "type": "idiom", "vi": "trục trặc ban đầu", "ex": "The new system had a few teething problems at first.", "gap": "teething problems", "exVi": "Hệ thống mới ban đầu gặp vài trục trặc nhỏ.", "lv": "C1", "img": "🛠️"}]}]}, {"id": "edu", "name": "Giáo dục", "en": "Education", "groups": [{"id": "edu-1", "name": "Ở trường học", "en": "At school", "lv": "B1", "words": [{"w": "subject", "ipa": "/ˈsʌbdʒɪkt/", "type": "noun", "vi": "môn học", "ex": "Maths has always been my favourite subject.", "gap": "subject", "exVi": "Toán luôn là môn học yêu thích của tôi.", "lv": "B1", "img": "📚"}, {"w": "revise", "ipa": "/rɪˈvaɪz/", "type": "verb", "vi": "ôn bài", "ex": "I need to revise for my exam tomorrow.", "gap": "revise", "exVi": "Tôi cần ôn bài cho kỳ thi ngày mai.", "lv": "B1", "img": "📖"}, {"w": "fail", "ipa": "/feɪl/", "type": "verb", "vi": "thi trượt", "ex": "He failed the test because he didn't study.", "gap": "failed", "exVi": "Cậu ấy thi trượt vì không chịu học.", "lv": "B1", "img": "❌"}, {"w": "assignment", "ipa": "/əˈsaɪnmənt/", "type": "noun", "vi": "bài tập lớn", "ex": "The history assignment is due next Monday.", "gap": "assignment", "exVi": "Bài tập lớn môn lịch sử phải nộp vào thứ Hai tới.", "lv": "B1", "img": "📝"}, {"w": "timetable", "ipa": "/ˈtaɪmteɪbl/", "type": "noun", "vi": "thời khóa biểu", "ex": "According to my timetable, we have science after lunch.", "gap": "timetable", "exVi": "Theo thời khóa biểu, chúng tôi học khoa học sau bữa trưa.", "lv": "B1", "img": "🗓️"}, {"w": "strict", "ipa": "/strɪkt/", "type": "adjective", "vi": "nghiêm khắc", "ex": "Our English teacher is strict but very fair.", "gap": "strict", "exVi": "Cô giáo tiếng Anh của chúng tôi nghiêm khắc nhưng rất công bằng.", "lv": "B1", "img": "🚫"}, {"w": "hand in", "ipa": "/ˌhænd ˈɪn/", "type": "phrasal verb", "vi": "nộp (bài)", "ex": "Please hand in your essays by Friday.", "gap": "hand in", "exVi": "Các em vui lòng nộp bài luận trước thứ Sáu.", "lv": "B1", "img": "📤"}, {"w": "take an exam", "ipa": "/ˌteɪk ən ɪɡˈzæm/", "type": "collocation", "vi": "đi thi, dự thi", "ex": "Students take an exam at the end of each term.", "gap": "take an exam", "exVi": "Học sinh dự thi vào cuối mỗi học kỳ.", "lv": "B1", "img": "✍️"}, {"w": "pay attention", "ipa": "/ˌpeɪ əˈtenʃn/", "type": "collocation", "vi": "chú ý, tập trung", "ex": "Pay attention, because this will be in the test.", "gap": "Pay attention", "exVi": "Chú ý nhé, vì phần này sẽ có trong bài kiểm tra.", "lv": "B1", "img": "👂"}]}, {"id": "edu-2", "name": "Học tập & bằng cấp", "en": "Studying & qualifications", "lv": "B1", "words": [{"w": "degree", "ipa": "/dɪˈɡriː/", "type": "noun", "vi": "bằng đại học", "ex": "She has a degree in economics from Hanoi University.", "gap": "degree", "exVi": "Cô ấy có bằng kinh tế của một trường đại học ở Hà Nội.", "lv": "B1", "img": "🎓"}, {"w": "graduate", "ipa": "/ˈɡrædʒueɪt/", "type": "verb", "vi": "tốt nghiệp", "ex": "My brother graduated from university last summer.", "gap": "graduated", "exVi": "Anh trai tôi tốt nghiệp đại học vào mùa hè năm ngoái.", "lv": "B1", "img": "🥳"}, {"w": "lecture", "ipa": "/ˈlektʃə(r)/", "type": "noun", "vi": "bài giảng", "ex": "The professor gave a fascinating lecture on climate change.", "gap": "lecture", "exVi": "Giáo sư đã có một bài giảng rất cuốn hút về biến đổi khí hậu.", "lv": "B1", "img": "🎤"}, {"w": "certificate", "ipa": "/səˈtɪfɪkət/", "type": "noun", "vi": "chứng chỉ", "ex": "You will receive a certificate when you finish the course.", "gap": "certificate", "exVi": "Bạn sẽ nhận được chứng chỉ khi hoàn thành khóa học.", "lv": "B1", "img": "📜"}, {"w": "knowledge", "ipa": "/ˈnɒlɪdʒ/", "type": "noun", "vi": "kiến thức", "ex": "Reading widely is a great way to increase your knowledge.", "gap": "knowledge", "exVi": "Đọc nhiều là cách tuyệt vời để mở rộng kiến thức.", "lv": "B1", "img": "🧠"}, {"w": "fluently", "ipa": "/ˈfluːəntli/", "type": "adverb", "vi": "trôi chảy", "ex": "After two years abroad, she speaks English fluently.", "gap": "fluently", "exVi": "Sau hai năm ở nước ngoài, cô ấy nói tiếng Anh trôi chảy.", "lv": "B1", "img": "🗣️"}, {"w": "look up", "ipa": "/ˌlʊk ˈʌp/", "type": "phrasal verb", "vi": "tra cứu", "ex": "If you don't know a word, look up its meaning.", "gap": "look up", "exVi": "Nếu không biết một từ, hãy tra nghĩa của nó.", "lv": "B1", "img": "🔍"}, {"w": "fill in", "ipa": "/ˌfɪl ˈɪn/", "type": "phrasal verb", "vi": "điền (vào mẫu đơn)", "ex": "Please fill in the application form in black ink.", "gap": "fill in", "exVi": "Vui lòng điền vào đơn đăng ký bằng mực đen.", "lv": "B1", "img": "🖊️"}, {"w": "do research", "ipa": "/ˌduː rɪˈsɜːtʃ/", "type": "collocation", "vi": "làm nghiên cứu", "ex": "She is doing research on teenage sleep patterns.", "gap": "doing research", "exVi": "Cô ấy đang nghiên cứu về thói quen ngủ của thanh thiếu niên.", "lv": "B1", "img": "🔬"}]}, {"id": "edu-3", "name": "Đời sống đại học", "en": "University life", "lv": "B2", "words": [{"w": "curriculum", "ipa": "/kəˈrɪkjələm/", "type": "noun", "vi": "chương trình học", "ex": "Coding is now part of the school curriculum.", "gap": "curriculum", "exVi": "Lập trình giờ đã là một phần của chương trình học ở trường.", "lv": "B2", "img": "🗂️"}, {"w": "scholarship", "ipa": "/ˈskɒləʃɪp/", "type": "noun", "vi": "học bổng", "ex": "She won a scholarship to study in Australia.", "gap": "scholarship", "exVi": "Cô ấy giành được học bổng du học Úc.", "lv": "B2", "img": "🏆"}, {"w": "tuition fees", "ipa": "/tjuˈɪʃn fiːz/", "type": "noun", "vi": "học phí", "ex": "Tuition fees have risen sharply this year.", "gap": "Tuition fees", "exVi": "Học phí đã tăng mạnh trong năm nay.", "lv": "B2", "img": "💰"}, {"w": "plagiarism", "ipa": "/ˈpleɪdʒərɪzəm/", "type": "noun", "vi": "đạo văn", "ex": "Plagiarism is taken very seriously at university.", "gap": "Plagiarism", "exVi": "Đạo văn bị xử lý rất nghiêm khắc ở trường đại học.", "lv": "B2", "img": "©️"}, {"w": "academic", "ipa": "/ˌækəˈdemɪk/", "type": "adjective", "vi": "học thuật", "ex": "Academic writing is very different from writing a blog.", "gap": "Academic", "exVi": "Viết học thuật rất khác với viết blog.", "lv": "B2", "img": "🏛️"}, {"w": "drop out", "ipa": "/ˌdrɒp ˈaʊt/", "type": "phrasal verb", "vi": "bỏ học", "ex": "He dropped out of college to start a business.", "gap": "dropped out", "exVi": "Anh ấy bỏ học đại học để khởi nghiệp.", "lv": "B2", "img": "🚪"}, {"w": "catch up on", "ipa": "/ˌkætʃ ˈʌp ɒn/", "type": "phrasal verb", "vi": "bù lại (phần bị lỡ)", "ex": "I have to catch up on the lectures I missed.", "gap": "catch up on", "exVi": "Tôi phải học bù những bài giảng đã bỏ lỡ.", "lv": "B2", "img": "🏃"}, {"w": "meet a deadline", "ipa": "/ˌmiːt ə ˈdedlaɪn/", "type": "collocation", "vi": "kịp hạn chót", "ex": "I stayed up all night to meet a deadline.", "gap": "meet a deadline", "exVi": "Tôi thức trắng đêm để kịp hạn chót.", "lv": "B2", "img": "⏰"}, {"w": "learn by heart", "ipa": "/ˌlɜːn baɪ ˈhɑːt/", "type": "idiom", "vi": "học thuộc lòng", "ex": "We had to learn by heart every poem in the book.", "gap": "learn by heart", "exVi": "Chúng tôi phải học thuộc lòng mọi bài thơ trong sách.", "lv": "B2", "img": "❤️"}]}, {"id": "edu-4", "name": "Kỹ năng học tập", "en": "Study skills", "lv": "B2", "words": [{"w": "memorise", "ipa": "/ˈmeməraɪz/", "type": "verb", "vi": "ghi nhớ", "ex": "It's easier to memorise new words in context.", "gap": "memorise", "exVi": "Ghi nhớ từ mới trong ngữ cảnh sẽ dễ hơn.", "lv": "B2", "img": "🧩"}, {"w": "concentrate", "ipa": "/ˈkɒnsntreɪt/", "type": "verb", "vi": "tập trung", "ex": "I can't concentrate when the music is too loud.", "gap": "concentrate", "exVi": "Tôi không thể tập trung khi nhạc quá to.", "lv": "B2", "img": "🎯"}, {"w": "motivated", "ipa": "/ˈməʊtɪveɪtɪd/", "type": "adjective", "vi": "có động lực", "ex": "Students learn faster when they feel motivated.", "gap": "motivated", "exVi": "Học sinh học nhanh hơn khi cảm thấy có động lực.", "lv": "B2", "img": "💪"}, {"w": "thoroughly", "ipa": "/ˈθʌrəli/", "type": "adverb", "vi": "kỹ lưỡng", "ex": "Read the instructions thoroughly before you start.", "gap": "thoroughly", "exVi": "Hãy đọc kỹ hướng dẫn trước khi bắt đầu.", "lv": "B2", "img": "🔎"}, {"w": "brush up on", "ipa": "/ˌbrʌʃ ˈʌp ɒn/", "type": "phrasal verb", "vi": "ôn lại, trau dồi", "ex": "I need to brush up on my French before the trip.", "gap": "brush up on", "exVi": "Tôi cần ôn lại tiếng Pháp trước chuyến đi.", "lv": "B2", "img": "🪥"}, {"w": "take notes", "ipa": "/ˌteɪk ˈnəʊts/", "type": "collocation", "vi": "ghi chép", "ex": "Good students take notes during every lecture.", "gap": "take notes", "exVi": "Sinh viên giỏi ghi chép trong mọi buổi giảng.", "lv": "B2", "img": "🗒️"}, {"w": "critical thinking", "ipa": "/ˌkrɪtɪkl ˈθɪŋkɪŋ/", "type": "collocation", "vi": "tư duy phản biện", "ex": "Debating is a great way to develop critical thinking.", "gap": "critical thinking", "exVi": "Tranh biện là cách tuyệt vời để phát triển tư duy phản biện.", "lv": "B2", "img": "🤔"}, {"w": "distance learning", "ipa": "/ˌdɪstəns ˈlɜːnɪŋ/", "type": "collocation", "vi": "học từ xa", "ex": "Distance learning allows people to study from home.", "gap": "Distance learning", "exVi": "Học từ xa cho phép mọi người học tại nhà.", "lv": "B2", "img": "💻"}, {"w": "pass with flying colours", "ipa": "/pɑːs wɪð ˌflaɪɪŋ ˈkʌləz/", "type": "idiom", "vi": "đỗ với điểm cao", "ex": "She passed with flying colours after months of hard work.", "gap": "passed with flying colours", "exVi": "Cô ấy đỗ với điểm rất cao sau nhiều tháng chăm chỉ.", "lv": "B2", "img": "🌈"}]}, {"id": "edu-5", "name": "Triết lý giáo dục", "en": "Educational ideas", "lv": "C1", "words": [{"w": "rote learning", "ipa": "/ˌrəʊt ˈlɜːnɪŋ/", "type": "noun", "vi": "học vẹt", "ex": "Rote learning doesn't develop critical thinking skills.", "gap": "Rote learning", "exVi": "Học vẹt không phát triển kỹ năng tư duy phản biện.", "lv": "C1", "img": "🦜"}, {"w": "pedagogy", "ipa": "/ˈpedəɡɒdʒi/", "type": "noun", "vi": "phương pháp sư phạm", "ex": "Modern pedagogy puts the learner at the centre.", "gap": "pedagogy", "exVi": "Phương pháp sư phạm hiện đại lấy người học làm trung tâm.", "lv": "C1", "img": "🏫"}, {"w": "lifelong learning", "ipa": "/ˌlaɪflɒŋ ˈlɜːnɪŋ/", "type": "noun", "vi": "học tập suốt đời", "ex": "Lifelong learning is essential in a changing job market.", "gap": "Lifelong learning", "exVi": "Học tập suốt đời là điều thiết yếu trong thị trường việc làm luôn thay đổi.", "lv": "C1", "img": "♾️"}, {"w": "literacy", "ipa": "/ˈlɪtərəsi/", "type": "noun", "vi": "khả năng đọc viết", "ex": "The charity aims to improve literacy in rural areas.", "gap": "literacy", "exVi": "Tổ chức từ thiện hướng tới nâng cao khả năng đọc viết ở vùng nông thôn.", "lv": "C1", "img": "🔤"}, {"w": "rigorous", "ipa": "/ˈrɪɡərəs/", "type": "adjective", "vi": "nghiêm ngặt, chặt chẽ", "ex": "The course has a rigorous selection process.", "gap": "rigorous", "exVi": "Khóa học có quy trình tuyển chọn nghiêm ngặt.", "lv": "C1", "img": "📏"}, {"w": "assess", "ipa": "/əˈses/", "type": "verb", "vi": "đánh giá", "ex": "Students are assessed on both coursework and exams.", "gap": "assessed", "exVi": "Học sinh được đánh giá qua cả bài tập trong kỳ lẫn bài thi.", "lv": "C1", "img": "⚖️"}, {"w": "spoon-feed", "ipa": "/ˈspuːn fiːd/", "type": "verb", "vi": "mớm sẵn, cầm tay chỉ việc", "ex": "Teachers shouldn't spoon-feed students all the answers.", "gap": "spoon-feed", "exVi": "Giáo viên không nên mớm sẵn mọi đáp án cho học sinh.", "lv": "C1", "img": "🥄"}, {"w": "mull over", "ipa": "/ˌmʌl ˈəʊvə(r)/", "type": "phrasal verb", "vi": "suy ngẫm kỹ", "ex": "Take a few days to mull over your choice of university.", "gap": "mull over", "exVi": "Hãy dành vài ngày suy ngẫm kỹ về lựa chọn trường đại học.", "lv": "C1", "img": "💭"}, {"w": "a steep learning curve", "ipa": "/ə ˌstiːp ˈlɜːnɪŋ kɜːv/", "type": "idiom", "vi": "quá trình học hỏi vất vả", "ex": "Starting university was a steep learning curve for me.", "gap": "a steep learning curve", "exVi": "Bước vào đại học, tôi phải học hỏi rất nhiều trong thời gian ngắn.", "lv": "C1", "img": "📈"}, {"w": "hit the books", "ipa": "/ˌhɪt ðə ˈbʊks/", "type": "idiom", "vi": "học hành chăm chỉ", "ex": "Exams start next week, so it's time to hit the books.", "gap": "hit the books", "exVi": "Tuần sau bắt đầu thi rồi, đến lúc phải học hành chăm chỉ thôi.", "lv": "C1", "img": "📕"}]}]}, {"id": "money", "name": "Tiền bạc & mua sắm", "en": "Money & shopping", "groups": [{"id": "money-1", "name": "Đi mua sắm", "en": "Shopping", "lv": "B1", "words": [{"w": "discount", "ipa": "/ˈdɪskaʊnt/", "type": "noun", "vi": "sự giảm giá", "ex": "Students get a ten percent discount on all books.", "gap": "discount", "exVi": "Sinh viên được giảm giá mười phần trăm cho mọi cuốn sách.", "lv": "B1", "img": "🏷️"}, {"w": "receipt", "ipa": "/rɪˈsiːt/", "type": "noun", "vi": "hóa đơn, biên lai", "ex": "Keep the receipt in case you need to return it.", "gap": "receipt", "exVi": "Hãy giữ hóa đơn phòng khi bạn cần trả lại hàng.", "lv": "B1", "img": "🧾"}, {"w": "refund", "ipa": "/ˈriːfʌnd/", "type": "noun", "vi": "tiền hoàn lại", "ex": "The shop gave me a full refund without any questions.", "gap": "refund", "exVi": "Cửa hàng hoàn lại toàn bộ tiền cho tôi mà không hỏi gì.", "lv": "B1", "img": "💵"}, {"w": "try on", "ipa": "/traɪ ˈɒn/", "type": "phrasal verb", "vi": "mặc thử", "ex": "Can I try on these jeans in a bigger size?", "gap": "try on", "exVi": "Tôi có thể mặc thử chiếc quần jean này cỡ lớn hơn không?", "lv": "B1", "img": "👖"}, {"w": "pay by card", "ipa": "/peɪ baɪ kɑːd/", "type": "collocation", "vi": "trả bằng thẻ", "ex": "Can I pay by card here, or is it cash only?", "gap": "pay by card", "exVi": "Tôi có thể trả bằng thẻ ở đây không, hay chỉ nhận tiền mặt?", "lv": "B1", "img": "💳"}, {"w": "shop assistant", "ipa": "/ˈʃɒp əˌsɪstənt/", "type": "noun", "vi": "nhân viên bán hàng", "ex": "The shop assistant helped me find the right size.", "gap": "shop assistant", "exVi": "Nhân viên bán hàng đã giúp tôi tìm đúng cỡ.", "lv": "B1", "img": "🧑‍💼"}, {"w": "sold out", "ipa": "/ˌsəʊld ˈaʊt/", "type": "adjective", "vi": "bán hết, cháy hàng", "ex": "Sorry, the black trainers are completely sold out.", "gap": "sold out", "exVi": "Xin lỗi, giày thể thao màu đen đã bán hết sạch.", "lv": "B1", "img": "🚫"}, {"w": "go window shopping", "ipa": "/ɡəʊ ˈwɪndəʊ ˌʃɒpɪŋ/", "type": "collocation", "vi": "đi ngắm hàng", "ex": "We often go window shopping on Saturday afternoons.", "gap": "go window shopping", "exVi": "Chúng tôi thường đi ngắm hàng vào chiều thứ Bảy.", "lv": "B1", "img": "🛍️"}, {"w": "changing room", "ipa": "/ˈtʃeɪndʒɪŋ ruːm/", "type": "noun", "vi": "phòng thử đồ", "ex": "The changing rooms are at the back of the store.", "gap": "changing rooms", "exVi": "Phòng thử đồ ở phía cuối cửa hàng.", "lv": "B1", "img": "🚪"}]}, {"id": "money-2", "name": "Chi trả & giá cả", "en": "Paying & prices", "lv": "B1", "words": [{"w": "afford", "ipa": "/əˈfɔːd/", "type": "verb", "vi": "có đủ tiền để chi trả", "ex": "I can't afford a new car right now.", "gap": "afford", "exVi": "Hiện giờ tôi không đủ tiền mua xe mới.", "lv": "B1", "img": "🚗"}, {"w": "save", "ipa": "/seɪv/", "type": "verb", "vi": "tiết kiệm", "ex": "I'm saving money for a holiday in Japan.", "gap": "saving", "exVi": "Tôi đang tiết kiệm tiền cho chuyến du lịch Nhật Bản.", "lv": "B1", "img": "🐷"}, {"w": "borrow", "ipa": "/ˈbɒrəʊ/", "type": "verb", "vi": "vay, mượn", "ex": "Can I borrow ten pounds until Friday?", "gap": "borrow", "exVi": "Tôi có thể mượn mười bảng đến thứ Sáu không?", "lv": "B1", "img": "🤲"}, {"w": "lend", "ipa": "/lend/", "type": "verb", "vi": "cho vay, cho mượn", "ex": "My sister lent me some money for the deposit.", "gap": "lent", "exVi": "Chị gái tôi cho tôi vay một ít tiền để đặt cọc.", "lv": "B1", "img": "🤝"}, {"w": "cash", "ipa": "/kæʃ/", "type": "noun", "vi": "tiền mặt", "ex": "Do you have any cash on you for the taxi?", "gap": "cash", "exVi": "Bạn có mang theo tiền mặt để đi taxi không?", "lv": "B1", "img": "💵"}, {"w": "change", "ipa": "/tʃeɪndʒ/", "type": "noun", "vi": "tiền thừa, tiền lẻ", "ex": "The cashier forgot to give me my change.", "gap": "change", "exVi": "Nhân viên thu ngân quên trả tiền thừa cho tôi.", "lv": "B1", "img": "🪙"}, {"w": "pay back", "ipa": "/peɪ ˈbæk/", "type": "phrasal verb", "vi": "trả lại (tiền)", "ex": "I'll pay back the money next week, I promise.", "gap": "pay back", "exVi": "Tuần sau tôi sẽ trả lại tiền, tôi hứa đấy.", "lv": "B1", "img": "↩️"}, {"w": "spend money on", "ipa": "/spend ˈmʌni ɒn/", "type": "collocation", "vi": "tiêu tiền vào", "ex": "Teenagers spend a lot of money on clothes.", "gap": "spend a lot of money on", "exVi": "Thanh thiếu niên tiêu rất nhiều tiền vào quần áo.", "lv": "B1", "img": "💸"}, {"w": "cost a fortune", "ipa": "/kɒst ə ˈfɔːtʃuːn/", "type": "idiom", "vi": "tốn cả gia tài", "ex": "Eating out in London can cost a fortune.", "gap": "cost a fortune", "exVi": "Ăn ngoài ở London có thể tốn cả gia tài.", "lv": "B1", "img": "💰"}]}, {"id": "money-3", "name": "Tiết kiệm & ngân sách", "en": "Saving & budgeting", "lv": "B2", "words": [{"w": "budget", "ipa": "/ˈbʌdʒɪt/", "type": "noun", "vi": "ngân sách", "ex": "We need to stay within our budget this month.", "gap": "budget", "exVi": "Tháng này chúng ta cần chi tiêu trong ngân sách.", "lv": "B2", "img": "📊"}, {"w": "bargain", "ipa": "/ˈbɑːɡən/", "type": "noun", "vi": "món hời", "ex": "This jacket was a real bargain in the sales.", "gap": "bargain", "exVi": "Chiếc áo khoác này đúng là món hời trong đợt giảm giá.", "lv": "B2", "img": "🎯"}, {"w": "impulse buying", "ipa": "/ˈɪmpʌls ˌbaɪɪŋ/", "type": "noun", "vi": "mua sắm bốc đồng", "ex": "Online ads are designed to encourage impulse buying.", "gap": "impulse buying", "exVi": "Quảng cáo trực tuyến được thiết kế để kích thích mua sắm bốc đồng.", "lv": "B2", "img": "🛒"}, {"w": "cut back on", "ipa": "/kʌt ˈbæk ɒn/", "type": "phrasal verb", "vi": "cắt giảm", "ex": "We're trying to cut back on takeaway food.", "gap": "cut back on", "exVi": "Chúng tôi đang cố cắt giảm đồ ăn mang về.", "lv": "B2", "img": "✂️"}, {"w": "put aside", "ipa": "/pʊt əˈsaɪd/", "type": "phrasal verb", "vi": "để dành", "ex": "She puts aside a little money every month.", "gap": "puts aside", "exVi": "Mỗi tháng cô ấy để dành một ít tiền.", "lv": "B2", "img": "🫙"}, {"w": "splash out", "ipa": "/splæʃ ˈaʊt/", "type": "phrasal verb", "vi": "vung tiền, chi mạnh tay", "ex": "We decided to splash out on a fancy dinner.", "gap": "splash out", "exVi": "Chúng tôi quyết định chi mạnh tay cho một bữa tối sang trọng.", "lv": "B2", "img": "🥂"}, {"w": "make ends meet", "ipa": "/meɪk endz ˈmiːt/", "type": "idiom", "vi": "xoay xở đủ sống", "ex": "Many students work part-time to make ends meet.", "gap": "make ends meet", "exVi": "Nhiều sinh viên làm thêm để xoay xở đủ sống.", "lv": "B2", "img": "⚖️"}, {"w": "value for money", "ipa": "/ˌvæljuː fə ˈmʌni/", "type": "collocation", "vi": "đáng đồng tiền", "ex": "The set lunch menu is excellent value for money.", "gap": "value for money", "exVi": "Thực đơn bữa trưa cố định rất đáng đồng tiền.", "lv": "B2", "img": "👍"}, {"w": "savings", "ipa": "/ˈseɪvɪŋz/", "type": "noun", "vi": "tiền tiết kiệm", "ex": "They spent all their savings on the new house.", "gap": "savings", "exVi": "Họ đã tiêu hết tiền tiết kiệm vào ngôi nhà mới.", "lv": "B2", "img": "🏦"}, {"w": "economical", "ipa": "/ˌiːkəˈnɒmɪkl/", "type": "adjective", "vi": "tiết kiệm, đỡ tốn", "ex": "Small cars are more economical to run.", "gap": "economical", "exVi": "Xe nhỏ chạy tiết kiệm hơn.", "lv": "B2", "img": "⛽"}]}, {"id": "money-4", "name": "Ngân hàng & nợ nần", "en": "Banking & debt", "lv": "B2", "words": [{"w": "debt", "ipa": "/det/", "type": "noun", "vi": "khoản nợ", "ex": "He is working two jobs to clear his debts.", "gap": "debts", "exVi": "Anh ấy làm hai công việc để trả hết nợ.", "lv": "B2", "img": "⛓️"}, {"w": "loan", "ipa": "/ləʊn/", "type": "noun", "vi": "khoản vay", "ex": "She got a bank loan to start her business.", "gap": "loan", "exVi": "Cô ấy vay ngân hàng để khởi nghiệp.", "lv": "B2", "img": "🏦"}, {"w": "mortgage", "ipa": "/ˈmɔːɡɪdʒ/", "type": "noun", "vi": "khoản vay thế chấp mua nhà", "ex": "It will take us 25 years to repay the mortgage.", "gap": "mortgage", "exVi": "Chúng tôi sẽ mất 25 năm để trả hết khoản vay mua nhà.", "lv": "B2", "img": "🏠"}, {"w": "deposit", "ipa": "/dɪˈpɒzɪt/", "type": "noun", "vi": "tiền đặt cọc", "ex": "You have to pay a deposit before you move in.", "gap": "deposit", "exVi": "Bạn phải trả tiền đặt cọc trước khi dọn vào.", "lv": "B2", "img": "🔑"}, {"w": "withdraw", "ipa": "/wɪðˈdrɔː/", "type": "verb", "vi": "rút (tiền)", "ex": "I need to withdraw some money from the cash machine.", "gap": "withdraw", "exVi": "Tôi cần rút ít tiền ở cây ATM.", "lv": "B2", "img": "🏧"}, {"w": "overdrawn", "ipa": "/ˌəʊvəˈdrɔːn/", "type": "adjective", "vi": "bị rút quá số dư", "ex": "I'm overdrawn again, so I can't buy anything.", "gap": "overdrawn", "exVi": "Tài khoản tôi lại bị âm nên chẳng mua được gì.", "lv": "B2", "img": "📉"}, {"w": "pay off", "ipa": "/peɪ ˈɒf/", "type": "phrasal verb", "vi": "trả hết (nợ)", "ex": "He is trying to pay off his student loans.", "gap": "pay off", "exVi": "Anh ấy đang cố trả hết khoản vay sinh viên.", "lv": "B2", "img": "✅"}, {"w": "run up", "ipa": "/rʌn ˈʌp/", "type": "phrasal verb", "vi": "để nợ chồng chất", "ex": "She ran up a huge bill on her credit card.", "gap": "ran up", "exVi": "Cô ấy để hóa đơn thẻ tín dụng chồng chất.", "lv": "B2", "img": "📈"}, {"w": "interest rate", "ipa": "/ˈɪntrəst reɪt/", "type": "collocation", "vi": "lãi suất", "ex": "The bank has raised its interest rate again.", "gap": "interest rate", "exVi": "Ngân hàng lại vừa tăng lãi suất.", "lv": "B2", "img": "💹"}, {"w": "in the red", "ipa": "/ɪn ðə ˈred/", "type": "idiom", "vi": "thua lỗ, âm tiền", "ex": "The company has been in the red for two years.", "gap": "in the red", "exVi": "Công ty đã thua lỗ suốt hai năm.", "lv": "B2", "img": "🔴"}]}, {"id": "money-5", "name": "Kinh tế & văn hóa tiêu dùng", "en": "Economy & consumer culture", "lv": "C1", "words": [{"w": "frugal", "ipa": "/ˈfruːɡl/", "type": "adjective", "vi": "tằn tiện, dè sẻn", "ex": "They live a frugal life to save for a house.", "gap": "frugal", "exVi": "Họ sống tằn tiện để dành tiền mua nhà.", "lv": "C1", "img": "🥫"}, {"w": "lucrative", "ipa": "/ˈluːkrətɪv/", "type": "adjective", "vi": "sinh lời cao", "ex": "He left a lucrative job in finance to teach.", "gap": "lucrative", "exVi": "Anh ấy bỏ công việc tài chính béo bở để đi dạy.", "lv": "C1", "img": "💎"}, {"w": "consumerism", "ipa": "/kənˈsjuːmərɪzəm/", "type": "noun", "vi": "chủ nghĩa tiêu dùng", "ex": "The documentary criticises the excesses of modern consumerism.", "gap": "consumerism", "exVi": "Bộ phim tài liệu phê phán sự thái quá của chủ nghĩa tiêu dùng hiện đại.", "lv": "C1", "img": "🛍️"}, {"w": "affluent", "ipa": "/ˈæfluənt/", "type": "adjective", "vi": "giàu có, sung túc", "ex": "They grew up in an affluent suburb of London.", "gap": "affluent", "exVi": "Họ lớn lên ở một vùng ngoại ô giàu có của London.", "lv": "C1", "img": "🏡"}, {"w": "squander", "ipa": "/ˈskwɒndə(r)/", "type": "verb", "vi": "phung phí", "ex": "He squandered his inheritance on fast cars.", "gap": "squandered", "exVi": "Anh ta phung phí tài sản thừa kế vào những chiếc xe đua.", "lv": "C1", "img": "🔥"}, {"w": "fork out", "ipa": "/fɔːk ˈaʊt/", "type": "phrasal verb", "vi": "miễn cưỡng chi tiền", "ex": "Fans had to fork out £200 for a ticket.", "gap": "fork out", "exVi": "Người hâm mộ phải móc ví 200 bảng cho một tấm vé.", "lv": "C1", "img": "🎫"}, {"w": "disposable income", "ipa": "/dɪˌspəʊzəbl ˈɪnkʌm/", "type": "collocation", "vi": "thu nhập khả dụng", "ex": "Young professionals often have a high disposable income.", "gap": "disposable income", "exVi": "Người trẻ đi làm thường có thu nhập khả dụng cao.", "lv": "C1", "img": "💶"}, {"w": "brand loyalty", "ipa": "/ˌbrænd ˈlɔɪəlti/", "type": "collocation", "vi": "lòng trung thành thương hiệu", "ex": "Clever marketing helps companies build strong brand loyalty.", "gap": "brand loyalty", "exVi": "Tiếp thị khéo léo giúp các công ty xây dựng lòng trung thành thương hiệu.", "lv": "C1", "img": "❤️"}, {"w": "live beyond your means", "ipa": "/lɪv bɪˌjɒnd jɔː ˈmiːnz/", "type": "idiom", "vi": "tiêu xài quá khả năng", "ex": "Too many people live beyond their means on credit.", "gap": "live beyond their means", "exVi": "Quá nhiều người tiêu xài vượt khả năng nhờ tín dụng.", "lv": "C1", "img": "🎢"}, {"w": "tighten your belt", "ipa": "/ˌtaɪtn jɔː ˈbelt/", "type": "idiom", "vi": "thắt lưng buộc bụng", "ex": "During the recession, families had to tighten their belts.", "gap": "tighten their belts", "exVi": "Trong thời kỳ suy thoái, các gia đình phải thắt lưng buộc bụng.", "lv": "C1", "img": "🪢"}]}]}, {"id": "people", "name": "Các mối quan hệ", "en": "Relationships", "groups": [{"id": "people-1", "name": "Gia đình & bạn bè", "en": "Family & friends", "lv": "B1", "words": [{"w": "get on (well) with", "ipa": "/ɡet ˈɒn wɪð/", "type": "phrasal verb", "vi": "hòa hợp với", "ex": "I get on well with my sister's husband.", "gap": "get on well with", "exVi": "Tôi rất hợp với anh rể.", "lv": "B1", "img": "🤝"}, {"w": "trust", "ipa": "/trʌst/", "type": "verb", "vi": "tin tưởng", "ex": "You can trust her with a secret.", "gap": "trust", "exVi": "Bạn có thể tin tưởng giao bí mật cho cô ấy.", "lv": "B1", "img": "🔐"}, {"w": "support", "ipa": "/səˈpɔːt/", "type": "verb", "vi": "ủng hộ, hỗ trợ", "ex": "My parents always support my decisions.", "gap": "support", "exVi": "Bố mẹ tôi luôn ủng hộ các quyết định của tôi.", "lv": "B1", "img": "🫶"}, {"w": "close friend", "ipa": "/ˌkləʊs ˈfrend/", "type": "collocation", "vi": "bạn thân", "ex": "Anna has been my close friend since primary school.", "gap": "close friend", "exVi": "Anna là bạn thân của tôi từ hồi tiểu học.", "lv": "B1", "img": "👭"}, {"w": "relative", "ipa": "/ˈrelətɪv/", "type": "noun", "vi": "họ hàng", "ex": "We visit our relatives in Hue every Tet holiday.", "gap": "relatives", "exVi": "Tết nào chúng tôi cũng về thăm họ hàng ở Huế.", "lv": "B1", "img": "👨‍👩‍👧"}, {"w": "grow up", "ipa": "/ɡrəʊ ˈʌp/", "type": "phrasal verb", "vi": "lớn lên", "ex": "I grew up in a small village near the sea.", "gap": "grew up", "exVi": "Tôi lớn lên ở một ngôi làng nhỏ gần biển.", "lv": "B1", "img": "🌱"}, {"w": "look after", "ipa": "/lʊk ˈɑːftə(r)/", "type": "phrasal verb", "vi": "chăm sóc", "ex": "My grandmother looks after the kids after school.", "gap": "looks after", "exVi": "Bà tôi trông bọn trẻ sau giờ học.", "lv": "B1", "img": "👵"}, {"w": "get married", "ipa": "/ɡet ˈmærid/", "type": "collocation", "vi": "kết hôn", "ex": "My cousin is getting married next summer.", "gap": "getting married", "exVi": "Anh họ tôi sẽ kết hôn vào mùa hè tới.", "lv": "B1", "img": "💒"}, {"w": "neighbour", "ipa": "/ˈneɪbə(r)/", "type": "noun", "vi": "hàng xóm", "ex": "Our neighbours kindly watered our plants while we were away.", "gap": "neighbours", "exVi": "Hàng xóm đã tử tế tưới cây giúp khi chúng tôi đi vắng.", "lv": "B1", "img": "🏘️"}]}, {"id": "people-2", "name": "Cảm xúc & tính cách", "en": "Feelings & personality", "lv": "B1", "words": [{"w": "argue", "ipa": "/ˈɑːɡjuː/", "type": "verb", "vi": "cãi nhau", "ex": "My brother and I often argue about small things.", "gap": "argue", "exVi": "Anh trai và tôi hay cãi nhau vì chuyện vặt.", "lv": "B1", "img": "🗯️"}, {"w": "apologise", "ipa": "/əˈpɒlədʒaɪz/", "type": "verb", "vi": "xin lỗi", "ex": "He apologised for being late to the party.", "gap": "apologised", "exVi": "Anh ấy xin lỗi vì đến bữa tiệc muộn.", "lv": "B1", "img": "🙏"}, {"w": "jealous", "ipa": "/ˈdʒeləs/", "type": "adjective", "vi": "ghen tị", "ex": "She felt jealous when her friend got the job.", "gap": "jealous", "exVi": "Cô ấy thấy ghen tị khi bạn mình được nhận việc.", "lv": "B1", "img": "😒"}, {"w": "generous", "ipa": "/ˈdʒenərəs/", "type": "adjective", "vi": "hào phóng", "ex": "It was very generous of you to pay for dinner.", "gap": "generous", "exVi": "Bạn thật hào phóng khi trả tiền bữa tối.", "lv": "B1", "img": "🎁"}, {"w": "selfish", "ipa": "/ˈselfɪʃ/", "type": "adjective", "vi": "ích kỷ", "ex": "Don't be so selfish and share your sweets.", "gap": "selfish", "exVi": "Đừng ích kỷ thế, chia kẹo đi nào.", "lv": "B1", "img": "🙅"}, {"w": "polite", "ipa": "/pəˈlaɪt/", "type": "adjective", "vi": "lịch sự", "ex": "It's polite to say thank you to the driver.", "gap": "polite", "exVi": "Cảm ơn tài xế là phép lịch sự.", "lv": "B1", "img": "🎩"}, {"w": "cheer up", "ipa": "/tʃɪə(r) ˈʌp/", "type": "phrasal verb", "vi": "làm vui lên", "ex": "We bought her flowers to cheer her up.", "gap": "cheer her up", "exVi": "Chúng tôi mua hoa để làm cô ấy vui lên.", "lv": "B1", "img": "😊"}, {"w": "make friends", "ipa": "/meɪk ˈfrendz/", "type": "collocation", "vi": "kết bạn", "ex": "It's easy to make friends at university.", "gap": "make friends", "exVi": "Kết bạn ở đại học rất dễ.", "lv": "B1", "img": "🧑‍🤝‍🧑"}, {"w": "lose your temper", "ipa": "/luːz jɔː ˈtempə(r)/", "type": "collocation", "vi": "nổi nóng", "ex": "My dad rarely loses his temper with us.", "gap": "loses his temper", "exVi": "Bố tôi hiếm khi nổi nóng với chúng tôi.", "lv": "B1", "img": "😡"}]}, {"id": "people-3", "name": "Hẹn hò & bạn đời", "en": "Dating & partners", "lv": "B2", "words": [{"w": "rely on", "ipa": "/rɪˈlaɪ ɒn/", "type": "phrasal verb", "vi": "dựa vào, tin cậy", "ex": "You can always rely on him in a crisis.", "gap": "rely on", "exVi": "Bạn luôn có thể dựa vào anh ấy lúc khó khăn.", "lv": "B2", "img": "🧱"}, {"w": "ask out", "ipa": "/ɑːsk ˈaʊt/", "type": "phrasal verb", "vi": "mời đi hẹn hò", "ex": "He finally asked her out after months of hesitation.", "gap": "asked her out", "exVi": "Sau nhiều tháng do dự, cuối cùng anh ấy cũng mời cô đi chơi.", "lv": "B2", "img": "🌹"}, {"w": "split up", "ipa": "/splɪt ˈʌp/", "type": "phrasal verb", "vi": "chia tay", "ex": "They split up after five years together.", "gap": "split up", "exVi": "Họ chia tay sau năm năm bên nhau.", "lv": "B2", "img": "💔"}, {"w": "fall in love", "ipa": "/fɔːl ɪn ˈlʌv/", "type": "collocation", "vi": "phải lòng, yêu", "ex": "They fell in love while studying abroad in Paris.", "gap": "fell in love", "exVi": "Họ yêu nhau khi đi du học ở Paris.", "lv": "B2", "img": "😍"}, {"w": "date", "ipa": "/deɪt/", "type": "verb", "vi": "hẹn hò", "ex": "They dated for three years before getting engaged.", "gap": "dated", "exVi": "Họ hẹn hò ba năm trước khi đính hôn.", "lv": "B2", "img": "🍷"}, {"w": "engaged", "ipa": "/ɪnˈɡeɪdʒd/", "type": "adjective", "vi": "đã đính hôn", "ex": "My best friend just got engaged to her boyfriend.", "gap": "engaged", "exVi": "Bạn thân tôi vừa đính hôn với bạn trai.", "lv": "B2", "img": "💍"}, {"w": "faithful", "ipa": "/ˈfeɪθfl/", "type": "adjective", "vi": "chung thủy", "ex": "He has always been faithful to his wife.", "gap": "faithful", "exVi": "Anh ấy luôn chung thủy với vợ.", "lv": "B2", "img": "🦢"}, {"w": "commitment", "ipa": "/kəˈmɪtmənt/", "type": "noun", "vi": "sự gắn bó, cam kết", "ex": "Marriage is a serious long-term commitment.", "gap": "commitment", "exVi": "Hôn nhân là một sự cam kết lâu dài nghiêm túc.", "lv": "B2", "img": "🔗"}, {"w": "tie the knot", "ipa": "/taɪ ðə ˈnɒt/", "type": "idiom", "vi": "kết hôn, nên duyên", "ex": "After ten years together, they finally tied the knot.", "gap": "tied the knot", "exVi": "Sau mười năm bên nhau, cuối cùng họ cũng nên duyên.", "lv": "B2", "img": "🎀"}]}, {"id": "people-4", "name": "Mâu thuẫn & hòa giải", "en": "Conflict & resolving it", "lv": "B2", "words": [{"w": "fall out (with)", "ipa": "/fɔːl ˈaʊt wɪð/", "type": "phrasal verb", "vi": "bất hòa, cạch mặt", "ex": "She fell out with her best friend over money.", "gap": "fell out with", "exVi": "Cô ấy cạch mặt bạn thân vì chuyện tiền bạc.", "lv": "B2", "img": "🙄"}, {"w": "compromise", "ipa": "/ˈkɒmprəmaɪz/", "type": "noun", "vi": "sự thỏa hiệp", "ex": "A good relationship needs compromise on both sides.", "gap": "compromise", "exVi": "Một mối quan hệ tốt cần sự thỏa hiệp từ cả hai phía.", "lv": "B2", "img": "⚖️"}, {"w": "make up", "ipa": "/meɪk ˈʌp/", "type": "phrasal verb", "vi": "làm lành", "ex": "They argued all morning but made up by lunchtime.", "gap": "made up", "exVi": "Họ cãi nhau cả buổi sáng nhưng đến trưa đã làm lành.", "lv": "B2", "img": "🫂"}, {"w": "sort out", "ipa": "/sɔːt ˈaʊt/", "type": "phrasal verb", "vi": "giải quyết", "ex": "Let's sit down and sort out this problem together.", "gap": "sort out", "exVi": "Hãy ngồi lại và cùng giải quyết vấn đề này.", "lv": "B2", "img": "🧩"}, {"w": "misunderstanding", "ipa": "/ˌmɪsʌndəˈstændɪŋ/", "type": "noun", "vi": "sự hiểu lầm", "ex": "The whole argument was caused by a simple misunderstanding.", "gap": "misunderstanding", "exVi": "Cả cuộc cãi vã chỉ do một sự hiểu lầm đơn giản.", "lv": "B2", "img": "❓"}, {"w": "row", "ipa": "/raʊ/", "type": "noun", "vi": "trận cãi vã", "ex": "The neighbours had a terrible row last night.", "gap": "row", "exVi": "Tối qua nhà hàng xóm cãi nhau một trận kinh khủng.", "lv": "B2", "img": "💥"}, {"w": "peer pressure", "ipa": "/ˈpɪə ˌpreʃə(r)/", "type": "noun", "vi": "áp lực từ bạn bè", "ex": "Teenagers often give in to peer pressure.", "gap": "peer pressure", "exVi": "Thanh thiếu niên thường chịu thua áp lực từ bạn bè.", "lv": "B2", "img": "👥"}, {"w": "settle an argument", "ipa": "/ˌsetl ən ˈɑːɡjumənt/", "type": "collocation", "vi": "dàn xếp cuộc tranh cãi", "ex": "We asked our teacher to settle the argument.", "gap": "settle the argument", "exVi": "Chúng tôi nhờ thầy giáo dàn xếp cuộc tranh cãi.", "lv": "B2", "img": "🤚"}, {"w": "clear the air", "ipa": "/ˌklɪə ði ˈeə(r)/", "type": "idiom", "vi": "nói rõ để hết căng thẳng", "ex": "We had a long talk to clear the air.", "gap": "clear the air", "exVi": "Chúng tôi nói chuyện lâu để xóa tan căng thẳng.", "lv": "B2", "img": "🌤️"}, {"w": "get on someone's nerves", "ipa": "/ɡet ɒn ˌsʌmwʌnz ˈnɜːvz/", "type": "idiom", "vi": "làm ai phát bực", "ex": "His constant complaining really gets on my nerves.", "gap": "gets on my nerves", "exVi": "Việc anh ta than phiền liên tục thật sự làm tôi phát bực.", "lv": "B2", "img": "😤"}]}, {"id": "people-5", "name": "Gắn kết & động lực xã hội", "en": "Social bonds & dynamics", "lv": "C1", "words": [{"w": "rapport", "ipa": "/ræˈpɔː(r)/", "type": "noun", "vi": "sự hòa hợp, thấu hiểu", "ex": "She quickly built a rapport with her new clients.", "gap": "rapport", "exVi": "Cô ấy nhanh chóng tạo được sự thân thiết với khách hàng mới.", "lv": "C1", "img": "🔄"}, {"w": "estranged", "ipa": "/ɪˈstreɪndʒd/", "type": "adjective", "vi": "xa cách, ghẻ lạnh", "ex": "He has been estranged from his father for years.", "gap": "estranged", "exVi": "Anh ấy đã xa cách cha mình nhiều năm.", "lv": "C1", "img": "🧊"}, {"w": "reconcile", "ipa": "/ˈrekənsaɪl/", "type": "verb", "vi": "hòa giải", "ex": "The two brothers finally reconciled after a decade apart.", "gap": "reconciled", "exVi": "Hai anh em cuối cùng đã hòa giải sau mười năm xa cách.", "lv": "C1", "img": "🕊️"}, {"w": "close-knit", "ipa": "/ˌkləʊs ˈnɪt/", "type": "adjective", "vi": "gắn bó khăng khít", "ex": "They come from a close-knit farming community.", "gap": "close-knit", "exVi": "Họ đến từ một cộng đồng nông dân gắn bó khăng khít.", "lv": "C1", "img": "🧶"}, {"w": "confide in", "ipa": "/kənˈfaɪd ɪn/", "type": "phrasal verb", "vi": "tâm sự với", "ex": "She has nobody to confide in at work.", "gap": "confide in", "exVi": "Ở chỗ làm cô ấy chẳng có ai để tâm sự.", "lv": "C1", "img": "🤫"}, {"w": "drift apart", "ipa": "/drɪft əˈpɑːt/", "type": "phrasal verb", "vi": "xa dần nhau", "ex": "We drifted apart after we left university.", "gap": "drifted apart", "exVi": "Chúng tôi xa dần nhau sau khi ra trường.", "lv": "C1", "img": "⛵"}, {"w": "strike up a friendship", "ipa": "/straɪk ʌp ə ˈfrendʃɪp/", "type": "collocation", "vi": "bắt đầu kết thân", "ex": "They struck up a friendship on a long train journey.", "gap": "struck up a friendship", "exVi": "Họ kết thân với nhau trên một chuyến tàu dài.", "lv": "C1", "img": "🚆"}, {"w": "mutual respect", "ipa": "/ˌmjuːtʃuəl rɪˈspekt/", "type": "collocation", "vi": "sự tôn trọng lẫn nhau", "ex": "Their partnership is built on mutual respect.", "gap": "mutual respect", "exVi": "Mối quan hệ đối tác của họ dựa trên sự tôn trọng lẫn nhau.", "lv": "C1", "img": "🙇"}, {"w": "on the same wavelength", "ipa": "/ɒn ðə ˌseɪm ˈweɪvleŋθ/", "type": "idiom", "vi": "cùng tần số, hợp ý", "ex": "We were on the same wavelength from the first meeting.", "gap": "on the same wavelength", "exVi": "Chúng tôi hợp ý nhau ngay từ lần gặp đầu.", "lv": "C1", "img": "📡"}, {"w": "alienate", "ipa": "/ˈeɪliəneɪt/", "type": "verb", "vi": "làm xa lánh", "ex": "His arrogance alienated most of his colleagues.", "gap": "alienated", "exVi": "Sự kiêu ngạo của anh ta khiến hầu hết đồng nghiệp xa lánh.", "lv": "C1", "img": "🏝️"}]}]}];
 const LESSONS = [
  {id:"pp-ps",lv:"B1",title:"Hiện tại hoàn thành và Quá khứ đơn",en:"Present perfect vs past simple",
   summary:"Hiện tại hoàn thành nối quá khứ với hiện tại. Quá khứ đơn nói về việc đã kết thúc tại một thời điểm xác định.",
@@ -511,62 +489,109 @@ const LESSONS = [
         ["___ by his success, he started another business.",["Encouraging","Encouraged","Having encouraging"],1,"Anh ấy được khích lệ → bị động: V3."]]}
 ];
 
+/* ===================== SETUP ===================== */
+const LEVELS = ["B1","B2","C1"];
+const LVINFO = {
+  B1:{name:"Trung cấp",desc:"Giao tiếp tự tin về công việc, du lịch và đời sống hằng ngày."},
+  B2:{name:"Trung cao cấp",desc:"Nêu quan điểm, thảo luận, đọc hiểu báo chí."},
+  C1:{name:"Cao cấp",desc:"Diễn đạt tinh tế, trang trọng và học thuật."}
+};
+const ICONS = {
+  work:'<path d="M3 8h18v11H3zM9 8V5h6v3M3 13h18"/>',
+  travel:'<path d="M2 16l20-8-5 12-4-5-5 2z"/>',
+  health:'<path d="M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-3 4.5 4.5 0 0 1 8 3c0 6-8 11-8 11z"/>',
+  env:'<path d="M5 19c0-8 6-14 15-14 0 9-6 15-14 15M5 19l7-7"/>',
+  tech:'<rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/>',
+  edu:'<path d="M2 9l10-5 10 5-10 5zM6 11v5c3 2 9 2 12 0v-5"/>',
+  money:'<rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="3"/>',
+  people:'<circle cx="9" cy="8" r="3.5"/><circle cx="17" cy="9" r="2.5"/><path d="M2 20c0-4 3-6 7-6s7 2 7 6M16 14c3 0 6 2 6 5"/>'
+};
+const TYPES = {
+  "noun":["Danh từ","n.","noun"], "verb":["Động từ","v.","verb"], "adjective":["Tính từ","adj.","adjective"],
+  "adverb":["Trạng từ","adv.","adverb"], "phrasal verb":["Cụm động từ","phr. v.","phrasal"],
+  "collocation":["Cụm từ cố định","colloc.","collocation"], "idiom":["Thành ngữ","idiom","idiom"]
+};
+const WORDS = [], GROUPS = [];
+TOPICS.forEach(t => t.groups.forEach((g, gi) => {
+  g.topic = t.id; g.n = gi + 1; GROUPS.push(g);
+  g.words.forEach(w => { w.id = t.id + ":" + w.w; w.topic = t.id; w.group = g.id; w.clean = w.w.replace(/\s*\([^)]*\)\s*/g, " ").replace(/\s+/g, " ").trim(); WORDS.push(w); });
+}));
+
 /* ===================== STATE ===================== */
 const KEY = "bac-thang-progress-v1";
-let P = {known:{}, grammar:{}};
+let P = {known:{}, grammar:{}, groups:{}, games:{}};
 try { const raw = localStorage.getItem(KEY); if (raw) P = Object.assign(P, JSON.parse(raw)); } catch(e) {}
 function save(){ try { localStorage.setItem(KEY, JSON.stringify(P)); } catch(e) {} }
-
-let S = {view:"home", topic:null, level:"B1", mode:"list", lesson:null, rlevel:"B1"};
-const hot = window.claude && window.claude.hot;
-if (hot && hot.snapshot) hot.snapshot(() => S);
+let S = {view:"home", topic:null, group:null, tab:"learn", game:null, lesson:null, level:"B1", rlevel:"B1", rgame:null};
 
 /* ===================== HELPERS ===================== */
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const shuffle = a => { a = a.slice(); for (let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];} return a; };
 const chip = l => `<span class="lv lv-${l}">${l}</span>`;
+const tt = t => `<span class="tt t-${TYPES[t][2]}">${TYPES[t][0]}</span>`;
 const bar = (v, max, c) => `<div class="bar"${c?` style="--c:var(--${c.toLowerCase()})"`:""}><i style="width:${max?Math.round(v/max*100):0}%"></i></div>`;
 const canSpeak = "speechSynthesis" in window;
 function speak(t){
   if (!canSpeak) return;
-  try { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(t.replace(/\s*\(.*?\)/g,"")); u.lang = "en-GB"; u.rate = .9; speechSynthesis.speak(u); } catch(e) {}
+  try { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(t.replace(/\s*\([^)]*\)/g,"")); u.lang = "en-GB"; u.rate = .9; speechSynthesis.speak(u); } catch(e) {}
 }
+function emojiUrl(e){
+  const cps = [...e].map(c => c.codePointAt(0).toString(16));
+  const name = (e.includes("‍") ? cps : cps.filter(c => c !== "fe0f")).join("-");
+  return "https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/svg/" + name + ".svg";
+}
+const pic = (w, cls = "") => `<span class="pic ${cls}"><img src="${emojiUrl(w.img)}" alt="" loading="lazy" data-e="${esc(w.img)}" onerror="this.replaceWith(document.createTextNode(this.dataset.e))"></span>`;
 const SPK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H2v6h4l5 4zM15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg>';
 const CHECK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>';
+const STAR = c => `<svg viewBox="0 0 24 24" class="${c}" stroke-width="1.5" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg>`;
+const starsOf = pct => pct >= 90 ? 3 : pct >= 70 ? 2 : pct >= 50 ? 1 : 0;
+const stars = (n, label = true) => `<span class="stars"${label?` aria-label="${n}/3 sao"`:""}>${[0,1,2].map(i => STAR(i < n ? "on" : "off")).join("")}</span>`;
 const spkBtn = t => canSpeak ? `<button class="icon-btn" data-speak="${esc(t)}" aria-label="Nghe phát âm: ${esc(t)}">${SPK}</button>` : "";
 const knownBtn = w => `<button class="kbtn" data-known="${esc(w.id)}" aria-pressed="${!!P.known[w.id]}">${CHECK}${P.known[w.id]?"Đã thuộc":"Đánh dấu thuộc"}</button>`;
-const wordsOf = (lv, topic) => WORDS.filter(w => (!lv || lv==="all" || w.lv===lv) && (!topic || w.topic===topic));
+const wordsOf = lv => WORDS.filter(w => !lv || lv === "all" || w.lv === lv);
 const knownIn = list => list.filter(w => P.known[w.id]).length;
-const lessonsOf = lv => LESSONS.filter(l => l.lv===lv);
-const passed = l => (P.grammar[l.id]||0) >= l.quiz.length - 1;
+const groupDone = g => (P.groups[g.id] || 0) >= 70;
+const groupsOf = (lv, topic) => GROUPS.filter(g => (!lv || lv === "all" || g.lv === lv) && (!topic || g.topic === topic));
+const lessonsOf = lv => LESSONS.filter(l => l.lv === lv);
+const passed = l => (P.grammar[l.id] || 0) >= l.quiz.length - 1;
 function levelPct(lv){
-  const ws = wordsOf(lv), ls = lessonsOf(lv);
-  const done = knownIn(ws) + ls.filter(passed).length, total = ws.length + ls.length;
-  return Math.round(done/total*100);
+  const gs = groupsOf(lv), ls = lessonsOf(lv);
+  return Math.round((gs.filter(groupDone).length + ls.filter(passed).length) / (gs.length + ls.length) * 100);
 }
 const currentLevel = () => LEVELS.find(l => levelPct(l) < 80) || "C1";
-const topicName = id => TOPICS.find(t => t.id===id).name;
+const topicOf = id => TOPICS.find(t => t.id === id);
+const groupOf = id => GROUPS.find(g => g.id === id);
 const glyph = id => `<span class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${ICONS[id]}</svg></span>`;
 const seg = (name, items, val) => `<div class="seg" role="group">${items.map(([v,label]) => `<button data-${name}="${v}" aria-pressed="${v===val}">${label}</button>`).join("")}</div>`;
+function typeSummary(words){
+  const c = {}; words.forEach(w => c[w.type] = (c[w.type] || 0) + 1);
+  return Object.keys(TYPES).filter(t => c[t]).map(t => `<span class="tt t-${TYPES[t][2]}">${c[t]} ${TYPES[t][0].toLowerCase()}</span>`).join("");
+}
+function distract(w, pool, field, k = 3){
+  const out = [], seen = new Set([w[field]]);
+  const src = [...shuffle(pool.filter(x => x.group === w.group)), ...shuffle(pool), ...shuffle(WORDS.filter(x => x.topic === w.topic)), ...shuffle(WORDS)];
+  for (const x of src){ if (x.id === w.id || seen.has(x[field])) continue; seen.add(x[field]); out.push(x); if (out.length === k) break; }
+  return out;
+}
 
 /* ===================== VIEWS ===================== */
 function viewHome(){
-  const day = Math.floor(Date.now()/864e5);
-  const w = WORDS[day % WORDS.length];
+  const day = Math.floor(Date.now() / 864e5);
+  const w = WORDS[(day * 37) % WORDS.length];
   const cur = currentLevel();
-  const nextLesson = LESSONS.find(l => !passed(l)) || LESSONS[LESSONS.length-1];
-  const nextTopic = TOPICS.map(t => ({t, left: wordsOf(cur, t.id).filter(x => !P.known[x.id]).length})).sort((a,b) => b.left - a.left)[0];
-  const today = new Date().toLocaleDateString("vi-VN",{weekday:"long",day:"numeric",month:"numeric"});
+  const nextGroup = groupsOf(cur).find(g => !groupDone(g)) || groupsOf(cur)[0];
+  const nextLesson = lessonsOf(cur).find(l => !passed(l)) || LESSONS.find(l => !passed(l)) || LESSONS[0];
+  const today = new Date().toLocaleDateString("vi-VN", {weekday:"long", day:"numeric", month:"numeric"});
   return `<div class="stack">
   <section class="home-top">
     <article class="panel wod">
       <p class="eyebrow">Từ của hôm nay · ${today}</p>
-      <h1 class="hw"><mark class="hl">${esc(w.w)}</mark></h1>
-      <p class="row" style="gap:10px"><span class="ipa">${esc(w.ipa)}</span><span class="pos">${esc(w.pos)}</span>${chip(w.lv)}</p>
+      <div class="wod-head">${pic(w, "lg")}<div><h1 class="hw"><mark class="hl">${esc(w.w)}</mark></h1>
+        <p class="row" style="gap:8px;margin-top:6px"><span class="ipa">${esc(w.ipa)}</span>${tt(w.type)}${chip(w.lv)}</p></div></div>
       <p class="def">${esc(w.vi)}</p>
       <p class="ex">${esc(w.ex)}</p>
-      <div class="row">${spkBtn(w.w)}${knownBtn(w)}<button class="btn ghost" data-topic="${w.topic}">Chủ đề: ${esc(topicName(w.topic))}</button></div>
+      <div class="row">${spkBtn(w.w)}${knownBtn(w)}<a class="btn ghost" href="#/group/${w.group}">Học nhóm từ này</a></div>
     </article>
     <aside class="panel ladder" aria-label="Lộ trình theo cấp độ">
       <p class="eyebrow">Lộ trình từ dễ đến khó</p>
@@ -576,37 +601,36 @@ function viewHome(){
           <span>${l===cur?`<span class="now">Đang học</span>`:""}<b>${l}</b><small>${LVINFO[l].name}</small></span>
           <span class="pct">${p}%</span></button>`; }).join("")}
       </div>
-      <p class="note" style="margin-top:14px;font-size:.88rem">Thuộc 80% từ và đạt bài ngữ pháp của một bậc để lên bậc tiếp theo.</p>
+      <p class="note" style="margin-top:14px;font-size:.88rem">Hoàn thành 80% nhóm từ và bài ngữ pháp của một bậc để lên bậc tiếp theo.</p>
     </aside>
   </section>
   <section>
     <div class="sec-head"><h2>Học tiếp</h2><span class="note">Gợi ý cho bậc ${cur}</span></div>
     <div class="next-grid">
-      <button class="next" data-lesson="${nextLesson.id}">${chip(nextLesson.lv)}<h3>${esc(nextLesson.title)}</h3><p>${esc(nextLesson.en)} · ${nextLesson.quiz.length} câu luyện tập</p><span class="go">Vào bài ngữ pháp →</span></button>
-      <button class="next" data-topic="${nextTopic.t.id}" data-level-set="${cur}">${chip(cur)}<h3>${esc(nextTopic.t.name)}</h3><p>Còn ${nextTopic.left} từ chưa thuộc ở bậc ${cur}</p><span class="go">Học thẻ từ vựng →</span></button>
-      <button class="next" data-go="review" data-rlevel="${cur}">${chip(cur)}<h3>Ôn tập nhanh</h3><p>10 câu trộn từ vựng của mọi chủ đề</p><span class="go">Bắt đầu →</span></button>
+      <a class="next" href="#/group/${nextGroup.id}">${chip(nextGroup.lv)}<h3>${esc(topicOf(nextGroup.topic).name)}: ${esc(nextGroup.name)}</h3><p>${nextGroup.words.length} từ · học xong rồi chơi thử thách</p><span class="go">Vào nhóm từ →</span></a>
+      <a class="next" href="#/lesson/${nextLesson.id}">${chip(nextLesson.lv)}<h3>${esc(nextLesson.title)}</h3><p>${esc(nextLesson.en)} · ${nextLesson.quiz.length} câu luyện tập</p><span class="go">Vào bài ngữ pháp →</span></a>
+      <a class="next" href="#/review" data-rlevel-set="${cur}">${chip(cur)}<h3>Ôn tập bằng trò chơi</h3><p>Trộn từ của mọi chủ đề bậc ${cur}</p><span class="go">Chơi ngay →</span></a>
     </div>
   </section>
   <section>
-    <div class="sec-head"><h2>Chủ đề từ vựng</h2><button class="btn ghost" data-go="vocab">Xem tất cả</button></div>
+    <div class="sec-head"><h2>Chủ đề từ vựng</h2><a class="btn ghost" href="#/vocab">Xem tất cả</a></div>
     ${topicGrid(cur)}
-  </section>
-  </div>`;
+  </section></div>`;
 }
 
 function topicGrid(lv){
   return `<div class="topics">${TOPICS.map(t => {
-    const ws = wordsOf(lv, t.id), k = knownIn(ws);
-    const counts = LEVELS.map(l => `${l} ${wordsOf(l,t.id).length}`).join(" · ");
-    return `<button class="topic" data-topic="${t.id}">${glyph(t.id)}<h3>${esc(t.name)}</h3><p class="en">${esc(t.en)}</p>
-      <div class="count"><span>${k}/${ws.length} đã thuộc${lv!=="all"?` · ${lv}`:""}</span><span>${counts}</span></div>${bar(k, ws.length, lv!=="all"?lv:null)}</button>`;
+    const gs = groupsOf(lv, t.id), done = gs.filter(groupDone).length;
+    const nw = gs.reduce((a, g) => a + g.words.length, 0);
+    return `<a class="topic" href="#/topic/${t.id}">${glyph(t.id)}<h3>${esc(t.name)}</h3><p class="en">${esc(t.en)}</p>
+      <div class="count"><span>${done}/${gs.length} nhóm xong${lv!=="all"?` · ${lv}`:""}</span><span>${nw} từ</span></div>${bar(done, gs.length, lv!=="all"?lv:null)}</a>`;
   }).join("")}</div>`;
 }
 
 function viewVocab(){
   return `<div class="stack"><div>
     <h1>Từ vựng theo chủ đề</h1>
-    <p class="lede">${WORDS.length} từ trong ${TOPICS.length} chủ đề, chia theo bậc B1 → B2 → C1. Chọn bậc rồi chọn chủ đề để học.</p></div>
+    <p class="lede">${WORDS.length} từ trong ${TOPICS.length} chủ đề, chia thành ${GROUPS.length} nhóm nhỏ từ B1 → B2 → C1. Gồm danh từ, động từ, tính từ, cụm động từ, cụm từ cố định và thành ngữ.</p></div>
     <div>
       <div class="toolbar">${seg("level", [["B1","B1"],["B2","B2"],["C1","C1"],["all","Tất cả"]], S.level)}
       <span class="note">${S.level!=="all"?esc(LVINFO[S.level].desc):"Hiển thị mọi cấp độ"}</span></div>
@@ -615,30 +639,66 @@ function viewVocab(){
 }
 
 function viewTopic(){
-  const t = TOPICS.find(x => x.id===S.topic);
-  const ws = wordsOf(S.level, t.id);
-  let body = "";
-  if (S.mode==="list"){
-    const groups = S.level==="all" ? LEVELS : [S.level];
-    body = `<div class="entries">${groups.map(l => {
-      const g = ws.filter(w => w.lv===l);
-      return (S.level==="all" ? `<div class="group-h">${chip(l)} ${LVINFO[l].name}</div>` : "") + g.map(entry).join("");
-    }).join("")}</div>`;
-  } else body = `<div id="tool"></div>`;
+  const t = topicOf(S.topic);
+  const all = t.groups, done = all.filter(groupDone).length;
   return `<div class="stack"><div>
-    <button class="back" data-go="vocab">← Tất cả chủ đề</button>
-    <div class="row" style="margin-top:6px;gap:14px">${glyph(t.id).replace("glyph","glyph").replace('class="glyph"','class="glyph" style="display:grid;place-items:center;width:46px;height:46px;border-radius:12px;background:var(--sunk);color:var(--accent)"')}<div><h1>${esc(t.name)}</h1><p class="note">${esc(t.en)} · ${knownIn(ws)}/${ws.length} từ đã thuộc</p></div></div></div>
-    <div><div class="toolbar">
-      ${seg("level", [["B1","B1"],["B2","B2"],["C1","C1"],["all","Tất cả"]], S.level)}
-      ${seg("mode", [["list","Danh sách"],["cards","Thẻ ghi nhớ"],["quiz","Kiểm tra"]], S.mode)}
-    </div>${body}</div></div>`;
+    <a class="back" href="#/vocab">← Tất cả chủ đề</a>
+    <div class="row" style="margin-top:6px;gap:14px">${glyph(t.id)}<div><h1>${esc(t.name)}</h1>
+      <p class="note">${esc(t.en)} · ${all.reduce((a,g)=>a+g.words.length,0)} từ · ${done}/${all.length} nhóm hoàn thành</p></div></div></div>
+    ${LEVELS.map(l => { const gs = all.filter(g => g.lv === l); if (!gs.length) return ""; return `<section class="lv-block">
+      <div class="lv-head">${chip(l)}<h2>${LVINFO[l].name}</h2></div>
+      <div class="groups">${gs.map(groupCard).join("")}</div></section>`; }).join("")}
+  </div>`;
+}
+function groupCard(g){
+  const best = P.groups[g.id];
+  return `<a class="gcard${groupDone(g)?" done":""}" href="#/group/${g.id}">
+    <div class="pics">${g.words.slice(0,5).map(w => pic(w)).join("")}</div>
+    <div><p class="eyebrow">Nhóm ${g.n} · ${g.words.length} từ</p><h3 style="margin-top:4px">${esc(g.name)}</h3><p class="note" style="font-size:.88rem">${esc(g.en)}</p></div>
+    <div class="types">${typeSummary(g.words)}</div>
+    <div class="meta"><span>${best==null?"Chưa chơi thử thách":groupDone(g)?`Hoàn thành · ${best}%`:`Thử thách ${best}% · cần 70%`}</span>${stars(starsOf(best||0))}</div></a>`;
+}
+
+const GAMES = [
+  {id:"challenge", name:"Thử thách nhóm", desc:"3 vòng liên tiếp: nhìn hình, điền câu, ghép cặp. Đạt 70% để hoàn thành nhóm.", icon:'<path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4"/>'},
+  {id:"pic", name:"Nhìn hình đoán từ", desc:"Xem hình minh họa, chọn đúng từ tiếng Anh.", icon:'<rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/>'},
+  {id:"match", name:"Ghép cặp", desc:"Nối từ tiếng Anh với nghĩa tiếng Việt.", icon:'<path d="M4 6h6M4 12h6M4 18h6M14 6h6M14 12h6M14 18h6M10 6l4 6M10 12l4 6M10 18l4-12"/>'},
+  {id:"memory", name:"Lật hình trí nhớ", desc:"Lật thẻ, tìm cặp hình và từ khớp nhau.", icon:'<rect x="3" y="3" width="8" height="8" rx="1.5"/><rect x="13" y="3" width="8" height="8" rx="1.5"/><rect x="3" y="13" width="8" height="8" rx="1.5"/><rect x="13" y="13" width="8" height="8" rx="1.5"/>'},
+  {id:"gap", name:"Điền vào câu", desc:"Chọn từ đúng cho chỗ trống trong câu ví dụ.", icon:'<path d="M3 7h18M3 12h5M16 12h5M3 17h12M9 12h6" /><path d="M9 14h6" stroke-dasharray="2 2"/>'},
+  {id:"spell", name:"Xếp chữ", desc:"Nhìn hình và nghĩa, xếp các chữ cái thành từ.", icon:'<rect x="2" y="7" width="6" height="10" rx="1"/><rect x="9" y="7" width="6" height="10" rx="1"/><rect x="16" y="7" width="6" height="10" rx="1"/>'},
+  {id:"listen", name:"Nghe và chọn hình", desc:"Nghe phát âm, chọn hình minh họa đúng.", icon:'<path d="M11 5L6 9H2v6h4l5 4zM15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/>', speech:true},
+  {id:"speed", name:"Đúng hay sai 45 giây", desc:"Từ và nghĩa có khớp không? Trả lời càng nhiều càng tốt.", icon:'<circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M9 2h6"/>'}
+].filter(g => !g.speech || canSpeak);
+
+function viewGroup(){
+  const g = groupOf(S.group), t = topicOf(g.topic), idx = t.groups.indexOf(g);
+  const tabs = seg("tab", [["learn","Học từ"],["cards","Thẻ ghi nhớ"],["games","Trò chơi"]], S.tab);
+  let body = "";
+  if (S.tab === "learn"){
+    body = `<div class="entries">${g.words.map(entry).join("")}</div>
+      <div class="cta"><div><h3>Học xong ${g.words.length} từ?</h3><p class="note">Chơi Thử thách nhóm để kiểm tra và hoàn thành nhóm này.</p></div>
+      <a class="btn primary" href="#/group/${g.id}/games/challenge">Chơi thử thách</a></div>`;
+  } else if (S.tab === "cards") body = `<div id="tool"></div>`;
+  else if (S.game) body = `<div class="gamebar"><a class="back" href="#/group/${g.id}/games">← Chọn trò khác</a><strong>${esc(GAMES.find(x=>x.id===S.game).name)}</strong></div><div id="tool"></div>`;
+  else body = gameMenu(id => `#/group/${g.id}/games/${id}`, id => id === "challenge" ? P.groups[g.id] : P.games[g.id + ":" + id]);
+  const nextG = t.groups[idx + 1];
+  return `<div class="stack"><div>
+    <a class="back" href="#/topic/${t.id}">← ${esc(t.name)}</a>
+    <p class="row" style="margin:8px 0 6px;gap:8px">${chip(g.lv)}<span class="eyebrow">Nhóm ${g.n} / ${t.groups.length}</span>${stars(starsOf(P.groups[g.id]||0))}</p>
+    <h1>${esc(g.name)}</h1><p class="note" style="margin-top:4px">${esc(g.en)} · ${g.words.length} từ</p></div>
+    <div><div class="toolbar">${tabs}${nextG?`<a class="btn ghost" href="#/group/${nextG.id}">Nhóm tiếp: ${esc(nextG.name)} →</a>`:""}</div>${body}</div></div>`;
+}
+function gameMenu(href, bestOf){
+  return `<div class="games">${GAMES.map(gm => { const b = bestOf(gm.id);
+    return `<a class="game${gm.id==="challenge"?" hero":""}" href="${href(gm.id)}"><span class="gi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${gm.icon}</svg></span>
+      <h3>${esc(gm.name)}</h3><p>${esc(gm.desc)}</p>${b!=null?`<span class="best">Tốt nhất: ${b}%</span>`:""}</a>`; }).join("")}</div>`;
 }
 
 function entry(w){
-  return `<div class="entry${P.known[w.id]?" known":""}">
-    <div class="line1"><span class="w"><mark class="hl">${esc(w.w)}</mark></span><span class="ipa">${esc(w.ipa)}</span><span class="pos">${esc(w.pos)}</span>${chip(w.lv)}</div>
+  return `<div class="entry${P.known[w.id]?" known":""}">${pic(w)}
+    <div class="line1"><span class="w"><mark class="hl">${esc(w.w)}</mark></span><span class="ipa">${esc(w.ipa)}</span>${tt(w.type)}</div>
     <div class="vi">${esc(w.vi)}</div>
-    <div class="ex">${esc(w.ex)}</div>
+    <div><div class="ex">${esc(w.ex)}</div><div class="exvi">${esc(w.exVi)}</div></div>
     <div class="acts">${spkBtn(w.w)}${knownBtn(w)}</div></div>`;
 }
 
@@ -650,14 +710,14 @@ function viewGrammar(){
       <div class="lv-head">${chip(l)}<h2>${LVINFO[l].name}</h2><span class="note">${ls.filter(passed).length}/${ls.length} bài đạt</span></div>
       <div class="lessons">${ls.map(x => { const n = LESSONS.indexOf(x)+1, sc = P.grammar[x.id];
         const st = sc==null ? `<span class="status">Chưa học</span>` : passed(x) ? `<span class="status pass">Đạt ${sc}/${x.quiz.length}</span>` : `<span class="status retry">Cần ôn ${sc}/${x.quiz.length}</span>`;
-        return `<button class="lesson" data-lesson="${x.id}"><span class="n">${n}</span><span><span class="t">${esc(x.title)}</span><br><span class="e">${esc(x.en)}</span></span>${st}</button>`; }).join("")}</div>
+        return `<a class="lesson" href="#/lesson/${x.id}"><span class="n">${n}</span><span><span class="t">${esc(x.title)}</span><br><span class="e">${esc(x.en)}</span></span>${st}</a>`; }).join("")}</div>
     </section>`; }).join("")}</div>`;
 }
 
 function viewLesson(){
-  const L = LESSONS.find(x => x.id===S.lesson), n = LESSONS.indexOf(L);
+  const L = LESSONS.find(x => x.id === S.lesson), n = LESSONS.indexOf(L);
   return `<div class="doc">
-    <div><button class="back" data-go="grammar">← Danh sách bài</button>
+    <div><a class="back" href="#/grammar">← Danh sách bài</a>
       <p class="row" style="margin:8px 0 6px;gap:8px">${chip(L.lv)}<span class="eyebrow">Bài ${n+1} / ${LESSONS.length}</span></p>
       <h1>${esc(L.title)}</h1><p class="note" style="margin-top:4px">${esc(L.en)}</p>
       <p class="lede" style="color:var(--ink);margin-top:14px">${esc(L.summary)}</p></div>
@@ -671,157 +731,335 @@ function viewLesson(){
 
 function viewReview(){
   const lv = S.rlevel;
-  const unknown = wordsOf(lv).filter(w => !P.known[w.id]).length;
+  let body;
+  if (S.rgame === "cards") body = `<div class="gamebar"><a class="back" href="#/review">← Chọn trò khác</a><strong>Thẻ từ chưa thuộc</strong></div><div id="tool"></div>`;
+  else if (S.rgame === "grammar") body = `<div class="gamebar"><a class="back" href="#/review">← Chọn trò khác</a><strong>Ngữ pháp hỗn hợp</strong></div><div id="tool"></div>`;
+  else if (S.rgame) body = `<div class="gamebar"><a class="back" href="#/review">← Chọn trò khác</a><strong>${esc(GAMES.find(x=>x.id===S.rgame).name)}</strong></div><div id="tool"></div>`;
+  else body = gameMenu(id => `#/review/${id}`, () => null).replace("Thử thách nhóm", "Thử thách tổng hợp").replace("Đạt 70% để hoàn thành nhóm.", "12 từ ngẫu nhiên của bậc " + lv + ".") +
+    `<div class="review-grid" style="margin-top:12px">
+      <a class="next" href="#/review/grammar"><h3>Ngữ pháp hỗn hợp</h3><p>8 câu từ ${lessonsOf(lv).length} bài ngữ pháp bậc ${lv}</p><span class="go">Bắt đầu →</span></a>
+      <a class="next" href="#/review/cards"><h3>Thẻ từ chưa thuộc</h3><p>${wordsOf(lv).filter(w => !P.known[w.id]).length} từ bậc ${lv} chưa đánh dấu thuộc</p><span class="go">Học thẻ →</span></a></div>`;
   return `<div class="stack"><div>
-    <h1>Ôn tập</h1><p class="lede">Trộn câu hỏi từ mọi chủ đề và bài ngữ pháp của một bậc.</p></div>
-    <div class="toolbar">${seg("rlevel", LEVELS.map(l => [l,l]), lv)}<span class="note">${esc(LVINFO[lv].desc)}</span></div>
-    <div class="review-grid">
-      <button class="next" data-start="vocab"><h3>Từ vựng hỗn hợp</h3><p>10 câu chọn nghĩa, chọn từ · ${wordsOf(lv).length} từ bậc ${lv}</p><span class="go">Bắt đầu →</span></button>
-      <button class="next" data-start="grammar"><h3>Ngữ pháp hỗn hợp</h3><p>8 câu từ ${lessonsOf(lv).length} bài ngữ pháp bậc ${lv}</p><span class="go">Bắt đầu →</span></button>
-      <button class="next" data-start="cards"><h3>Thẻ từ chưa thuộc</h3><p>${unknown} từ bậc ${lv} chưa đánh dấu thuộc</p><span class="go">Học thẻ →</span></button>
-    </div>
-    <div id="tool"></div></div>`;
+    <h1>Ôn tập</h1><p class="lede">Trộn từ vựng của mọi chủ đề trong một bậc và ôn bằng trò chơi.</p></div>
+    <div><div class="toolbar">${seg("rlevel", LEVELS.map(l => [l,l]), lv)}<span class="note">${esc(LVINFO[lv].desc)}</span></div>${body}</div></div>`;
 }
 
-/* ===================== TOOLS ===================== */
-function vocabQuestions(list, n){
-  return shuffle(list).slice(0, n).map(w => {
-    const pool = shuffle(WORDS.filter(x => x.id!==w.id && x.lv===w.lv)).concat(shuffle(WORDS.filter(x => x.lv!==w.lv)));
-    const toVi = Math.random() < .55;
-    const seen = new Set([toVi ? w.vi : w.w]), opts = [];
-    for (const x of pool){ const v = toVi ? x.vi : x.w; if (!seen.has(v)){ seen.add(v); opts.push(v); } if (opts.length===3) break; }
-    return toVi
-      ? {prompt:`<span class="big">${esc(w.w)}</span> <span class="ipa" style="font-size:1rem">${esc(w.ipa)}</span>`, sub:"Từ này nghĩa là gì?", options:[w.vi,...opts], answer:0, explain:w.ex, speak:w.w}
-      : {prompt:`Từ nào có nghĩa “${esc(w.vi)}”?`, sub:esc(w.pos), options:[w.w,...opts], answer:0, explain:w.ex, speak:w.w};
-  });
+/* ===================== QUIZ ENGINE ===================== */
+function resultHtml(score, total, msg, extra = ""){
+  const pct = Math.round(score / total * 100);
+  return `<div class="quiz result"><p class="eyebrow">Kết quả</p>${stars(starsOf(pct))}<p class="score">${score}/${total}</p>
+    <p>${msg || (pct===100?"Hoàn hảo. Bạn đã nắm chắc phần này.":pct>=70?"Tốt lắm. Xem lại những câu sai rồi học tiếp.":pct>=50?"Khá ổn. Hãy ôn lại và chơi thêm một lượt.":"Hãy xem lại các từ rồi thử lại nhé.")}</p>
+    <div class="row" style="justify-content:center"><button class="btn" data-again>Chơi lại</button>${extra}</div></div>`;
 }
-function grammarQuestions(lessons, n){
-  const all = lessons.flatMap(l => l.quiz.map(q => ({q, l})));
-  return shuffle(all).slice(0, n).map(({q, l}) => ({
-    prompt: esc(q[0]).replace("___", '<span class="blank"></span>'), sub: lessons.length>1 ? esc(l.title) : "",
-    options: q[1], answer: q[2], explain: q[3]
-  }));
-}
+function bindAgain(el, fn){ const b = el.querySelector("[data-again]"); if (b) b.onclick = fn; }
 
+// Generic multiple choice. q: {prompt, sub, options[], answer, explain, speak, optHtml(opt)->html, grid, auto}
 function quiz(el, make, opts = {}){
-  const qs = make().map(q => { const ord = shuffle(q.options.map((_,k) => k)); return {...q, options: ord.map(k => q.options[k]), answer: ord.indexOf(q.answer)}; });
-  let i = 0, score = 0;
-  const n = qs.length;
+  const qs = make().map(q => { const ord = shuffle(q.options.map((_, k) => k)); return {...q, options: ord.map(k => q.options[k]), answer: ord.indexOf(q.answer)}; });
+  let i = 0, score = 0; const n = qs.length;
   if (!n){ el.innerHTML = `<p class="empty">Chưa có câu hỏi cho lựa chọn này.</p>`; return; }
   function draw(){
-    if (i >= n) return done();
+    if (i >= n) return finish();
     const q = qs[i];
     el.innerHTML = `<div class="quiz">
-      <div class="qhead"><span>Câu ${i+1} / ${n}</span><span>Đúng ${score}</span></div>${bar(i, n)}
-      <p class="qprompt">${q.prompt}</p>${q.sub?`<p class="qsub">${q.sub}</p>`:""}
-      <div class="opts">${q.options.map((o,k) => `<button class="opt" data-k="${k}">${esc(o)}</button>`).join("")}</div>
+      <div class="qhead"><span>${opts.label ? opts.label + " · " : ""}Câu ${i+1} / ${n}</span><span>Đúng ${score}</span></div>${bar(i, n)}
+      <div class="qprompt">${q.prompt}</div>${q.sub?`<p class="qsub">${q.sub}</p>`:""}
+      <div class="opts${q.grid?" pics4":""}">${q.options.map((o,k) => `<button class="opt${q.optHtml?" picopt":""}" data-k="${k}"${q.optHtml?` aria-label="Lựa chọn ${k+1}"`:""}>${q.optHtml ? q.optHtml(o) : esc(o)}</button>`).join("")}</div>
       <div class="qfb" aria-live="polite"></div></div>`;
     el.querySelectorAll(".opt").forEach(b => b.onclick = () => pick(+b.dataset.k));
+    const play = el.querySelector("[data-play]"); if (play) play.onclick = () => speak(play.dataset.play);
+    if (q.auto) speak(q.auto);
   }
   function pick(k){
-    const q = qs[i], ok = k===q.answer;
-    if (ok) score++;
-    el.querySelectorAll(".opt").forEach((b,j) => { b.disabled = true; if (j===q.answer) b.classList.add("right"); else if (j===k) b.classList.add("wrong"); });
+    const q = qs[i], ok = k === q.answer; if (ok) score++;
+    el.querySelectorAll(".opt").forEach((b, j) => { b.disabled = true; if (j === q.answer) b.classList.add("right"); else if (j === k) b.classList.add("wrong"); });
     const fb = el.querySelector(".qfb");
-    fb.innerHTML = `<p class="${ok?"ok":"no"}">${ok?"Chính xác.":"Chưa đúng. Đáp án: "+esc(q.options[q.answer])+"."} <span class="why">${esc(q.explain||"")}</span></p>
-      <div class="row">${q.speak?spkBtn(q.speak):""}<button class="btn primary" id="qnext">${i+1<n?"Câu tiếp":"Xem kết quả"}</button></div>`;
+    const ans = q.answerText || (q.optHtml ? "" : q.options[q.answer]);
+    fb.innerHTML = `<p class="${ok?"ok":"no"}">${ok?"Chính xác.":"Chưa đúng."}${!ok&&ans?" Đáp án: "+esc(ans)+".":""} <span class="why">${esc(q.explain||"")}</span></p>
+      <div class="row">${q.speak?spkBtn(q.speak):""}<button class="btn primary" id="qnext">${i+1<n?"Câu tiếp":opts.silent?"Tiếp tục":"Xem kết quả"}</button></div>`;
     const nx = fb.querySelector("#qnext"); nx.onclick = () => { i++; draw(); }; nx.focus({preventScroll:true});
   }
-  function done(){
-    opts.onDone && opts.onDone(score, n);
-    const r = score/n;
-    el.innerHTML = `<div class="quiz result"><p class="eyebrow">Kết quả</p><p class="score">${score}/${n}</p>
-      <p>${r===1?"Hoàn hảo. Bạn đã nắm chắc phần này.":r>=.75?"Tốt lắm. Xem lại những câu sai rồi học tiếp.":r>=.5?"Khá ổn. Hãy ôn lại và làm thêm một lượt.":"Hãy xem lại bài học rồi thử lại nhé."}</p>
-      <div class="row" style="justify-content:center"><button class="btn" id="qagain">Làm lại</button>${opts.extra||""}</div></div>`;
-    el.querySelector("#qagain").onclick = () => quiz(el, make, opts);
+  function finish(){
+    if (opts.onDone) opts.onDone(score, n);
+    if (opts.silent) return;
+    el.innerHTML = resultHtml(score, n, null, opts.extra || "");
+    bindAgain(el, () => quiz(el, make, opts));
   }
   draw();
 }
 
+/* ===================== GAMES ===================== */
+const GAME_RUNNERS = {
+  pic(el, words, done, o = {}){
+    quiz(el, () => shuffle(words).slice(0, o.n || 8).map(w => ({
+      prompt:`<div class="qcenter">${pic(w, "xl")}<span>Đây là từ nào?</span></div>`, sub:`<span class="row" style="justify-content:center">${tt(w.type)}</span>`,
+      options:[w.w, ...distract(w, words, "w").map(x => x.w)], answer:0, explain:`${w.w}: ${w.vi}`, speak:w.w
+    })), {onDone:done, silent:o.silent, label:o.label, extra:o.extra});
+  },
+  gap(el, words, done, o = {}){
+    quiz(el, () => shuffle(words).slice(0, o.n || 8).map(w => ({
+      prompt: esc(w.ex).replace(esc(w.gap), '<span class="blank"></span>'), sub: esc(w.exVi),
+      options:[w.gap, ...distract(w, words, "gap").map(x => x.gap)], answer:0, explain:`${w.w}: ${w.vi}`, speak:w.ex
+    })), {onDone:done, silent:o.silent, label:o.label, extra:o.extra});
+  },
+  listen(el, words, done, o = {}){
+    quiz(el, () => shuffle(words).slice(0, o.n || 8).map(w => {
+      const opts = [w, ...distract(w, words, "img")];
+      return {prompt:`<div class="qcenter"><button class="playbig" data-play="${esc(w.clean)}" aria-label="Nghe lại">${SPK}</button><span>Nghe và chọn hình đúng</span></div>`,
+        options: opts.map(x => x.id), optHtml: id => pic(WORDS.find(x => x.id === id)), grid:true, auto:w.clean,
+        answer:0, answerText:w.w, explain:`${w.w}: ${w.vi}`, speak:w.w};
+    }), {onDone:done, silent:o.silent, label:o.label, extra:o.extra});
+  },
+  match(el, words, done, o = {}){
+    const set = shuffle(words).slice(0, o.n || 6);
+    const L = shuffle(set), R = shuffle(set);
+    let sel = null, mistakes = 0, left = set.length; const t0 = Date.now();
+    el.innerHTML = `<div class="quiz"><div class="qhead"><span>${o.label?o.label+" · ":""}Ghép từ với nghĩa</span><span id="mm">Sai 0</span></div>
+      <div class="match"><div class="col">${L.map(w => `<button class="tile" data-side="L" data-id="${esc(w.id)}">${esc(w.w)}</button>`).join("")}</div>
+      <div class="col">${R.map(w => `<button class="tile vi" data-side="R" data-id="${esc(w.id)}">${esc(w.vi)}</button>`).join("")}</div></div></div>`;
+    el.querySelectorAll(".tile").forEach(b => b.onclick = () => {
+      if (b.classList.contains("ok")) return;
+      if (!sel || sel.dataset.side === b.dataset.side){ if (sel) sel.classList.remove("sel"); sel = b; b.classList.add("sel"); if (b.dataset.side === "L") speak(WORDS.find(x => x.id === b.dataset.id).clean); return; }
+      if (sel.dataset.id === b.dataset.id){
+        [sel, b].forEach(x => { x.classList.remove("sel"); x.classList.add("ok"); x.disabled = true; }); sel = null;
+        if (--left === 0){
+          const score = Math.max(0, set.length - mistakes), secs = Math.round((Date.now() - t0) / 1000);
+          setTimeout(() => {
+            if (done) done(score, set.length);
+            if (o.silent) return;
+            el.innerHTML = resultHtml(score, set.length, `Ghép xong trong ${secs} giây, sai ${mistakes} lần.`, o.extra || "");
+            bindAgain(el, () => GAME_RUNNERS.match(el, words, done, o));
+          }, 500);
+        }
+      } else {
+        mistakes++; el.querySelector("#mm").textContent = "Sai " + mistakes;
+        const a = sel; [a, b].forEach(x => { x.classList.remove("sel"); x.classList.add("err"); });
+        setTimeout(() => [a, b].forEach(x => x.classList.remove("err")), 450); sel = null;
+      }
+    });
+  },
+  memory(el, words, done, o = {}){
+    const set = shuffle(words).slice(0, 6);
+    const cards = shuffle(set.flatMap(w => [{w, k:"p"}, {w, k:"w"}]));
+    let open = [], moves = 0, found = 0, lock = false;
+    el.innerHTML = `<div class="quiz"><div class="qhead"><span>Tìm cặp hình và từ</span><span id="mv">Lượt 0</span></div>
+      <div class="mem">${cards.map((c, i) => `<button class="mcard" data-i="${i}" aria-label="Thẻ ${i+1}"><span class="q">?</span></button>`).join("")}</div></div>`;
+    const btns = [...el.querySelectorAll(".mcard")];
+    const face = c => c.k === "p" ? pic(c.w) : esc(c.w.w);
+    btns.forEach(b => b.onclick = () => {
+      const i = +b.dataset.i, c = cards[i];
+      if (lock || b.classList.contains("up") || b.classList.contains("ok")) return;
+      b.classList.add("up"); b.innerHTML = face(c); open.push(i);
+      if (c.k === "w") speak(c.w.clean);
+      if (open.length < 2) return;
+      moves++; el.querySelector("#mv").textContent = "Lượt " + moves;
+      const [a, z] = open.map(j => cards[j]); const ba = btns[open[0]], bz = btns[open[1]]; open = [];
+      if (a.w.id === z.w.id){
+        [ba, bz].forEach(x => { x.classList.remove("up"); x.classList.add("ok"); x.disabled = true; });
+        if (++found === set.length){
+          const score = Math.max(0, Math.round(set.length - (moves - set.length) / 2));
+          setTimeout(() => { if (done) done(score, set.length); if (o.silent) return;
+            el.innerHTML = resultHtml(score, set.length, `Hoàn thành sau ${moves} lượt lật (tối thiểu ${set.length}).`, o.extra || "");
+            bindAgain(el, () => GAME_RUNNERS.memory(el, words, done, o)); }, 600);
+        }
+      } else { lock = true; setTimeout(() => { [ba, bz].forEach(x => { x.classList.remove("up"); x.innerHTML = '<span class="q">?</span>'; }); lock = false; }, 900); }
+    });
+  },
+  spell(el, words, done, o = {}){
+    const pool = words.filter(w => w.clean.replace(/[^a-z]/gi, "").length <= 12);
+    const set = shuffle(pool.length >= 3 ? pool : words).slice(0, o.n || 5);
+    let i = 0, score = 0;
+    function draw(){
+      if (i >= set.length){ if (done) done(score, set.length); if (o.silent) return;
+        el.innerHTML = resultHtml(score, set.length, null, o.extra || ""); bindAgain(el, () => GAME_RUNNERS.spell(el, words, done, o)); return; }
+      const w = set[i], target = w.clean.toLowerCase();
+      const chars = [...target];
+      const letters = shuffle(chars.map((ch, k) => ({ch, k})).filter(x => /[a-z]/.test(x.ch)));
+      let filled = [], tries = 0;
+      el.innerHTML = `<div class="quiz"><div class="qhead"><span>Từ ${i+1} / ${set.length}</span><span>Đúng ${score}</span></div>${bar(i, set.length)}
+        <div class="qcenter">${pic(w, "lg")}<p class="qprompt" style="font-size:1.1rem">${esc(w.vi)}</p><span class="row" style="justify-content:center">${tt(w.type)}</span></div>
+        <div class="slots" id="slots">${chars.map(ch => /[a-z]/.test(ch) ? `<span class="slot"></span>` : ch === " " ? `<span class="slot sp"></span>` : `<span class="slot fixed">${esc(ch)}</span>`).join("")}</div>
+        <div class="letters">${letters.map((x, j) => `<button class="letter" data-j="${j}">${x.ch}</button>`).join("")}</div>
+        <div class="row" style="justify-content:center"><button class="btn" id="sdel">Xóa</button><button class="btn ghost" id="sskip">Xem đáp án</button></div>
+        <p class="flashfb" id="sfb" aria-live="polite"></p></div>`;
+      const slotEls = [...el.querySelectorAll(".slot")].filter(s => !s.classList.contains("sp") && !s.classList.contains("fixed"));
+      const lbtn = [...el.querySelectorAll(".letter")];
+      const paint = () => slotEls.forEach((s, k) => s.textContent = filled[k] != null ? letters[filled[k]].ch : "");
+      const next = (ok) => { if (ok) score++; setTimeout(() => { i++; draw(); }, ok ? 700 : 1600); };
+      lbtn.forEach(b => b.onclick = () => {
+        if (filled.length >= slotEls.length) return;
+        filled.push(+b.dataset.j); b.disabled = true; paint();
+        if (filled.length === slotEls.length){
+          const guess = filled.map(j => letters[j].ch).join(""), want = target.replace(/[^a-z]/g, "");
+          const box = el.querySelector("#slots");
+          if (guess === want){ box.classList.add("ok"); el.querySelector("#sfb").textContent = "Chính xác!"; speak(w.clean); lbtn.forEach(x => x.disabled = true); next(tries === 0); }
+          else { tries++; box.classList.add("err"); el.querySelector("#sfb").textContent = tries >= 2 ? "Đáp án: " + w.clean : "Chưa đúng, thử lại.";
+            if (tries >= 2){ lbtn.forEach(x => x.disabled = true); next(false); }
+            else setTimeout(() => { box.classList.remove("err"); filled = []; lbtn.forEach(x => x.disabled = false); paint(); }, 650); }
+        }
+      });
+      el.querySelector("#sdel").onclick = () => { const j = filled.pop(); if (j != null){ lbtn[j].disabled = false; paint(); } };
+      el.querySelector("#sskip").onclick = () => { el.querySelector("#sfb").textContent = "Đáp án: " + w.clean; speak(w.clean); lbtn.forEach(x => x.disabled = true); next(false); };
+    }
+    draw();
+  },
+  speed(el, words, done, o = {}){
+    let left = 45, right = 0, total = 0, cur, truth, timer;
+    el.innerHTML = `<div class="quiz qcenter"><p class="qprompt">Từ và nghĩa có khớp nhau không?</p><p class="note">45 giây. Bấm Đúng hoặc Sai, hoặc dùng phím ← →.</p><button class="btn primary" id="sgo">Bắt đầu</button></div>`;
+    el.querySelector("#sgo").onclick = start;
+    function nextItem(){
+      cur = words[Math.floor(Math.random() * words.length)]; truth = Math.random() < .5;
+      const shown = truth ? cur.vi : distract(cur, words, "vi", 1)[0].vi;
+      el.querySelector("#sw").innerHTML = `${pic(cur, "lg")}<div class="qprompt"><span class="big" style="font-family:var(--f-display);font-size:1.7rem;font-weight:800">${esc(cur.w)}</span></div><p style="font-size:1.15rem">= ${esc(shown)} ?</p>`;
+    }
+    function answer(v){
+      if (left <= 0) return; total++; const ok = v === truth; if (ok) right++;
+      const fb = el.querySelector("#sfb"); fb.textContent = ok ? "Đúng!" : `Sai: ${cur.w} = ${cur.vi}`; fb.style.color = ok ? "var(--good)" : "var(--bad)";
+      el.querySelector("#sc").textContent = `Đúng ${right}/${total}`; nextItem();
+    }
+    function key(e){ if (e.key === "ArrowLeft") answer(true); if (e.key === "ArrowRight") answer(false); }
+    function start(){
+      el.innerHTML = `<div class="quiz"><div class="qhead"><span class="timer" id="tm">45s</span><span id="sc">Đúng 0/0</span></div>
+        <div class="qcenter" id="sw"></div><div class="tf"><button class="btn yes" id="ty">Đúng</button><button class="btn no" id="tn">Sai</button></div><p class="flashfb" id="sfb" aria-live="polite"></p></div>`;
+      el.querySelector("#ty").onclick = () => answer(true); el.querySelector("#tn").onclick = () => answer(false);
+      document.addEventListener("keydown", key); nextItem();
+      timer = setInterval(() => {
+        const tm = el.querySelector("#tm"); if (!tm){ clearInterval(timer); document.removeEventListener("keydown", key); return; }
+        left--; tm.textContent = left + "s";
+        if (left <= 0){ clearInterval(timer); document.removeEventListener("keydown", key);
+          if (done) done(right, Math.max(total, 1));
+          el.innerHTML = resultHtml(right, Math.max(total, 1), `Bạn trả lời ${total} câu trong 45 giây, đúng ${right} câu.`, o.extra || "");
+          bindAgain(el, () => GAME_RUNNERS.speed(el, words, done, o)); }
+      }, 1000);
+    }
+  },
+  challenge(el, words, done, o = {}){
+    const rounds = [["pic","Nhìn hình đoán từ",4],["gap","Điền vào câu",4],["match","Ghép cặp",6]];
+    let r = 0, score = 0, total = 0;
+    function run(){
+      if (r >= rounds.length){
+        const pct = Math.round(score / total * 100);
+        if (done) done(score, total);
+        el.innerHTML = resultHtml(score, total, pct >= 70 ? (o.passMsg || "Bạn đã hoàn thành thử thách.") : "Cần đạt 70% để hoàn thành. Ôn lại các từ rồi thử lần nữa nhé.", o.extra || "");
+        bindAgain(el, () => GAME_RUNNERS.challenge(el, words, done, o)); return;
+      }
+      const [id, name, n] = rounds[r];
+      GAME_RUNNERS[id](el, words, (s, t) => {
+        score += s; total += t; r++;
+        if (r < rounds.length){
+          el.innerHTML = `<div class="quiz result"><p class="eyebrow">Xong vòng ${r} / ${rounds.length}</p><p class="score">${s}/${t}</p><p>Tiếp theo: ${rounds[r][1]}</p><button class="btn primary" id="cnext">Vào vòng ${r+1}</button></div>`;
+          const b = el.querySelector("#cnext"); b.onclick = run; b.focus({preventScroll:true});
+        } else run();
+      }, {n, silent:true, label:`Vòng ${r+1}: ${name}`});
+    }
+    run();
+  }
+};
+
 function flash(el, list){
   const deck = [...list.filter(w => !P.known[w.id]), ...list.filter(w => P.known[w.id])];
   let i = 0, got = 0, flipped = false;
-  if (!deck.length){ el.innerHTML = `<p class="empty">Không có từ nào trong lựa chọn này.</p>`; return; }
+  if (!deck.length){ el.innerHTML = `<p class="empty">Bạn đã thuộc hết các từ trong lựa chọn này.</p>`; return; }
   function draw(){
     if (i >= deck.length){
       el.innerHTML = `<div class="quiz result"><p class="eyebrow">Hết bộ thẻ</p><p class="score">${got}/${deck.length}</p><p>từ bạn đã nhớ trong lượt này.</p>
-        <div class="row" style="justify-content:center"><button class="btn primary" id="fagain">Học lại từ đầu</button></div></div>`;
-      el.querySelector("#fagain").onclick = () => flash(el, list); return;
+        <div class="row" style="justify-content:center"><button class="btn primary" data-again>Học lại từ đầu</button></div></div>`;
+      bindAgain(el, () => flash(el, list)); return;
     }
     const w = deck[i]; flipped = false;
     el.innerHTML = `<div class="fc">
       <div class="fc-meta"><span>Thẻ ${i+1} / ${deck.length}</span><span>Đã nhớ ${got}</span></div>${bar(i, deck.length)}
-      <div class="card" id="card" role="button" tabindex="0" aria-label="Lật thẻ">
+      <div class="card" id="card" role="button" tabindex="0" aria-label="Lật thẻ" style="height:340px">
         <div class="card-in">
-          <div class="face front">${chip(w.lv)}<div class="big">${esc(w.w)}</div><div><span class="ipa">${esc(w.ipa)}</span> <span class="pos">${esc(w.pos)}</span></div><span class="hint">Chạm để xem nghĩa</span></div>
-          <div class="face back"><div class="vi">${esc(w.vi)}</div><div class="ex">${esc(w.ex)}</div><span class="hint">Chạm để lật lại</span></div>
+          <div class="face front">${pic(w, "lg")}<div class="big">${esc(w.w)}</div><div class="row" style="justify-content:center"><span class="ipa">${esc(w.ipa)}</span>${tt(w.type)}</div><span class="hint">Chạm để xem nghĩa</span></div>
+          <div class="face back"><div class="vi">${esc(w.vi)}</div><div class="ex">${esc(w.ex)}</div><div class="exvi">${esc(w.exVi)}</div><span class="hint">Chạm để lật lại</span></div>
         </div></div>
       <div class="fc-ctrl">${canSpeak?spkBtn(w.w):"<span></span>"}<button class="btn" id="fno">Chưa nhớ</button><button class="btn good" id="fyes">${CHECK}Đã nhớ</button></div></div>`;
     const card = el.querySelector("#card");
     const flip = () => { flipped = !flipped; card.classList.toggle("flipped", flipped); };
     card.onclick = flip;
-    card.onkeydown = e => { if (e.key===" "||e.key==="Enter"){ e.preventDefault(); flip(); } };
+    card.onkeydown = e => { if (e.key === " " || e.key === "Enter"){ e.preventDefault(); flip(); } };
     el.querySelector("#fno").onclick = () => { i++; draw(); };
     el.querySelector("#fyes").onclick = () => { P.known[w.id] = true; save(); got++; i++; draw(); };
   }
   draw();
 }
 
-/* ===================== RENDER ===================== */
+function grammarQuestions(lessons, n){
+  const all = lessons.flatMap(l => l.quiz.map(q => ({q, l})));
+  return shuffle(all).slice(0, n).map(({q, l}) => ({
+    prompt: esc(q[0]).replace("___", '<span class="blank"></span>'), sub: lessons.length > 1 ? esc(l.title) : "",
+    options: q[1], answer: q[2], explain: q[3]
+  }));
+}
+
+/* ===================== ROUTER & RENDER ===================== */
+function parse(){
+  const p = location.hash.replace(/^#\/?/, "").split("/").map(decodeURIComponent);
+  const v = p[0] || "home";
+  S.game = null; S.rgame = null;
+  if (v === "topic" && topicOf(p[1])){ S.view = "topic"; S.topic = p[1]; }
+  else if (v === "group" && groupOf(p[1])){ S.view = "group"; S.group = p[1]; S.tab = ["learn","cards","games"].includes(p[2]) ? p[2] : "learn"; S.game = S.tab === "games" && GAMES.some(g => g.id === p[3]) ? p[3] : null; }
+  else if (v === "lesson" && LESSONS.some(l => l.id === p[1])){ S.view = "lesson"; S.lesson = p[1]; }
+  else if (v === "review"){ S.view = "review"; S.rgame = p[1] || null; }
+  else if (["vocab","grammar"].includes(v)) S.view = v;
+  else S.view = "home";
+}
 function render(){
-  const app = $("#app");
-  const v = S.view;
-  app.innerHTML = v==="home" ? viewHome() : v==="vocab" ? viewVocab() : v==="topic" ? viewTopic() : v==="grammar" ? viewGrammar() : v==="lesson" ? viewLesson() : viewReview();
-  const navKey = v==="topic" ? "vocab" : v==="lesson" ? "grammar" : v;
-  document.querySelectorAll(".nav [data-go], .tabbar [data-go]").forEach(b => b.toggleAttribute("aria-current", false) || (b.dataset.go===navKey && b.setAttribute("aria-current","page")));
+  const v = S.view, app = $("#app");
+  app.innerHTML = v==="home" ? viewHome() : v==="vocab" ? viewVocab() : v==="topic" ? viewTopic() : v==="group" ? viewGroup() : v==="grammar" ? viewGrammar() : v==="lesson" ? viewLesson() : viewReview();
+  const navKey = (v==="topic"||v==="group") ? "vocab" : v==="lesson" ? "grammar" : v;
+  document.querySelectorAll(".nav a, .tabbar a").forEach(a => a.getAttribute("href") === "#/" + (navKey==="home"?"":navKey) ? a.setAttribute("aria-current","page") : a.removeAttribute("aria-current"));
   const tool = $("#tool");
-  if (v==="topic" && tool){
-    const ws = wordsOf(S.level, S.topic);
-    if (S.mode==="cards") flash(tool, ws);
-    if (S.mode==="quiz") quiz(tool, () => vocabQuestions(ws, Math.min(10, ws.length)), {extra:`<button class="btn" data-mode="cards">Học thẻ</button>`});
+  if (!tool) return;
+  if (v === "group"){
+    const g = groupOf(S.group);
+    if (S.tab === "cards") flash(tool, g.words);
+    else if (S.game){
+      const gi = groupOf(S.group).topic, t = topicOf(gi), nextG = t.groups[t.groups.indexOf(g) + 1];
+      const extra = S.game === "challenge" && nextG ? `<a class="btn primary" href="#/group/${nextG.id}">Nhóm tiếp theo →</a>` : `<a class="btn" href="#/group/${g.id}/games">Trò khác</a>`;
+      GAME_RUNNERS[S.game](tool, g.words, (s, total) => {
+        const pct = Math.round(s / total * 100);
+        if (S.game === "challenge") P.groups[g.id] = Math.max(P.groups[g.id] || 0, pct);
+        else P.games[g.id + ":" + S.game] = Math.max(P.games[g.id + ":" + S.game] || 0, pct);
+        save();
+      }, {extra, passMsg:`Bạn đã hoàn thành nhóm “${g.name}”.`});
+    }
   }
-  if (v==="lesson" && tool){
-    const L = LESSONS.find(x => x.id===S.lesson), idx = LESSONS.indexOf(L), nx = LESSONS[idx+1];
+  if (v === "lesson"){
+    const L = LESSONS.find(x => x.id === S.lesson), nx = LESSONS[LESSONS.indexOf(L) + 1];
     quiz(tool, () => grammarQuestions([L], L.quiz.length), {
-      onDone:(s) => { P.grammar[L.id] = Math.max(P.grammar[L.id]||0, s); save(); },
-      extra: nx ? `<button class="btn primary" data-lesson="${nx.id}">Bài tiếp: ${esc(nx.title)}</button>` : ""
+      onDone: s => { P.grammar[L.id] = Math.max(P.grammar[L.id] || 0, s); save(); },
+      extra: nx ? `<a class="btn primary" href="#/lesson/${nx.id}">Bài tiếp: ${esc(nx.title)}</a>` : ""
     });
   }
-  document.title = "Bậc Thang Tiếng Anh";
+  if (v === "review" && S.rgame){
+    const pool = wordsOf(S.rlevel), extra = `<a class="btn" href="#/review">Trò khác</a>`;
+    if (S.rgame === "cards") flash(tool, pool.filter(w => !P.known[w.id]));
+    else if (S.rgame === "grammar") quiz(tool, () => grammarQuestions(lessonsOf(S.rlevel), 8), {extra});
+    else if (GAME_RUNNERS[S.rgame]) GAME_RUNNERS[S.rgame](tool, S.rgame === "speed" ? pool : shuffle(pool).slice(0, 12), null, {extra, passMsg:"Bạn đã vượt qua thử thách tổng hợp."});
+  }
 }
-function go(view, patch = {}){
-  Object.assign(S, {view}, patch);
-  render();
-  window.scrollTo({top:0});
-}
+function route(){ parse(); render(); window.scrollTo(0, 0); }
+window.addEventListener("hashchange", route);
 
 document.addEventListener("click", e => {
-  const t = e.target.closest("button,[data-speak]");
+  const t = e.target.closest("button,a");
   if (!t) return;
   const d = t.dataset;
+  if (d.rlevelSet) S.rlevel = d.rlevelSet;
+  if (t.tagName === "A") return;
   if (d.speak){ speak(d.speak); return; }
-  if (d.known){
-    P.known[d.known] = !P.known[d.known]; save();
-    const y = window.scrollY; render(); window.scrollTo({top:y}); return;
-  }
-  if (d.golevel){ go("vocab", {level:d.golevel}); return; }
-  if (d.topic){ go("topic", {topic:d.topic, mode: d.levelSet ? "cards" : "list", level: d.levelSet || (S.level==="all" ? "all" : S.level)}); return; }
-  if (d.lesson){ go("lesson", {lesson:d.lesson}); return; }
+  if (d.known){ P.known[d.known] = !P.known[d.known]; save(); const y = window.scrollY; render(); window.scrollTo(0, y); return; }
+  if (d.golevel){ S.level = d.golevel; location.hash = "#/vocab"; return; }
   if (d.level){ S.level = d.level; render(); return; }
-  if (d.mode){ S.mode = d.mode; render(); return; }
-  if (d.rlevel && !d.go){ S.rlevel = d.rlevel; render(); return; }
-  if (d.go){ go(d.go, d.rlevel ? {rlevel:d.rlevel} : {}); return; }
-  if (d.start){
-    const tool = $("#tool"), lv = S.rlevel;
-    if (d.start==="vocab") quiz(tool, () => vocabQuestions(wordsOf(lv), 10));
-    if (d.start==="grammar") quiz(tool, () => grammarQuestions(lessonsOf(lv), 8));
-    if (d.start==="cards") flash(tool, wordsOf(lv).filter(w => !P.known[w.id]));
-    tool.scrollIntoView({behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block:"start"});
-  }
+  if (d.rlevel){ S.rlevel = d.rlevel; render(); return; }
+  if (d.tab){ location.hash = `#/group/${S.group}${d.tab === "learn" ? "" : "/" + d.tab}`; return; }
 });
 
-function start(data){ if (data && data.view) S = Object.assign(S, data); render(); }
-if (hot && hot.ready) hot.ready(start); else start(hot && hot.data || {});
+S.level = S.rlevel = currentLevel();
+route();
+
 </script>
 </body>
 </html>

@@ -1,0 +1,66 @@
+{
+  "id": "tech", "name": "Công nghệ", "en": "Technology",
+  "groups": [
+    { "id": "tech-1", "name": "Thiết bị & đồ dùng", "en": "Devices & gadgets", "lv": "B1",
+      "words": [
+        { "w": "device", "ipa": "/dɪˈvaɪs/", "type": "noun", "vi": "thiết bị", "ex": "Please turn off all electronic devices during the flight.", "gap": "devices", "exVi": "Vui lòng tắt mọi thiết bị điện tử trong suốt chuyến bay.", "lv": "B1", "img": "📱" },
+        { "w": "password", "ipa": "/ˈpɑːswɜːd/", "type": "noun", "vi": "mật khẩu", "ex": "Never share your password with anyone, even your friends.", "gap": "password", "exVi": "Đừng bao giờ chia sẻ mật khẩu với ai, kể cả bạn bè.", "lv": "B1", "img": "🔑" },
+        { "w": "update", "ipa": "/ˌʌpˈdeɪt/", "type": "verb", "vi": "cập nhật", "ex": "Remember to update your software regularly.", "gap": "update", "exVi": "Nhớ cập nhật phần mềm của bạn thường xuyên.", "lv": "B1", "img": "🔄" },
+        { "w": "charge", "ipa": "/tʃɑːdʒ/", "type": "verb", "vi": "sạc (pin)", "ex": "I usually charge my phone overnight.", "gap": "charge", "exVi": "Tôi thường sạc điện thoại qua đêm.", "lv": "B1", "img": "🔌" },
+        { "w": "wireless", "ipa": "/ˈwaɪələs/", "type": "adjective", "vi": "không dây", "ex": "These wireless headphones work for ten hours.", "gap": "wireless", "exVi": "Chiếc tai nghe không dây này dùng được mười tiếng.", "lv": "B1", "img": "🎧" },
+        { "w": "screen", "ipa": "/skriːn/", "type": "noun", "vi": "màn hình", "ex": "The screen on my laptop is cracked.", "gap": "screen", "exVi": "Màn hình máy tính xách tay của tôi bị nứt.", "lv": "B1", "img": "🖥️" },
+        { "w": "switch off", "ipa": "/ˌswɪtʃ ˈɒf/", "type": "phrasal verb", "vi": "tắt (thiết bị)", "ex": "Don't forget to switch off the computer before you leave.", "gap": "switch off", "exVi": "Đừng quên tắt máy tính trước khi về.", "lv": "B1", "img": "📴" },
+        { "w": "plug in", "ipa": "/ˌplʌɡ ˈɪn/", "type": "phrasal verb", "vi": "cắm điện", "ex": "You need to plug in the printer first.", "gap": "plug in", "exVi": "Bạn cần cắm điện máy in trước đã.", "lv": "B1", "img": "🔋" },
+        { "w": "battery life", "ipa": "/ˈbætəri laɪf/", "type": "collocation", "vi": "thời lượng pin", "ex": "This phone has excellent battery life.", "gap": "battery life", "exVi": "Chiếc điện thoại này có thời lượng pin rất tốt.", "lv": "B1", "img": "🪫" }
+      ] },
+    { "id": "tech-2", "name": "Sử dụng Internet", "en": "Using the internet", "lv": "B1",
+      "words": [
+        { "w": "download", "ipa": "/ˌdaʊnˈləʊd/", "type": "verb", "vi": "tải xuống", "ex": "You can download the app for free.", "gap": "download", "exVi": "Bạn có thể tải ứng dụng xuống miễn phí.", "lv": "B1", "img": "📥" },
+        { "w": "online", "ipa": "/ˌɒnˈlaɪn/", "type": "adverb", "vi": "trực tuyến", "ex": "I do most of my shopping online these days.", "gap": "online", "exVi": "Dạo này tôi mua sắm chủ yếu trên mạng.", "lv": "B1", "img": "🌐" },
+        { "w": "log in", "ipa": "/ˌlɒɡ ˈɪn/", "type": "phrasal verb", "vi": "đăng nhập", "ex": "You need a password to log in.", "gap": "log in", "exVi": "Bạn cần mật khẩu để đăng nhập.", "lv": "B1", "img": "🚪" },
+        { "w": "sign up", "ipa": "/ˌsaɪn ˈʌp/", "type": "phrasal verb", "vi": "đăng ký (tài khoản)", "ex": "It only takes a minute to sign up for an account.", "gap": "sign up", "exVi": "Chỉ mất một phút để đăng ký tài khoản.", "lv": "B1", "img": "📝" },
+        { "w": "back up", "ipa": "/ˌbæk ˈʌp/", "type": "phrasal verb", "vi": "sao lưu", "ex": "Always back up your photos before changing phones.", "gap": "back up", "exVi": "Hãy luôn sao lưu ảnh trước khi đổi điện thoại.", "lv": "B1", "img": "💾" },
+        { "w": "browse", "ipa": "/braʊz/", "type": "verb", "vi": "lướt (web)", "ex": "I spent the evening browsing travel websites.", "gap": "browsing", "exVi": "Tôi dành cả buổi tối lướt các trang web du lịch.", "lv": "B1", "img": "🧭" },
+        { "w": "attachment", "ipa": "/əˈtætʃmənt/", "type": "noun", "vi": "tệp đính kèm", "ex": "Please open the attachment to see the full report.", "gap": "attachment", "exVi": "Vui lòng mở tệp đính kèm để xem toàn bộ báo cáo.", "lv": "B1", "img": "📎" },
+        { "w": "search engine", "ipa": "/ˈsɜːtʃ ˌendʒɪn/", "type": "collocation", "vi": "công cụ tìm kiếm", "ex": "Most people use a search engine to find information.", "gap": "search engine", "exVi": "Hầu hết mọi người dùng công cụ tìm kiếm để tìm thông tin.", "lv": "B1", "img": "🔍" },
+        { "w": "website", "ipa": "/ˈwebsaɪt/", "type": "noun", "vi": "trang web", "ex": "You can book tickets on the cinema's website.", "gap": "website", "exVi": "Bạn có thể đặt vé trên trang web của rạp chiếu phim.", "lv": "B1", "img": "💻" }
+      ] },
+    { "id": "tech-3", "name": "Mạng xã hội & giao tiếp", "en": "Social media & communication", "lv": "B2",
+      "words": [
+        { "w": "privacy", "ipa": "/ˈprɪvəsi/", "type": "noun", "vi": "quyền riêng tư", "ex": "Many users worry about their privacy on social media.", "gap": "privacy", "exVi": "Nhiều người dùng lo lắng về quyền riêng tư trên mạng xã hội.", "lv": "B2", "img": "🔒" },
+        { "w": "user-friendly", "ipa": "/ˌjuːzə ˈfrendli/", "type": "adjective", "vi": "dễ sử dụng", "ex": "The new messaging app is very user-friendly.", "gap": "user-friendly", "exVi": "Ứng dụng nhắn tin mới rất dễ sử dụng.", "lv": "B2", "img": "👍" },
+        { "w": "notification", "ipa": "/ˌnəʊtɪfɪˈkeɪʃn/", "type": "noun", "vi": "thông báo", "ex": "I turned off notifications so I could concentrate.", "gap": "notifications", "exVi": "Tôi đã tắt thông báo để có thể tập trung.", "lv": "B2", "img": "🔔" },
+        { "w": "cyberbullying", "ipa": "/ˈsaɪbəbʊliɪŋ/", "type": "noun", "vi": "bắt nạt trên mạng", "ex": "Schools are doing more to stop cyberbullying.", "gap": "cyberbullying", "exVi": "Các trường học đang làm nhiều hơn để ngăn chặn bắt nạt trên mạng.", "lv": "B2", "img": "😢" },
+        { "w": "scroll through", "ipa": "/ˌskrəʊl ˈθruː/", "type": "phrasal verb", "vi": "cuộn xem, lướt qua", "ex": "She spent an hour scrolling through her news feed.", "gap": "scrolling through", "exVi": "Cô ấy dành một tiếng lướt bảng tin của mình.", "lv": "B2", "img": "📜" },
+        { "w": "keep up with", "ipa": "/ˌkiːp ˈʌp wɪð/", "type": "phrasal verb", "vi": "theo kịp", "ex": "It's hard to keep up with the latest trends.", "gap": "keep up with", "exVi": "Thật khó để theo kịp những xu hướng mới nhất.", "lv": "B2", "img": "🏃" },
+        { "w": "go viral", "ipa": "/ˌɡəʊ ˈvaɪrəl/", "type": "collocation", "vi": "lan truyền chóng mặt", "ex": "Her video went viral overnight.", "gap": "went viral", "exVi": "Video của cô ấy lan truyền chóng mặt chỉ sau một đêm.", "lv": "B2", "img": "🚀" },
+        { "w": "screen time", "ipa": "/ˈskriːn taɪm/", "type": "collocation", "vi": "thời gian dùng màn hình", "ex": "Parents often try to limit their children's screen time.", "gap": "screen time", "exVi": "Cha mẹ thường cố hạn chế thời gian dùng màn hình của con.", "lv": "B2", "img": "⏳" },
+        { "w": "glued to the screen", "ipa": "/ˌɡluːd tə ðə ˈskriːn/", "type": "idiom", "vi": "dán mắt vào màn hình", "ex": "The kids were glued to the screen all afternoon.", "gap": "glued to the screen", "exVi": "Bọn trẻ dán mắt vào màn hình suốt cả buổi chiều.", "lv": "B2", "img": "👀" }
+      ] },
+    { "id": "tech-4", "name": "Đổi mới & trí tuệ nhân tạo", "en": "Innovation & AI", "lv": "B2",
+      "words": [
+        { "w": "breakthrough", "ipa": "/ˈbreɪkθruː/", "type": "noun", "vi": "bước đột phá", "ex": "Scientists have made a breakthrough in battery technology.", "gap": "breakthrough", "exVi": "Các nhà khoa học đã có bước đột phá trong công nghệ pin.", "lv": "B2", "img": "💡" },
+        { "w": "cutting-edge", "ipa": "/ˌkʌtɪŋ ˈedʒ/", "type": "adjective", "vi": "tiên tiến nhất", "ex": "The lab uses cutting-edge equipment for its research.", "gap": "cutting-edge", "exVi": "Phòng thí nghiệm sử dụng thiết bị tiên tiến nhất cho nghiên cứu.", "lv": "B2", "img": "🔬" },
+        { "w": "innovative", "ipa": "/ˈɪnəveɪtɪv/", "type": "adjective", "vi": "đổi mới, sáng tạo", "ex": "The company is famous for its innovative designs.", "gap": "innovative", "exVi": "Công ty nổi tiếng với những thiết kế sáng tạo.", "lv": "B2", "img": "✨" },
+        { "w": "launch", "ipa": "/lɔːntʃ/", "type": "verb", "vi": "ra mắt (sản phẩm)", "ex": "The firm will launch its new phone in March.", "gap": "launch", "exVi": "Công ty sẽ ra mắt điện thoại mới vào tháng Ba.", "lv": "B2", "img": "🎉" },
+        { "w": "come up with", "ipa": "/ˌkʌm ˈʌp wɪð/", "type": "phrasal verb", "vi": "nghĩ ra", "ex": "The engineers came up with a clever solution.", "gap": "came up with", "exVi": "Các kỹ sư đã nghĩ ra một giải pháp thông minh.", "lv": "B2", "img": "🧠" },
+        { "w": "artificial intelligence", "ipa": "/ˌɑːtɪfɪʃl ɪnˈtelɪdʒəns/", "type": "collocation", "vi": "trí tuệ nhân tạo", "ex": "Artificial intelligence is changing the way we work.", "gap": "Artificial intelligence", "exVi": "Trí tuệ nhân tạo đang thay đổi cách chúng ta làm việc.", "lv": "B2", "img": "🤖" },
+        { "w": "algorithm", "ipa": "/ˈælɡərɪðəm/", "type": "noun", "vi": "thuật toán", "ex": "The algorithm decides which videos you see next.", "gap": "algorithm", "exVi": "Thuật toán quyết định bạn sẽ xem video nào tiếp theo.", "lv": "B2", "img": "🧮" },
+        { "w": "remotely", "ipa": "/rɪˈməʊtli/", "type": "adverb", "vi": "từ xa", "ex": "Thanks to the internet, many people now work remotely.", "gap": "remotely", "exVi": "Nhờ có Internet, nhiều người giờ đây làm việc từ xa.", "lv": "B2", "img": "🏠" },
+        { "w": "behind the times", "ipa": "/bɪˌhaɪnd ðə ˈtaɪmz/", "type": "idiom", "vi": "lạc hậu, lỗi thời", "ex": "My dad is a bit behind the times with technology.", "gap": "behind the times", "exVi": "Bố tôi hơi lạc hậu về công nghệ.", "lv": "B2", "img": "🐢" }
+      ] },
+    { "id": "tech-5", "name": "Công nghệ & xã hội", "en": "Technology & society", "lv": "C1",
+      "words": [
+        { "w": "obsolete", "ipa": "/ˈɒbsəliːt/", "type": "adjective", "vi": "lỗi thời", "ex": "Fax machines are now almost completely obsolete.", "gap": "obsolete", "exVi": "Máy fax giờ đây gần như hoàn toàn lỗi thời.", "lv": "C1", "img": "📠" },
+        { "w": "automate", "ipa": "/ˈɔːtəmeɪt/", "type": "verb", "vi": "tự động hóa", "ex": "Many factories have automated their production lines.", "gap": "automated", "exVi": "Nhiều nhà máy đã tự động hóa dây chuyền sản xuất.", "lv": "C1", "img": "🦾" },
+        { "w": "ubiquitous", "ipa": "/juːˈbɪkwɪtəs/", "type": "adjective", "vi": "có mặt ở khắp nơi", "ex": "Smartphones have become ubiquitous in modern life.", "gap": "ubiquitous", "exVi": "Điện thoại thông minh đã trở nên phổ biến khắp nơi trong cuộc sống hiện đại.", "lv": "C1", "img": "🌍" },
+        { "w": "disruptive", "ipa": "/dɪsˈrʌptɪv/", "type": "adjective", "vi": "mang tính đột phá, gây xáo trộn", "ex": "Streaming was a disruptive technology for the music industry.", "gap": "disruptive", "exVi": "Phát trực tuyến là công nghệ gây xáo trộn ngành âm nhạc.", "lv": "C1", "img": "💥" },
+        { "w": "surveillance", "ipa": "/səˈveɪləns/", "type": "noun", "vi": "sự giám sát", "ex": "The use of facial recognition for surveillance is controversial.", "gap": "surveillance", "exVi": "Việc dùng nhận diện khuôn mặt để giám sát đang gây tranh cãi.", "lv": "C1", "img": "📹" },
+        { "w": "phase out", "ipa": "/ˌfeɪz ˈaʊt/", "type": "phrasal verb", "vi": "loại bỏ dần", "ex": "The government plans to phase out petrol cars by 2035.", "gap": "phase out", "exVi": "Chính phủ dự định loại bỏ dần ô tô chạy xăng trước năm 2035.", "lv": "C1", "img": "🌅" },
+        { "w": "data breach", "ipa": "/ˈdeɪtə briːtʃ/", "type": "collocation", "vi": "vụ rò rỉ dữ liệu", "ex": "The bank apologised after a major data breach.", "gap": "data breach", "exVi": "Ngân hàng đã xin lỗi sau một vụ rò rỉ dữ liệu lớn.", "lv": "C1", "img": "🚨" },
+        { "w": "digital divide", "ipa": "/ˌdɪdʒɪtl dɪˈvaɪd/", "type": "collocation", "vi": "khoảng cách số", "ex": "Free laptops can help close the digital divide.", "gap": "digital divide", "exVi": "Máy tính xách tay miễn phí có thể giúp thu hẹp khoảng cách số.", "lv": "C1", "img": "🌉" },
+        { "w": "pull the plug", "ipa": "/ˌpʊl ðə ˈplʌɡ/", "type": "idiom", "vi": "chấm dứt, ngừng hỗ trợ", "ex": "The investors decided to pull the plug on the project.", "gap": "pull the plug", "exVi": "Các nhà đầu tư quyết định chấm dứt dự án.", "lv": "C1", "img": "⛔" },
+        { "w": "teething problems", "ipa": "/ˈtiːðɪŋ ˌprɒbləmz/", "type": "idiom", "vi": "trục trặc ban đầu", "ex": "The new system had a few teething problems at first.", "gap": "teething problems", "exVi": "Hệ thống mới ban đầu gặp vài trục trặc nhỏ.", "lv": "C1", "img": "🛠️" }
+      ] }
+  ]
+}

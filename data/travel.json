@@ -1,0 +1,575 @@
+{
+ "id": "travel",
+ "name": "Du lịch",
+ "en": "Travel & holidays",
+ "groups": [
+  {
+   "id": "travel-1",
+   "name": "Lên kế hoạch chuyến đi",
+   "en": "Planning a trip",
+   "lv": "B1",
+   "words": [
+    {
+     "w": "destination",
+     "ipa": "/ˌdestɪˈneɪʃn/",
+     "type": "noun",
+     "vi": "điểm đến",
+     "ex": "Da Nang is a popular holiday destination.",
+     "gap": "destination",
+     "exVi": "Đà Nẵng là điểm đến du lịch được yêu thích.",
+     "lv": "B1",
+     "img": "📍"
+    },
+    {
+     "w": "luggage",
+     "ipa": "/ˈlʌɡɪdʒ/",
+     "type": "noun",
+     "vi": "hành lý",
+     "ex": "Please don't leave your luggage unattended.",
+     "gap": "luggage",
+     "exVi": "Xin đừng để hành lý của bạn không có người trông.",
+     "lv": "B1",
+     "img": "🧳"
+    },
+    {
+     "w": "book",
+     "ipa": "/bʊk/",
+     "type": "verb",
+     "vi": "đặt (vé, phòng)",
+     "ex": "I booked a hotel room for two nights.",
+     "gap": "booked",
+     "exVi": "Tôi đã đặt một phòng khách sạn hai đêm.",
+     "lv": "B1",
+     "img": "🏨"
+    },
+    {
+     "w": "sightseeing",
+     "ipa": "/ˈsaɪtsiːɪŋ/",
+     "type": "noun",
+     "vi": "việc tham quan",
+     "ex": "We spent the whole day sightseeing in Hue.",
+     "gap": "sightseeing",
+     "exVi": "Chúng tôi dành cả ngày tham quan Huế.",
+     "lv": "B1",
+     "img": "📸"
+    },
+    {
+     "w": "pack your bags",
+     "ipa": "/ˌpæk jɔː ˈbæɡz/",
+     "type": "collocation",
+     "vi": "đóng gói hành lý",
+     "ex": "Don't forget to pack your bags tonight.",
+     "gap": "pack your bags",
+     "exVi": "Đừng quên xếp đồ vào vali tối nay nhé.",
+     "lv": "B1",
+     "img": "🎒"
+    },
+    {
+     "w": "passport",
+     "ipa": "/ˈpɑːspɔːt/",
+     "type": "noun",
+     "vi": "hộ chiếu",
+     "ex": "Make sure your passport is still valid.",
+     "gap": "passport",
+     "exVi": "Hãy chắc chắn hộ chiếu của bạn còn hạn.",
+     "lv": "B1",
+     "img": "🛂"
+    },
+    {
+     "w": "return ticket",
+     "ipa": "/rɪˌtɜːn ˈtɪkɪt/",
+     "type": "noun",
+     "vi": "vé khứ hồi",
+     "ex": "A return ticket to Hanoi costs about two million dong.",
+     "gap": "return ticket",
+     "exVi": "Vé khứ hồi đi Hà Nội giá khoảng hai triệu đồng.",
+     "lv": "B1",
+     "img": "🎟️"
+    },
+    {
+     "w": "look forward to",
+     "ipa": "/ˌlʊk ˈfɔːwəd tə/",
+     "type": "phrasal verb",
+     "vi": "mong chờ",
+     "ex": "We're really looking forward to our trip to Phu Quoc.",
+     "gap": "looking forward to",
+     "exVi": "Chúng tôi rất mong chờ chuyến đi Phú Quốc.",
+     "lv": "B1",
+     "img": "😍"
+    },
+    {
+     "w": "abroad",
+     "ipa": "/əˈbrɔːd/",
+     "type": "adverb",
+     "vi": "ở nước ngoài",
+     "ex": "She has never travelled abroad before.",
+     "gap": "abroad",
+     "exVi": "Cô ấy chưa từng đi nước ngoài.",
+     "lv": "B1",
+     "img": "🌍"
+    }
+   ]
+  },
+  {
+   "id": "travel-2",
+   "name": "Sân bay & đi lại",
+   "en": "Airports & getting around",
+   "lv": "B1",
+   "words": [
+    {
+     "w": "delay",
+     "ipa": "/dɪˈleɪ/",
+     "type": "verb",
+     "vi": "làm chậm trễ",
+     "ex": "Our flight was delayed by three hours.",
+     "gap": "delayed",
+     "exVi": "Chuyến bay của chúng tôi bị hoãn ba tiếng.",
+     "lv": "B1",
+     "img": "⏳"
+    },
+    {
+     "w": "check in",
+     "ipa": "/ˌtʃek ˈɪn/",
+     "type": "phrasal verb",
+     "vi": "làm thủ tục",
+     "ex": "We need to check in two hours before the flight.",
+     "gap": "check in",
+     "exVi": "Chúng ta cần làm thủ tục hai tiếng trước giờ bay.",
+     "lv": "B1",
+     "img": "🛄"
+    },
+    {
+     "w": "take off",
+     "ipa": "/ˌteɪk ˈɒf/",
+     "type": "phrasal verb",
+     "vi": "cất cánh",
+     "ex": "The plane took off on time despite the rain.",
+     "gap": "took off",
+     "exVi": "Máy bay cất cánh đúng giờ dù trời mưa.",
+     "lv": "B1",
+     "img": "🛫"
+    },
+    {
+     "w": "miss a flight",
+     "ipa": "/ˌmɪs ə ˈflaɪt/",
+     "type": "collocation",
+     "vi": "lỡ chuyến bay",
+     "ex": "Hurry up or we'll miss our flight!",
+     "gap": "miss our flight",
+     "exVi": "Nhanh lên kẻo chúng ta lỡ chuyến bay!",
+     "lv": "B1",
+     "img": "🏃"
+    },
+    {
+     "w": "boarding pass",
+     "ipa": "/ˈbɔːdɪŋ pɑːs/",
+     "type": "noun",
+     "vi": "thẻ lên máy bay",
+     "ex": "Please show your boarding pass at the gate.",
+     "gap": "boarding pass",
+     "exVi": "Vui lòng xuất trình thẻ lên máy bay tại cửa.",
+     "lv": "B1",
+     "img": "🎫"
+    },
+    {
+     "w": "get on",
+     "ipa": "/ˌɡet ˈɒn/",
+     "type": "phrasal verb",
+     "vi": "lên (xe, tàu)",
+     "ex": "We got on the wrong bus by mistake.",
+     "gap": "got on",
+     "exVi": "Chúng tôi lên nhầm xe buýt.",
+     "lv": "B1",
+     "img": "🚌"
+    },
+    {
+     "w": "crowded",
+     "ipa": "/ˈkraʊdɪd/",
+     "type": "adjective",
+     "vi": "đông đúc",
+     "ex": "The train was so crowded that we had to stand.",
+     "gap": "crowded",
+     "exVi": "Tàu đông đến mức chúng tôi phải đứng.",
+     "lv": "B1",
+     "img": "🚇"
+    },
+    {
+     "w": "catch a train",
+     "ipa": "/ˌkætʃ ə ˈtreɪn/",
+     "type": "collocation",
+     "vi": "bắt tàu",
+     "ex": "We need to catch a train at six tomorrow.",
+     "gap": "catch a train",
+     "exVi": "Sáng mai chúng ta cần bắt chuyến tàu lúc sáu giờ.",
+     "lv": "B1",
+     "img": "🚆"
+    },
+    {
+     "w": "departure",
+     "ipa": "/dɪˈpɑːtʃə(r)/",
+     "type": "noun",
+     "vi": "sự khởi hành",
+     "ex": "Departure is at nine o'clock from Gate 12.",
+     "gap": "Departure",
+     "exVi": "Giờ khởi hành là chín giờ tại cửa số 12.",
+     "lv": "B1",
+     "img": "🕘"
+    }
+   ]
+  },
+  {
+   "id": "travel-3",
+   "name": "Chỗ ở & hành trình",
+   "en": "Accommodation & itineraries",
+   "lv": "B2",
+   "words": [
+    {
+     "w": "itinerary",
+     "ipa": "/aɪˈtɪnərəri/",
+     "type": "noun",
+     "vi": "lịch trình chuyến đi",
+     "ex": "Our itinerary includes three cities in Japan.",
+     "gap": "itinerary",
+     "exVi": "Lịch trình của chúng tôi gồm ba thành phố ở Nhật.",
+     "lv": "B2",
+     "img": "🗺️"
+    },
+    {
+     "w": "accommodation",
+     "ipa": "/əˌkɒməˈdeɪʃn/",
+     "type": "noun",
+     "vi": "chỗ ở",
+     "ex": "Accommodation is very expensive in the summer.",
+     "gap": "Accommodation",
+     "exVi": "Chỗ ở rất đắt vào mùa hè.",
+     "lv": "B2",
+     "img": "🛏️"
+    },
+    {
+     "w": "off the beaten track",
+     "ipa": "/ɒf ðə ˌbiːtn ˈtræk/",
+     "type": "idiom",
+     "vi": "nơi hẻo lánh, ít khách",
+     "ex": "We prefer villages off the beaten track.",
+     "gap": "off the beaten track",
+     "exVi": "Chúng tôi thích những ngôi làng hẻo lánh, ít khách du lịch.",
+     "lv": "B2",
+     "img": "🏞️"
+    },
+    {
+     "w": "jet lag",
+     "ipa": "/ˈdʒet læɡ/",
+     "type": "noun",
+     "vi": "mệt do lệch múi giờ",
+     "ex": "I had terrible jet lag after flying to London.",
+     "gap": "jet lag",
+     "exVi": "Tôi bị lệch múi giờ nặng sau khi bay sang London.",
+     "lv": "B2",
+     "img": "😴"
+    },
+    {
+     "w": "set off",
+     "ipa": "/ˌset ˈɒf/",
+     "type": "phrasal verb",
+     "vi": "khởi hành, lên đường",
+     "ex": "We set off early to avoid the traffic.",
+     "gap": "set off",
+     "exVi": "Chúng tôi khởi hành sớm để tránh tắc đường.",
+     "lv": "B2",
+     "img": "🌅"
+    },
+    {
+     "w": "self-catering",
+     "ipa": "/ˌself ˈkeɪtərɪŋ/",
+     "type": "adjective",
+     "vi": "tự nấu ăn (chỗ ở)",
+     "ex": "We rented a self-catering apartment near the beach.",
+     "gap": "self-catering",
+     "exVi": "Chúng tôi thuê một căn hộ tự nấu ăn gần biển.",
+     "lv": "B2",
+     "img": "🍳"
+    },
+    {
+     "w": "make a reservation",
+     "ipa": "/ˌmeɪk ə ˌrezəˈveɪʃn/",
+     "type": "collocation",
+     "vi": "đặt chỗ trước",
+     "ex": "I'd like to make a reservation for four people.",
+     "gap": "make a reservation",
+     "exVi": "Tôi muốn đặt chỗ trước cho bốn người.",
+     "lv": "B2",
+     "img": "📞"
+    },
+    {
+     "w": "breathtaking",
+     "ipa": "/ˈbreθteɪkɪŋ/",
+     "type": "adjective",
+     "vi": "đẹp ngoạn mục",
+     "ex": "The view from the mountain was breathtaking.",
+     "gap": "breathtaking",
+     "exVi": "Cảnh nhìn từ trên núi đẹp ngoạn mục.",
+     "lv": "B2",
+     "img": "🌄"
+    },
+    {
+     "w": "travel light",
+     "ipa": "/ˌtrævl ˈlaɪt/",
+     "type": "collocation",
+     "vi": "mang ít đồ",
+     "ex": "I always travel light with just a backpack.",
+     "gap": "travel light",
+     "exVi": "Tôi luôn đi gọn nhẹ chỉ với một chiếc ba lô.",
+     "lv": "B2",
+     "img": "🪶"
+    },
+    {
+     "w": "get away",
+     "ipa": "/ˌɡet əˈweɪ/",
+     "type": "phrasal verb",
+     "vi": "đi nghỉ, thoát khỏi",
+     "ex": "We need to get away from the city for a few days.",
+     "gap": "get away",
+     "exVi": "Chúng tôi cần rời thành phố đi nghỉ vài ngày.",
+     "lv": "B2",
+     "img": "🌴"
+    }
+   ]
+  },
+  {
+   "id": "travel-4",
+   "name": "Rắc rối & chi phí",
+   "en": "Travel problems & costs",
+   "lv": "B2",
+   "words": [
+    {
+     "w": "get lost",
+     "ipa": "/ˌɡet ˈlɒst/",
+     "type": "collocation",
+     "vi": "bị lạc",
+     "ex": "We got lost in the narrow streets of Hoi An.",
+     "gap": "got lost",
+     "exVi": "Chúng tôi bị lạc trong những con phố hẹp ở Hội An.",
+     "lv": "B2",
+     "img": "🧭"
+    },
+    {
+     "w": "rip off",
+     "ipa": "/ˌrɪp ˈɒf/",
+     "type": "phrasal verb",
+     "vi": "chặt chém, lừa giá",
+     "ex": "We got ripped off by a taxi driver at the airport.",
+     "gap": "ripped off",
+     "exVi": "Chúng tôi bị một tài xế taxi ở sân bay chặt chém.",
+     "lv": "B2",
+     "img": "💸"
+    },
+    {
+     "w": "tourist trap",
+     "ipa": "/ˈtʊərɪst træp/",
+     "type": "noun",
+     "vi": "chỗ chặt chém du khách",
+     "ex": "That restaurant is a tourist trap with terrible food.",
+     "gap": "tourist trap",
+     "exVi": "Nhà hàng đó là chỗ chặt chém du khách, đồ ăn lại dở.",
+     "lv": "B2",
+     "img": "🪤"
+    },
+    {
+     "w": "cancellation",
+     "ipa": "/ˌkænsəˈleɪʃn/",
+     "type": "noun",
+     "vi": "sự hủy bỏ",
+     "ex": "There is a fee for late cancellation.",
+     "gap": "cancellation",
+     "exVi": "Hủy muộn sẽ bị tính phí.",
+     "lv": "B2",
+     "img": "❌"
+    },
+    {
+     "w": "travel insurance",
+     "ipa": "/ˈtrævl ɪnˌʃʊərəns/",
+     "type": "noun",
+     "vi": "bảo hiểm du lịch",
+     "ex": "Never go abroad without travel insurance.",
+     "gap": "travel insurance",
+     "exVi": "Đừng bao giờ ra nước ngoài mà không có bảo hiểm du lịch.",
+     "lv": "B2",
+     "img": "🛡️"
+    },
+    {
+     "w": "exchange money",
+     "ipa": "/ɪksˌtʃeɪndʒ ˈmʌni/",
+     "type": "collocation",
+     "vi": "đổi tiền",
+     "ex": "You can exchange money at the airport.",
+     "gap": "exchange money",
+     "exVi": "Bạn có thể đổi tiền ở sân bay.",
+     "lv": "B2",
+     "img": "💱"
+    },
+    {
+     "w": "stop over",
+     "ipa": "/ˌstɒp ˈəʊvə(r)/",
+     "type": "phrasal verb",
+     "vi": "dừng chân quá cảnh",
+     "ex": "We stopped over in Singapore for two nights.",
+     "gap": "stopped over",
+     "exVi": "Chúng tôi dừng chân ở Singapore hai đêm.",
+     "lv": "B2",
+     "img": "🛬"
+    },
+    {
+     "w": "hit the road",
+     "ipa": "/ˌhɪt ðə ˈrəʊd/",
+     "type": "idiom",
+     "vi": "lên đường",
+     "ex": "It's getting late, so let's hit the road.",
+     "gap": "hit the road",
+     "exVi": "Muộn rồi, chúng ta lên đường thôi.",
+     "lv": "B2",
+     "img": "🚗"
+    },
+    {
+     "w": "pick up",
+     "ipa": "/ˌpɪk ˈʌp/",
+     "type": "phrasal verb",
+     "vi": "đón (người)",
+     "ex": "The shuttle bus picks up guests outside the hotel.",
+     "gap": "picks up",
+     "exVi": "Xe đưa đón đón khách ở ngoài khách sạn.",
+     "lv": "B2",
+     "img": "🚐"
+    },
+    {
+     "w": "overbooked",
+     "ipa": "/ˌəʊvəˈbʊkt/",
+     "type": "adjective",
+     "vi": "bị đặt quá số chỗ",
+     "ex": "The flight was overbooked, so we took the next one.",
+     "gap": "overbooked",
+     "exVi": "Chuyến bay bị bán quá số chỗ nên chúng tôi đi chuyến sau.",
+     "lv": "B2",
+     "img": "😤"
+    }
+   ]
+  },
+  {
+   "id": "travel-5",
+   "name": "Du lịch bền vững & trải nghiệm",
+   "en": "Sustainable & immersive travel",
+   "lv": "C1",
+   "words": [
+    {
+     "w": "wanderlust",
+     "ipa": "/ˈwɒndəlʌst/",
+     "type": "noun",
+     "vi": "khao khát xê dịch",
+     "ex": "Her wanderlust has taken her to forty countries.",
+     "gap": "wanderlust",
+     "exVi": "Niềm đam mê xê dịch đã đưa cô ấy đến bốn mươi quốc gia.",
+     "lv": "C1",
+     "img": "🌏"
+    },
+    {
+     "w": "immerse yourself (in)",
+     "ipa": "/ɪˈmɜːs jɔːˌself ɪn/",
+     "type": "verb",
+     "vi": "đắm mình vào",
+     "ex": "Travelling lets you immerse yourself in a new culture.",
+     "gap": "immerse yourself in",
+     "exVi": "Du lịch giúp bạn đắm mình vào một nền văn hóa mới.",
+     "lv": "C1",
+     "img": "🤿"
+    },
+    {
+     "w": "overtourism",
+     "ipa": "/ˌəʊvəˈtʊərɪzəm/",
+     "type": "noun",
+     "vi": "du lịch quá tải",
+     "ex": "Venice has suffered from overtourism for years.",
+     "gap": "overtourism",
+     "exVi": "Venice đã chịu cảnh du lịch quá tải nhiều năm nay.",
+     "lv": "C1",
+     "img": "👥"
+    },
+    {
+     "w": "sustainable tourism",
+     "ipa": "/səˌsteɪnəbl ˈtʊərɪzəm/",
+     "type": "collocation",
+     "vi": "du lịch bền vững",
+     "ex": "Sustainable tourism helps protect local communities.",
+     "gap": "Sustainable tourism",
+     "exVi": "Du lịch bền vững giúp bảo vệ cộng đồng địa phương.",
+     "lv": "C1",
+     "img": "🌱"
+    },
+    {
+     "w": "soak up",
+     "ipa": "/ˌsəʊk ˈʌp/",
+     "type": "phrasal verb",
+     "vi": "tận hưởng, thấm đẫm",
+     "ex": "We sat in the square, soaking up the atmosphere.",
+     "gap": "soaking up",
+     "exVi": "Chúng tôi ngồi ở quảng trường, tận hưởng bầu không khí.",
+     "lv": "C1",
+     "img": "🌞"
+    },
+    {
+     "w": "picturesque",
+     "ipa": "/ˌpɪktʃəˈresk/",
+     "type": "adjective",
+     "vi": "đẹp như tranh",
+     "ex": "We stayed in a picturesque village in the Alps.",
+     "gap": "picturesque",
+     "exVi": "Chúng tôi ở trong một ngôi làng đẹp như tranh trên dãy Alps.",
+     "lv": "C1",
+     "img": "🏡"
+    },
+    {
+     "w": "the trip of a lifetime",
+     "ipa": "/ðə ˌtrɪp əv ə ˈlaɪftaɪm/",
+     "type": "collocation",
+     "vi": "chuyến đi để đời",
+     "ex": "Our safari in Kenya was the trip of a lifetime.",
+     "gap": "the trip of a lifetime",
+     "exVi": "Chuyến safari ở Kenya là chuyến đi để đời của chúng tôi.",
+     "lv": "C1",
+     "img": "🦁"
+    },
+    {
+     "w": "venture",
+     "ipa": "/ˈventʃə(r)/",
+     "type": "verb",
+     "vi": "mạo hiểm đi tới",
+     "ex": "Few tourists venture beyond the old town.",
+     "gap": "venture",
+     "exVi": "Ít du khách dám đi xa hơn khu phố cổ.",
+     "lv": "C1",
+     "img": "🧗"
+    },
+    {
+     "w": "unspoilt",
+     "ipa": "/ˌʌnˈspɔɪlt/",
+     "type": "adjective",
+     "vi": "còn hoang sơ",
+     "ex": "The island has unspoilt beaches and clear water.",
+     "gap": "unspoilt",
+     "exVi": "Hòn đảo có những bãi biển hoang sơ và nước trong vắt.",
+     "lv": "C1",
+     "img": "🐚"
+    },
+    {
+     "w": "catch the travel bug",
+     "ipa": "/ˌkætʃ ðə ˈtrævl bʌɡ/",
+     "type": "idiom",
+     "vi": "mê xê dịch",
+     "ex": "She caught the travel bug after a year in Spain.",
+     "gap": "caught the travel bug",
+     "exVi": "Cô ấy mê xê dịch sau một năm ở Tây Ban Nha.",
+     "lv": "C1",
+     "img": "🐞"
+    }
+   ]
+  }
+ ]
+}

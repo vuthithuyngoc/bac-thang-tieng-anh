@@ -1,0 +1,66 @@
+{
+  "id": "edu", "name": "Giáo dục", "en": "Education",
+  "groups": [
+    { "id": "edu-1", "name": "Ở trường học", "en": "At school", "lv": "B1",
+      "words": [
+        { "w": "subject", "ipa": "/ˈsʌbdʒɪkt/", "type": "noun", "vi": "môn học", "ex": "Maths has always been my favourite subject.", "gap": "subject", "exVi": "Toán luôn là môn học yêu thích của tôi.", "lv": "B1", "img": "📚" },
+        { "w": "revise", "ipa": "/rɪˈvaɪz/", "type": "verb", "vi": "ôn bài", "ex": "I need to revise for my exam tomorrow.", "gap": "revise", "exVi": "Tôi cần ôn bài cho kỳ thi ngày mai.", "lv": "B1", "img": "📖" },
+        { "w": "fail", "ipa": "/feɪl/", "type": "verb", "vi": "thi trượt", "ex": "He failed the test because he didn't study.", "gap": "failed", "exVi": "Cậu ấy thi trượt vì không chịu học.", "lv": "B1", "img": "❌" },
+        { "w": "assignment", "ipa": "/əˈsaɪnmənt/", "type": "noun", "vi": "bài tập lớn", "ex": "The history assignment is due next Monday.", "gap": "assignment", "exVi": "Bài tập lớn môn lịch sử phải nộp vào thứ Hai tới.", "lv": "B1", "img": "📝" },
+        { "w": "timetable", "ipa": "/ˈtaɪmteɪbl/", "type": "noun", "vi": "thời khóa biểu", "ex": "According to my timetable, we have science after lunch.", "gap": "timetable", "exVi": "Theo thời khóa biểu, chúng tôi học khoa học sau bữa trưa.", "lv": "B1", "img": "🗓️" },
+        { "w": "strict", "ipa": "/strɪkt/", "type": "adjective", "vi": "nghiêm khắc", "ex": "Our English teacher is strict but very fair.", "gap": "strict", "exVi": "Cô giáo tiếng Anh của chúng tôi nghiêm khắc nhưng rất công bằng.", "lv": "B1", "img": "🚫" },
+        { "w": "hand in", "ipa": "/ˌhænd ˈɪn/", "type": "phrasal verb", "vi": "nộp (bài)", "ex": "Please hand in your essays by Friday.", "gap": "hand in", "exVi": "Các em vui lòng nộp bài luận trước thứ Sáu.", "lv": "B1", "img": "📤" },
+        { "w": "take an exam", "ipa": "/ˌteɪk ən ɪɡˈzæm/", "type": "collocation", "vi": "đi thi, dự thi", "ex": "Students take an exam at the end of each term.", "gap": "take an exam", "exVi": "Học sinh dự thi vào cuối mỗi học kỳ.", "lv": "B1", "img": "✍️" },
+        { "w": "pay attention", "ipa": "/ˌpeɪ əˈtenʃn/", "type": "collocation", "vi": "chú ý, tập trung", "ex": "Pay attention, because this will be in the test.", "gap": "Pay attention", "exVi": "Chú ý nhé, vì phần này sẽ có trong bài kiểm tra.", "lv": "B1", "img": "👂" }
+      ] },
+    { "id": "edu-2", "name": "Học tập & bằng cấp", "en": "Studying & qualifications", "lv": "B1",
+      "words": [
+        { "w": "degree", "ipa": "/dɪˈɡriː/", "type": "noun", "vi": "bằng đại học", "ex": "She has a degree in economics from Hanoi University.", "gap": "degree", "exVi": "Cô ấy có bằng kinh tế của một trường đại học ở Hà Nội.", "lv": "B1", "img": "🎓" },
+        { "w": "graduate", "ipa": "/ˈɡrædʒueɪt/", "type": "verb", "vi": "tốt nghiệp", "ex": "My brother graduated from university last summer.", "gap": "graduated", "exVi": "Anh trai tôi tốt nghiệp đại học vào mùa hè năm ngoái.", "lv": "B1", "img": "🥳" },
+        { "w": "lecture", "ipa": "/ˈlektʃə(r)/", "type": "noun", "vi": "bài giảng", "ex": "The professor gave a fascinating lecture on climate change.", "gap": "lecture", "exVi": "Giáo sư đã có một bài giảng rất cuốn hút về biến đổi khí hậu.", "lv": "B1", "img": "🎤" },
+        { "w": "certificate", "ipa": "/səˈtɪfɪkət/", "type": "noun", "vi": "chứng chỉ", "ex": "You will receive a certificate when you finish the course.", "gap": "certificate", "exVi": "Bạn sẽ nhận được chứng chỉ khi hoàn thành khóa học.", "lv": "B1", "img": "📜" },
+        { "w": "knowledge", "ipa": "/ˈnɒlɪdʒ/", "type": "noun", "vi": "kiến thức", "ex": "Reading widely is a great way to increase your knowledge.", "gap": "knowledge", "exVi": "Đọc nhiều là cách tuyệt vời để mở rộng kiến thức.", "lv": "B1", "img": "🧠" },
+        { "w": "fluently", "ipa": "/ˈfluːəntli/", "type": "adverb", "vi": "trôi chảy", "ex": "After two years abroad, she speaks English fluently.", "gap": "fluently", "exVi": "Sau hai năm ở nước ngoài, cô ấy nói tiếng Anh trôi chảy.", "lv": "B1", "img": "🗣️" },
+        { "w": "look up", "ipa": "/ˌlʊk ˈʌp/", "type": "phrasal verb", "vi": "tra cứu", "ex": "If you don't know a word, look up its meaning.", "gap": "look up", "exVi": "Nếu không biết một từ, hãy tra nghĩa của nó.", "lv": "B1", "img": "🔍" },
+        { "w": "fill in", "ipa": "/ˌfɪl ˈɪn/", "type": "phrasal verb", "vi": "điền (vào mẫu đơn)", "ex": "Please fill in the application form in black ink.", "gap": "fill in", "exVi": "Vui lòng điền vào đơn đăng ký bằng mực đen.", "lv": "B1", "img": "🖊️" },
+        { "w": "do research", "ipa": "/ˌduː rɪˈsɜːtʃ/", "type": "collocation", "vi": "làm nghiên cứu", "ex": "She is doing research on teenage sleep patterns.", "gap": "doing research", "exVi": "Cô ấy đang nghiên cứu về thói quen ngủ của thanh thiếu niên.", "lv": "B1", "img": "🔬" }
+      ] },
+    { "id": "edu-3", "name": "Đời sống đại học", "en": "University life", "lv": "B2",
+      "words": [
+        { "w": "curriculum", "ipa": "/kəˈrɪkjələm/", "type": "noun", "vi": "chương trình học", "ex": "Coding is now part of the school curriculum.", "gap": "curriculum", "exVi": "Lập trình giờ đã là một phần của chương trình học ở trường.", "lv": "B2", "img": "🗂️" },
+        { "w": "scholarship", "ipa": "/ˈskɒləʃɪp/", "type": "noun", "vi": "học bổng", "ex": "She won a scholarship to study in Australia.", "gap": "scholarship", "exVi": "Cô ấy giành được học bổng du học Úc.", "lv": "B2", "img": "🏆" },
+        { "w": "tuition fees", "ipa": "/tjuˈɪʃn fiːz/", "type": "noun", "vi": "học phí", "ex": "Tuition fees have risen sharply this year.", "gap": "Tuition fees", "exVi": "Học phí đã tăng mạnh trong năm nay.", "lv": "B2", "img": "💰" },
+        { "w": "plagiarism", "ipa": "/ˈpleɪdʒərɪzəm/", "type": "noun", "vi": "đạo văn", "ex": "Plagiarism is taken very seriously at university.", "gap": "Plagiarism", "exVi": "Đạo văn bị xử lý rất nghiêm khắc ở trường đại học.", "lv": "B2", "img": "©️" },
+        { "w": "academic", "ipa": "/ˌækəˈdemɪk/", "type": "adjective", "vi": "học thuật", "ex": "Academic writing is very different from writing a blog.", "gap": "Academic", "exVi": "Viết học thuật rất khác với viết blog.", "lv": "B2", "img": "🏛️" },
+        { "w": "drop out", "ipa": "/ˌdrɒp ˈaʊt/", "type": "phrasal verb", "vi": "bỏ học", "ex": "He dropped out of college to start a business.", "gap": "dropped out", "exVi": "Anh ấy bỏ học đại học để khởi nghiệp.", "lv": "B2", "img": "🚪" },
+        { "w": "catch up on", "ipa": "/ˌkætʃ ˈʌp ɒn/", "type": "phrasal verb", "vi": "bù lại (phần bị lỡ)", "ex": "I have to catch up on the lectures I missed.", "gap": "catch up on", "exVi": "Tôi phải học bù những bài giảng đã bỏ lỡ.", "lv": "B2", "img": "🏃" },
+        { "w": "meet a deadline", "ipa": "/ˌmiːt ə ˈdedlaɪn/", "type": "collocation", "vi": "kịp hạn chót", "ex": "I stayed up all night to meet a deadline.", "gap": "meet a deadline", "exVi": "Tôi thức trắng đêm để kịp hạn chót.", "lv": "B2", "img": "⏰" },
+        { "w": "learn by heart", "ipa": "/ˌlɜːn baɪ ˈhɑːt/", "type": "idiom", "vi": "học thuộc lòng", "ex": "We had to learn by heart every poem in the book.", "gap": "learn by heart", "exVi": "Chúng tôi phải học thuộc lòng mọi bài thơ trong sách.", "lv": "B2", "img": "❤️" }
+      ] },
+    { "id": "edu-4", "name": "Kỹ năng học tập", "en": "Study skills", "lv": "B2",
+      "words": [
+        { "w": "memorise", "ipa": "/ˈmeməraɪz/", "type": "verb", "vi": "ghi nhớ", "ex": "It's easier to memorise new words in context.", "gap": "memorise", "exVi": "Ghi nhớ từ mới trong ngữ cảnh sẽ dễ hơn.", "lv": "B2", "img": "🧩" },
+        { "w": "concentrate", "ipa": "/ˈkɒnsntreɪt/", "type": "verb", "vi": "tập trung", "ex": "I can't concentrate when the music is too loud.", "gap": "concentrate", "exVi": "Tôi không thể tập trung khi nhạc quá to.", "lv": "B2", "img": "🎯" },
+        { "w": "motivated", "ipa": "/ˈməʊtɪveɪtɪd/", "type": "adjective", "vi": "có động lực", "ex": "Students learn faster when they feel motivated.", "gap": "motivated", "exVi": "Học sinh học nhanh hơn khi cảm thấy có động lực.", "lv": "B2", "img": "💪" },
+        { "w": "thoroughly", "ipa": "/ˈθʌrəli/", "type": "adverb", "vi": "kỹ lưỡng", "ex": "Read the instructions thoroughly before you start.", "gap": "thoroughly", "exVi": "Hãy đọc kỹ hướng dẫn trước khi bắt đầu.", "lv": "B2", "img": "🔎" },
+        { "w": "brush up on", "ipa": "/ˌbrʌʃ ˈʌp ɒn/", "type": "phrasal verb", "vi": "ôn lại, trau dồi", "ex": "I need to brush up on my French before the trip.", "gap": "brush up on", "exVi": "Tôi cần ôn lại tiếng Pháp trước chuyến đi.", "lv": "B2", "img": "🪥" },
+        { "w": "take notes", "ipa": "/ˌteɪk ˈnəʊts/", "type": "collocation", "vi": "ghi chép", "ex": "Good students take notes during every lecture.", "gap": "take notes", "exVi": "Sinh viên giỏi ghi chép trong mọi buổi giảng.", "lv": "B2", "img": "🗒️" },
+        { "w": "critical thinking", "ipa": "/ˌkrɪtɪkl ˈθɪŋkɪŋ/", "type": "collocation", "vi": "tư duy phản biện", "ex": "Debating is a great way to develop critical thinking.", "gap": "critical thinking", "exVi": "Tranh biện là cách tuyệt vời để phát triển tư duy phản biện.", "lv": "B2", "img": "🤔" },
+        { "w": "distance learning", "ipa": "/ˌdɪstəns ˈlɜːnɪŋ/", "type": "collocation", "vi": "học từ xa", "ex": "Distance learning allows people to study from home.", "gap": "Distance learning", "exVi": "Học từ xa cho phép mọi người học tại nhà.", "lv": "B2", "img": "💻" },
+        { "w": "pass with flying colours", "ipa": "/pɑːs wɪð ˌflaɪɪŋ ˈkʌləz/", "type": "idiom", "vi": "đỗ với điểm cao", "ex": "She passed with flying colours after months of hard work.", "gap": "passed with flying colours", "exVi": "Cô ấy đỗ với điểm rất cao sau nhiều tháng chăm chỉ.", "lv": "B2", "img": "🌈" }
+      ] },
+    { "id": "edu-5", "name": "Triết lý giáo dục", "en": "Educational ideas", "lv": "C1",
+      "words": [
+        { "w": "rote learning", "ipa": "/ˌrəʊt ˈlɜːnɪŋ/", "type": "noun", "vi": "học vẹt", "ex": "Rote learning doesn't develop critical thinking skills.", "gap": "Rote learning", "exVi": "Học vẹt không phát triển kỹ năng tư duy phản biện.", "lv": "C1", "img": "🦜" },
+        { "w": "pedagogy", "ipa": "/ˈpedəɡɒdʒi/", "type": "noun", "vi": "phương pháp sư phạm", "ex": "Modern pedagogy puts the learner at the centre.", "gap": "pedagogy", "exVi": "Phương pháp sư phạm hiện đại lấy người học làm trung tâm.", "lv": "C1", "img": "🏫" },
+        { "w": "lifelong learning", "ipa": "/ˌlaɪflɒŋ ˈlɜːnɪŋ/", "type": "noun", "vi": "học tập suốt đời", "ex": "Lifelong learning is essential in a changing job market.", "gap": "Lifelong learning", "exVi": "Học tập suốt đời là điều thiết yếu trong thị trường việc làm luôn thay đổi.", "lv": "C1", "img": "♾️" },
+        { "w": "literacy", "ipa": "/ˈlɪtərəsi/", "type": "noun", "vi": "khả năng đọc viết", "ex": "The charity aims to improve literacy in rural areas.", "gap": "literacy", "exVi": "Tổ chức từ thiện hướng tới nâng cao khả năng đọc viết ở vùng nông thôn.", "lv": "C1", "img": "🔤" },
+        { "w": "rigorous", "ipa": "/ˈrɪɡərəs/", "type": "adjective", "vi": "nghiêm ngặt, chặt chẽ", "ex": "The course has a rigorous selection process.", "gap": "rigorous", "exVi": "Khóa học có quy trình tuyển chọn nghiêm ngặt.", "lv": "C1", "img": "📏" },
+        { "w": "assess", "ipa": "/əˈses/", "type": "verb", "vi": "đánh giá", "ex": "Students are assessed on both coursework and exams.", "gap": "assessed", "exVi": "Học sinh được đánh giá qua cả bài tập trong kỳ lẫn bài thi.", "lv": "C1", "img": "⚖️" },
+        { "w": "spoon-feed", "ipa": "/ˈspuːn fiːd/", "type": "verb", "vi": "mớm sẵn, cầm tay chỉ việc", "ex": "Teachers shouldn't spoon-feed students all the answers.", "gap": "spoon-feed", "exVi": "Giáo viên không nên mớm sẵn mọi đáp án cho học sinh.", "lv": "C1", "img": "🥄" },
+        { "w": "mull over", "ipa": "/ˌmʌl ˈəʊvə(r)/", "type": "phrasal verb", "vi": "suy ngẫm kỹ", "ex": "Take a few days to mull over your choice of university.", "gap": "mull over", "exVi": "Hãy dành vài ngày suy ngẫm kỹ về lựa chọn trường đại học.", "lv": "C1", "img": "💭" },
+        { "w": "a steep learning curve", "ipa": "/ə ˌstiːp ˈlɜːnɪŋ kɜːv/", "type": "idiom", "vi": "quá trình học hỏi vất vả", "ex": "Starting university was a steep learning curve for me.", "gap": "a steep learning curve", "exVi": "Bước vào đại học, tôi phải học hỏi rất nhiều trong thời gian ngắn.", "lv": "C1", "img": "📈" },
+        { "w": "hit the books", "ipa": "/ˌhɪt ðə ˈbʊks/", "type": "idiom", "vi": "học hành chăm chỉ", "ex": "Exams start next week, so it's time to hit the books.", "gap": "hit the books", "exVi": "Tuần sau bắt đầu thi rồi, đến lúc phải học hành chăm chỉ thôi.", "lv": "C1", "img": "📕" }
+      ] }
+  ]
+}
